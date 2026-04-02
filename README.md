@@ -1,28 +1,34 @@
-# Hi, I'm Ulisses Flores
+# Ulisses Flores
 
-CTO at Codex Hash and MSc Candidate in AI, building research software and decision systems for complex environments.
+I build research software, simulation systems, and citable computational artifacts for complex environments.
 
-## Current focus
+CTO at Codex Hash and MSc Candidate in AI, working at the intersection of AI systems engineering, forecasting, resilience, and reproducible software for research and decision-making.
 
-- Research software and reproducible computational artifacts
-- Simulation, resilience, and complex adaptive systems
-- Applied AI for time series, forecasting, and decision support
-- Multilingual documentation and software citation
+## What I build
 
-## Selected repositories
+- AI systems for forecasting, decision support, and complex operational environments
+- Research software with reproducible releases, documentation, and scholarly metadata
+- Simulation and resilience tooling for technical, academic, and experimental workflows
+
+## Flagship work
 
 - [llm-contextizer](https://github.com/ulissesflores/llm-contextizer) - Zero-dependency Python CLI for turning codebases into token-efficient contexts for LLMs and research workflows.
 - [mit508-techgrowth-des](https://github.com/ulissesflores/mit508-techgrowth-des) - Discrete-event simulation of Kafka-Flink-Iceberg pipelines under PACELC and network-partition stress.
 - [cyberfinancial-resilience-lrblstm](https://github.com/ulissesflores/cyberfinancial-resilience-lrblstm) - Research software for cyber-financial resilience modeling with stochastic systems, Little's Law, and LSTM forecasting.
 - [odisseo-signal-atlas](https://github.com/ulissesflores/odisseo-signal-atlas) - Multilingual GitHub discovery engine for frontier engineering, open-source signals, and agentic search.
-- [ulissesflores-research](https://github.com/ulissesflores/ulissesflores-research) - Research hub for papers, datasets, software artifacts, and reproducible academic outputs.
 - [mirofish-citation-edition](https://github.com/ulissesflores/mirofish-citation-edition) - Citation-focused archival edition of MiroFish with DOI, multilingual documentation, and scholarly metadata.
+
+## Proof of work
+
+- Public releases and versioned artifacts across research-oriented repositories
+- DOI-backed, citation-ready software publication workflows
+- Open-source documentation and upstream contribution work around software citation and scholarly infrastructure
 
 ## Background
 
-Previous ventures included MV9 Web & Sistemas and C3 Group; current public work is consolidated under Codex Hash.
+Previous ventures included MV9 Web & Sistemas and C3 Group. Current public work is consolidated under Codex Hash.
 
-## Academic and professional links
+## Links
 
 - Website: [www.ulissesflores.com](https://www.ulissesflores.com)
 - ORCID: [orcid.ulissesflores.com](https://orcid.ulissesflores.com)
