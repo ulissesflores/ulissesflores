@@ -1,21 +1,30 @@
-# Hi there, I'm Carlos Ulisses Flores 👋
+# Hi, I'm Ulisses Flores
 
-### CTO @ Codex Hash | MSc Candidate in AI (AGTU) | Blockchain Economist
+CTO at Codex Hash and MSc Candidate in AI, building research software and decision systems for complex environments.
 
-Experienced Technology Executive bridging the gap between Austrian Economics, Artificial Intelligence, and Decentralized Finance.
+## Current focus
 
-- 🔭 **Currently working on:** [Cyber-Financial Resilience](https://github.com/ulissesflores/cyberfinancial-resilience-lrblstm) & LLM Context Agents.
-- 🆔 **Verified Human:** [Gitcoin Passport Score 28.1](https://base.easscan.org/address/0x2b146dc6Ea5C2385c7EfF10a09a96955E96F3C3)
-- 🌐 **ENS:** [ulissesflores.eth](https://app.ens.domains/ulissesflores.eth)
-- 💳 **RNS.ID:** Digital Resident of Palau (LUA3604A)
+- Research software and reproducible computational artifacts
+- Simulation, resilience, and complex adaptive systems
+- Applied AI for time series, forecasting, and decision support
+- Multilingual documentation and software citation
 
----
+## Selected repositories
 
-### 🛠 Tech Stack & Expertise
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![AI Research](https://img.shields.io/badge/AI_Research-MSc_Candidate-blue?style=for-the-badge)
-![Economics](https://img.shields.io/badge/Economics-Austrian_School-yellow?style=for-the-badge)
+- [llm-contextizer](https://github.com/ulissesflores/llm-contextizer) - Zero-dependency Python CLI for turning codebases into token-efficient contexts for LLMs and research workflows.
+- [mit508-techgrowth-des](https://github.com/ulissesflores/mit508-techgrowth-des) - Discrete-event simulation of Kafka-Flink-Iceberg pipelines under PACELC and network-partition stress.
+- [cyberfinancial-resilience-lrblstm](https://github.com/ulissesflores/cyberfinancial-resilience-lrblstm) - Research software for cyber-financial resilience modeling with stochastic systems, Little's Law, and LSTM forecasting.
+- [odisseo-signal-atlas](https://github.com/ulissesflores/odisseo-signal-atlas) - Multilingual GitHub discovery engine for frontier engineering, open-source signals, and agentic search.
+- [ulissesflores-research](https://github.com/ulissesflores/ulissesflores-research) - Research hub for papers, datasets, software artifacts, and reproducible academic outputs.
+- [mirofish-citation-edition](https://github.com/ulissesflores/mirofish-citation-edition) - Citation-focused archival edition of MiroFish with DOI, multilingual documentation, and scholarly metadata.
 
----
-[![](https://visitcount.itsvg.in/api?id=ulissesflores&label=Profile%20Views&color=0&icon=5&pretty=true)](https://github.com/ulissesflores)
+## Background
+
+Previous ventures included MV9 Web & Sistemas and C3 Group; current public work is consolidated under Codex Hash.
+
+## Academic and professional links
+
+- Website: [www.ulissesflores.com](https://www.ulissesflores.com)
+- ORCID: [orcid.ulissesflores.com](https://orcid.ulissesflores.com)
+- Lattes: [lattes.ulissesflores.com](https://lattes.ulissesflores.com)
+- LinkedIn: [linkedin.ulissesflores.com](https://linkedin.ulissesflores.com)
