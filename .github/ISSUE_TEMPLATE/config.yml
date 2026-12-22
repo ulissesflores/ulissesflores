@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# SPDX-FileCopyrightText: 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability or a privacy problem (private)
+    url: https://github.com/ulissesflores/ulissesflores/security/advisories/new
+    about: Do not open a public issue for these. The form is private to the maintainer.
+  - name: Report a conduct problem (private)
+    url: https://github.com/ulissesflores/ulissesflores/security/advisories/new
+    about: Write "Conduct report" in the title. See CODE_OF_CONDUCT.md.

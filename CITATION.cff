@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this repository, please cite it using the metadata below."
+title: "Ulisses Flores: GitHub profile"
+type: software
+authors:
+  - family-names: Flores
+    given-names: Carlos Ulisses
+    orcid: "https://orcid.org/0000-0002-6034-7765"
+    website: "https://ulissesflores.com"
+    affiliation: "Codex Hash Research Laboratory"
+    country: BR
+repository-code: "https://github.com/ulissesflores/ulissesflores"
+url: "https://github.com/ulissesflores"
+abstract: >
+  Profile README of the author: who he is, what he builds and where his research software lives.
+license: CC-BY-4.0
+keywords:
+  - GitHub profile
+  - research software
