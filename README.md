@@ -34,3 +34,7 @@ Previous ventures included MV9 Web & Sistemas and C3 Group. Current public work 
 - ORCID: [orcid.ulissesflores.com](https://orcid.ulissesflores.com)
 - Lattes: [lattes.ulissesflores.com](https://lattes.ulissesflores.com)
 - LinkedIn: [linkedin.ulissesflores.com](https://linkedin.ulissesflores.com)
+
+## License
+
+The text of this profile is licensed under [CC BY 4.0](LICENSE).
