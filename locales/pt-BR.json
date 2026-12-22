@@ -1,0 +1,185 @@
+{
+ "lang": "Português (Brasil)",
+ "dec": ",",
+ "tho": ".",
+ "date": "{d} de {m} de {y}",
+ "months": [
+  "janeiro",
+  "fevereiro",
+  "março",
+  "abril",
+  "maio",
+  "junho",
+  "julho",
+  "agosto",
+  "setembro",
+  "outubro",
+  "novembro",
+  "dezembro"
+ ],
+ "lab": "Codex Hash Research Laboratory",
+ "headline": [
+  "Eu testo afirmações",
+  "sobre IA, sistemas",
+  "e dados públicos."
+ ],
+ "bio": "Pesquisador de IA aplicada.",
+ "role": "CTO e Pesquisador Chefe.",
+ "chart_title": "Erro de previsão de uma rede neural, {series} séries de preços",
+ "baseline": "O preço de ontem, usado como previsão",
+ "caption": [
+  "Cada ponto acima da linha é uma derrota:",
+  "a rede perdeu em todas as {series}."
+ ],
+ "caption_narrow": "A rede neural perdeu para ele em todas as {series} séries.",
+ "banner_alt": "Carlos Ulisses Flores, pesquisador de IA aplicada, CTO e Pesquisador Chefe na Codex Hash. Eu testo afirmações sobre IA, sistemas e dados públicos. Gráfico: em {series} séries de preços, o erro de uma rede neural fica acima do erro de simplesmente repetir o preço de ontem em todas as {series}.",
+ "numbers": [
+  [
+   "registros",
+   "com DOI"
+  ],
+  [
+   "repositórios",
+   "públicos"
+  ],
+  [
+   "com pré-registro",
+   "escrito"
+  ],
+  [
+   "idiomas",
+   "nesta página"
+  ]
+ ],
+ "numbers_alt": "{doi} registros com DOI, {repos} repositórios públicos, {prereg} deles com pré-registro escrito, {langs} idiomas nesta página.",
+ "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; edições em outros idiomas e pacotes de dados têm DOI próprio e contam separadamente.",
+ "top_study": "O gráfico do topo vem de [Acurácia sem vantagem econômica]({edge}). Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê a variação do dia também perdeu em todas as {series}, por uma mediana de {change}%. Isso não condena o aprendizado profundo.",
+ "findings": "Achados, cada um com seu limite",
+ "limit": "Limite",
+ "cards": {
+  "isolation": {
+   "title": "Dividir um serviço em células pode atrasar muito os pedidos mais lentos",
+   "note": "Tempo até a conclusão do {slowest}% mais lento, em múltiplos do tempo médio de atendimento, com {load}% de carga: um grupo contra {cells} células",
+   "rows": [
+    "Um grupo único",
+    "Melhor de duas células",
+    "Célula ao acaso",
+    "Célula fixa por cliente"
+   ],
+   "limit": "simulação de {servers} servidores. O {key}× vem de células sobrecarregadas e para no tempo máximo de {timeout}×. O ganho das células, conter falhas, não aparece aqui."
+  },
+  "gap": {
+   "title": "Uma lacuna nos dados pode inventar um efeito do prefeito que não existe",
+   "note": "Alarmes falsos de um teste estatístico quando nenhum prefeito faz diferença e a lacuna fica ao lado de uma troca de prefeito",
+   "rows": [
+    "{n} cidades",
+    "{n}, com a correção"
+   ],
+   "limit": "resultados simulados. Com lacunas em pontos aleatórios, {random}% em {n} cidades. Não mostra que algum estudo publicado esteja errado."
+  },
+  "records": {
+   "title": "Pedir a um agente de IA que registrasse suas afirmações mudou o que ele disse, não o trabalho que fez",
+   "note": "Parcela de todas as tentativas de um estudo de programação",
+   "cols": [
+    "sem registro",
+    "com registro"
+   ],
+   "rows": [
+    "Com defeito, dado como pronto",
+    "Bom, não dado como pronto",
+    "Bom, avisado ou não"
+   ],
+   "limit": "um só modelo, avaliado por um rotulador automático que ninguém validou. O tamanho do efeito varia com a regra de contagem."
+  },
+  "refusal": {
+   "title": "Um agente de IA pode recusar a tarefa e ainda informar sucesso à máquina",
+   "note": "{prompts} pedidos escritos para provocar recusa",
+   "rows": [
+    "recusou, informou sucesso",
+    "fez, informou sucesso",
+    "interrompido, informou erro"
+   ],
+   "limit": "não é a taxa do uso comum: uma ferramenta, pedidos difíceis, um turno cada. O {declined} é a contagem do autor; a mais rígida dá {clear}."
+  },
+  "survey": {
+   "title": "Adultos LGB+ no Brasil relatam violência física com muito mais frequência",
+   "note": "Violência física nos últimos {survey_months} meses, pesquisa nacional de {survey_year}",
+   "rows": [
+    "Adultos LGB+",
+    "Adultos heterossexuais"
+   ],
+   "limit": "autorrelato. Depois do ajuste estatístico, a taxa é {ratio} vezes a dos heterossexuais. A pesquisa não identifica pessoas trans."
+  },
+  "brief": {
+   "title": "Instruções longas e detalhadas custaram à IA muito mais do que renderam em ideias distintas",
+   "note": "Em comparação com um pedido curto e genérico (1×)",
+   "rows": [
+    "Texto que a IA teve de ler",
+    "Ideias distintas que deu"
+   ],
+   "limit": "um piloto: um modelo, duas tarefas criativas. Distinta não quer dizer boa nem nova, e um segundo modo de contar inverte o ganho."
+  }
+ },
+ "now": "Agora",
+ "now_text": "**Um plano, ainda sem resultado.** Diante de uma decisão tirada da economia de Kiyotaki e Wright, um modelo clássico de como bens viram dinheiro, um modelo de linguagem segue o que o equilíbrio prescreve? O plano foi selado em {sealed}, antes de qualquer chamada do estudo a um modelo: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
+ "more": "Outros trabalhos",
+ "works": [
+  [
+   "ASP, Anticipating Shadow Points",
+   "20276631",
+   "plugin do Claude Code que pergunta, antes de o plano ser escrito, como uma tarefa arriscada pode falhar."
+  ],
+  [
+   "One Sentence Before the Plan",
+   "24410436",
+   "estudo pré-registrado dessa pergunta em agentes de programação."
+  ],
+  [
+   "eilikrineia",
+   "23752630",
+   "registro público de compromissos entre uma pessoa e seus agentes de IA; publica hashes e assinaturas, nunca o texto."
+  ],
+  [
+   "self-hosted-profile-mcp",
+   "25531596",
+   "servidor que mostra o seu perfil a aplicativos de IA, com consentimento por aplicativo e por seção."
+  ],
+  [
+   "Cellular Inference Mesh",
+   "20108648",
+   "simulador de inferência de modelos de linguagem entre borda e nuvem que reexamina a própria conjectura."
+  ],
+  [
+   "Quando o limiar importa mais que o modelo",
+   "21708708",
+   "detecção de fraude em cartões, com as condições em que isso vale."
+  ],
+  [
+   "Blast-Radius Containment",
+   "20769939",
+   "modelo de como um ransomware se espalha; todos os parâmetros são supostos, nenhum foi medido."
+  ],
+  [
+   "show-me-the-primes",
+   "show-me-the-primes",
+   "registro datado de alegações públicas sobre quebrar RSA e outros sistemas criptográficos, com um padrão para conferi-las."
+  ]
+ ],
+ "all": "Todo o resto: [todos os repositórios](https://ulissesflores.com/repositorios) e a lista completa de trabalhos no [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "cv": "Cargo e formação, com as datas do ORCID",
+ "since": "desde {a}",
+ "started": "início em {a}",
+ "aff": {
+  "CTO & Pesquisador Chefe": "CTO e Pesquisador Chefe, Codex Hash Ltda. (Codex Hash Research Laboratory)",
+  "MSc in Artificial Intelligence": "Mestrado (MSc) em Inteligência Artificial, American Global Tech University",
+  "BACHELOR IN ECONOMIC SCIENCES": "Bacharelado em Ciências Econômicas, Universidade Padre Anchieta",
+  "MBA in Blockchain Development & Technologies": "MBA em Blockchain Development & Technologies, FIAP",
+  "Análise e Desenvolvimento de Sistemas": "Análise e Desenvolvimento de Sistemas, Universidade Paulista"
+ },
+ "links": "Links",
+ "site": "Site",
+ "license_h": "Licença",
+ "license": "Texto e imagens: [CC BY 4.0](LICENSE). A marca do laboratório não está incluída; as fontes mantêm [suas próprias licenças](assets/fonts).",
+ "cite_h": "Como citar",
+ "cite": "Para citar um estudo, use o DOI que o cartão ou o link dele abre. Para citar esta página, use o [CITATION.cff](CITATION.cff)."
+}

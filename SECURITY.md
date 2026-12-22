@@ -1,6 +1,6 @@
 # Security policy
 
-This repository is the author's GitHub profile README. It runs no code and no service.
+This repository is the author's GitHub profile README. It runs no service; its scripts only build the page.
 
 ## What counts as a security issue here
 

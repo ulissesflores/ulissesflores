@@ -2,7 +2,7 @@
 
 **English** · [Português (Brasil)](docs/community/CONTRIBUTING.pt-BR.md) · [Español](docs/community/CONTRIBUTING.es.md) · [Italiano](docs/community/CONTRIBUTING.it.md) · [עברית](docs/community/CONTRIBUTING.he.md)
 
-Thank you for looking. This repository only holds the README shown on the author's GitHub profile; it has no code.
+Thank you for looking. This repository only holds the README shown on the author's GitHub profile; the pages and pictures are generated, so change `locales/`, `data/` or `scripts/`, not a README or an SVG.
 
 ## Welcome
 

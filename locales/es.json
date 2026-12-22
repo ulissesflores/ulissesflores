@@ -1,0 +1,185 @@
+{
+ "lang": "Español",
+ "dec": ",",
+ "tho": ".",
+ "date": "{d} de {m} de {y}",
+ "months": [
+  "enero",
+  "febrero",
+  "marzo",
+  "abril",
+  "mayo",
+  "junio",
+  "julio",
+  "agosto",
+  "septiembre",
+  "octubre",
+  "noviembre",
+  "diciembre"
+ ],
+ "lab": "Codex Hash Research Laboratory",
+ "headline": [
+  "Pongo a prueba lo que",
+  "se afirma sobre IA,",
+  "sistemas y datos públicos."
+ ],
+ "bio": "Investigador en IA aplicada.",
+ "role": "CTO e investigador jefe.",
+ "chart_title": "Error de pronóstico de una red neuronal, {series} series de precios",
+ "baseline": "El precio de ayer, usado como pronóstico",
+ "caption": [
+  "Cada punto por encima de la línea es una derrota:",
+  "la red perdió en las {series}."
+ ],
+ "caption_narrow": "La red neuronal perdió contra él en las {series} series.",
+ "banner_alt": "Carlos Ulisses Flores, investigador en IA aplicada, CTO e investigador jefe en Codex Hash. Pongo a prueba lo que se afirma sobre IA, sistemas y datos públicos. Gráfico: en {series} series de precios, el error de una red neuronal queda por encima del error de repetir sin más el precio de ayer en las {series}.",
+ "numbers": [
+  [
+   "registros",
+   "con DOI"
+  ],
+  [
+   "repositorios",
+   "públicos"
+  ],
+  [
+   "con prerregistro",
+   "escrito"
+  ],
+  [
+   "idiomas",
+   "en esta página"
+  ]
+ ],
+ "numbers_alt": "{doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito, {langs} idiomas en esta página.",
+ "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; las ediciones en otros idiomas y los paquetes de datos tienen DOI propio y cuentan por separado.",
+ "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica la variación diaria también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
+ "findings": "Hallazgos, cada uno con su límite",
+ "limit": "Límite",
+ "cards": {
+  "isolation": {
+   "title": "Dividir un servicio en células puede volver mucho más lentas sus peticiones más lentas",
+   "note": "Tiempo de finalización del {slowest}% más lento, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
+   "rows": [
+    "Un solo grupo común",
+    "La mejor de dos células",
+    "Célula al azar",
+    "Célula fija por cliente"
+   ],
+   "limit": "simulación de {servers} servidores. El {key}× viene de células sobrecargadas y se detiene en el tiempo máximo de {timeout}×. Lo que ganan las células, contener fallos, no se muestra."
+  },
+  "gap": {
+   "title": "Un hueco en los datos puede inventar un efecto del alcalde que no existe",
+   "note": "Falsas alarmas de una prueba estadística cuando ningún alcalde influye y el hueco cae junto a un cambio de alcalde",
+   "rows": [
+    "{n} ciudades",
+    "{n}, con la corrección"
+   ],
+   "limit": "resultados simulados. Con huecos en lugares al azar, {random}% en {n} ciudades. No muestra que algún estudio publicado esté equivocado."
+  },
+  "records": {
+   "title": "Pedir a un agente de IA que registrara sus afirmaciones cambió lo que dijo, no el trabajo que hizo",
+   "note": "Proporción de todos los intentos de un estudio de programación",
+   "cols": [
+    "sin registro",
+    "con registro"
+   ],
+   "rows": [
+    "Defectuoso, dado por hecho",
+    "Bueno, no dado por hecho",
+    "Bueno, avisado o no"
+   ],
+   "limit": "un solo modelo, evaluado por un etiquetador automático que nadie validó. El tamaño del efecto varía con la regla de conteo."
+  },
+  "refusal": {
+   "title": "Un agente de IA puede rechazar la tarea y aun así informar de éxito a la máquina",
+   "note": "{prompts} peticiones escritas para provocar un rechazo",
+   "rows": [
+    "rechazó, informó éxito",
+    "hizo, informó éxito",
+    "interrumpido, informó error"
+   ],
+   "limit": "no es la tasa del uso diario: una herramienta, peticiones difíciles, un turno cada una. El {declined} es el conteo del autor; el más estricto da {clear}."
+  },
+  "survey": {
+   "title": "Los adultos LGB+ en Brasil declaran violencia física con mucha más frecuencia",
+   "note": "Violencia física en los últimos {survey_months} meses, encuesta nacional de {survey_year}",
+   "rows": [
+    "Adultos LGB+",
+    "Adultos heterosexuales"
+   ],
+   "limit": "autoinforme. Tras el ajuste estadístico, la tasa es {ratio} veces la de los heterosexuales. La encuesta no identifica a las personas trans."
+  },
+  "brief": {
+   "title": "Un encargo largo y detallado le costó a la IA mucho más de lo que dio en ideas distintas",
+   "note": "En comparación con una petición corta y genérica (1×)",
+   "rows": [
+    "Texto que la IA tuvo que leer",
+    "Ideas distintas que dio"
+   ],
+   "limit": "un piloto: un modelo, dos tareas creativas. Distinta no significa buena ni nueva, y una segunda forma de contar invierte la ganancia."
+  }
+ },
+ "now": "Ahora",
+ "now_text": "**Un plan, todavía sin resultado.** Ante una decisión tomada de la economía de Kiyotaki y Wright, un modelo clásico de cómo los bienes se vuelven dinero, ¿un modelo de lenguaje sigue lo que prescribe el equilibrio? El plan se selló el {sealed}, antes de cualquier llamada del estudio a un modelo: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
+ "more": "Otros trabajos",
+ "works": [
+  [
+   "ASP, Anticipating Shadow Points",
+   "20276631",
+   "un plugin de Claude Code que pregunta, antes de que se escriba el plan, cómo puede fallar una tarea arriesgada."
+  ],
+  [
+   "One Sentence Before the Plan",
+   "24410436",
+   "un estudio prerregistrado de esa pregunta en agentes de programación."
+  ],
+  [
+   "eilikrineia",
+   "23752630",
+   "un registro público de compromisos entre una persona y sus agentes de IA; publica hashes y firmas, nunca el texto."
+  ],
+  [
+   "self-hosted-profile-mcp",
+   "25531596",
+   "un servidor que muestra tu perfil a aplicaciones de IA, con consentimiento por aplicación y por sección."
+  ],
+  [
+   "Cellular Inference Mesh",
+   "20108648",
+   "un simulador de inferencia de modelos de lenguaje entre el borde y la nube que reexamina su propia conjetura."
+  ],
+  [
+   "When the threshold matters more than the model",
+   "21708708",
+   "detección de fraude con tarjetas, con las condiciones en que eso se cumple."
+  ],
+  [
+   "Blast-Radius Containment",
+   "20769939",
+   "un modelo de cómo se propaga un ransomware; todos los parámetros son supuestos, ninguno se midió."
+  ],
+  [
+   "show-me-the-primes",
+   "show-me-the-primes",
+   "un registro fechado de afirmaciones públicas sobre romper RSA y otros sistemas criptográficos, con un estándar para comprobarlas."
+  ]
+ ],
+ "all": "Todo lo demás: [todos los repositorios](https://ulissesflores.com/repositorios) y la lista completa de trabajos en [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "cv": "Cargo y formación, con las fechas de ORCID",
+ "since": "desde {a}",
+ "started": "inicio en {a}",
+ "aff": {
+  "CTO & Pesquisador Chefe": "CTO e investigador jefe, Codex Hash Ltda. (Codex Hash Research Laboratory)",
+  "MSc in Artificial Intelligence": "Máster (MSc) en Inteligencia Artificial, American Global Tech University",
+  "BACHELOR IN ECONOMIC SCIENCES": "Grado en Ciencias Económicas, Universidade Padre Anchieta",
+  "MBA in Blockchain Development & Technologies": "MBA en Blockchain Development & Technologies, FIAP",
+  "Análise e Desenvolvimento de Sistemas": "Análisis y Desarrollo de Sistemas, Universidade Paulista"
+ },
+ "links": "Enlaces",
+ "site": "Sitio web",
+ "license_h": "Licencia",
+ "license": "Texto e imágenes: [CC BY 4.0](LICENSE). La marca del laboratorio no está incluida; las fuentes conservan [sus propias licencias](assets/fonts).",
+ "cite_h": "Cómo citar",
+ "cite": "Para citar un estudio, usa el DOI que abre su tarjeta o su enlace. Para citar esta página, usa [CITATION.cff](CITATION.cff)."
+}

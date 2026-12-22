@@ -7,7 +7,7 @@ SPDX-FileCopyrightText: 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
 
 [English](../../CONTRIBUTING.md) · **Português (Brasil)** · [Español](CONTRIBUTING.es.md) · [Italiano](CONTRIBUTING.it.md) · [עברית](CONTRIBUTING.he.md)
 
-Obrigado por dar uma olhada. Este repositório contém apenas o README exibido no perfil do autor no GitHub; não tem código.
+Obrigado por dar uma olhada. Este repositório contém apenas o README exibido no perfil do autor no GitHub; as páginas e as imagens são geradas, então altere `locales/`, `data/` ou `scripts/`, não um README nem um SVG.
 
 ## Boas-vindas
 

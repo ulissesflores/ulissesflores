@@ -12,7 +12,7 @@ authors:
 repository-code: "https://github.com/ulissesflores/ulissesflores"
 url: "https://github.com/ulissesflores"
 abstract: >
-  Profile README of the author: who he is, what he builds and where his research software lives.
+  Profile page of the author in five languages: six findings, each with its limit, and counts read by script from Zenodo, ORCID and GitHub.
 license: CC-BY-4.0
 keywords:
   - GitHub profile
