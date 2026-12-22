@@ -2,7 +2,7 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/en/banner-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/en/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en/banner-wide-dark.svg"><img src="assets/en/banner-wide-light.svg" width="100%" alt="Carlos Ulisses Flores, applied-AI researcher and economist, CTO and Chief Researcher at Codex Hash. I test claims about AI, systems and public data. Chart: in 56 price series, the error of a neural network is above that of simply repeating yesterday’s price in all 56."></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/en/numbers-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/en/numbers-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en/numbers-wide-dark.svg"><img src="assets/en/numbers-wide-light.svg" width="100%" alt="40 records with a DOI, 38 public repositories, 15 of them with a written pre-registration, 5 languages on this page."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/en/numbers-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/en/numbers-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en/numbers-wide-dark.svg"><img src="assets/en/numbers-wide-light.svg" width="100%" alt="44 records with a DOI, 38 public repositories, 15 of them with a written pre-registration, 5 languages on this page."></picture>
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 

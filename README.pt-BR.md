@@ -2,7 +2,7 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pt-BR/banner-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/pt-BR/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-BR/banner-wide-dark.svg"><img src="assets/pt-BR/banner-wide-light.svg" width="100%" alt="Carlos Ulisses Flores, pesquisador de IA aplicada e economista, CTO e Pesquisador Chefe na Codex Hash. Eu testo afirmações sobre IA, sistemas e dados públicos. Gráfico: em 56 séries de preços, o erro de uma rede neural fica acima do erro de simplesmente repetir o preço de ontem em todas as 56."></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pt-BR/numbers-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/pt-BR/numbers-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-BR/numbers-wide-dark.svg"><img src="assets/pt-BR/numbers-wide-light.svg" width="100%" alt="40 registros com DOI, 38 repositórios públicos, 15 deles com pré-registro escrito, 5 idiomas nesta página."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pt-BR/numbers-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/pt-BR/numbers-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-BR/numbers-wide-dark.svg"><img src="assets/pt-BR/numbers-wide-light.svg" width="100%" alt="44 registros com DOI, 38 repositórios públicos, 15 deles com pré-registro escrito, 5 idiomas nesta página."></picture>
 
 [English](README.md) · **Português (Brasil)** · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
