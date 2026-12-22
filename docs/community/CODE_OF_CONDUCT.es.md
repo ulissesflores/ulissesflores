@@ -46,7 +46,7 @@ Este código de conducta aplica tanto a espacios del proyecto como a espacios p�
 
 ## Aplicación
 
-Instancias de comportamiento abusivo, acosador o inaceptable de otro modo podrán ser reportadas a los administradores de la comunidad responsables del cumplimiento a través de el formulario privado de reporte de este repositorio, en https://github.com/ulissesflores/ulissesflores/security/advisories/new (escribe "Reporte de conducta" en el título; el formulario es privado para el mantenedor). Todas las quejas serán evaluadas e investigadas de una manera puntual y justa.
+Instancias de comportamiento abusivo, acosador o inaceptable de otro modo podrán ser reportadas a los administradores de la comunidad responsables del cumplimiento a través del formulario privado de reporte de este repositorio, en https://github.com/ulissesflores/ulissesflores/security/advisories/new. Escribe "Conduct report" (reporte de conducta) en el título; solo el mantenedor puede leer el reporte. Todas las quejas serán evaluadas e investigadas de una manera puntual y justa.
 
 Todos los administradores de la comunidad están obligados a respetar la privacidad y la seguridad de quienes reporten incidentes.
 

@@ -43,7 +43,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at the private report form of this repository at https://github.com/ulissesflores/ulissesflores/security/advisories/new (write "Conduct report" in the title; the form is private to the maintainer). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement through the private report form of this repository at https://github.com/ulissesflores/ulissesflores/security/advisories/new. Write "Conduct report" in the title; only the maintainer can read the report. All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

@@ -43,7 +43,7 @@ Questo Codice di Comportamento si applica sia all'interno degli spazi della comu
 
 ## Applicazione
 
-I casi di comportamento abusivo, molesto o altrimenti inaccettabile possono essere presentate contattando i responsabili dell'applicazione di questo Codice di Condotta della comunità all'indirizzo il modulo privato di segnalazione di questo repository, all'indirizzo https://github.com/ulissesflores/ulissesflores/security/advisories/new (scrivi "Segnalazione di condotta" nel titolo; il modulo è privato per il manutentore). Tutti i reclami saranno prontamente esaminati ed indagati.
+I casi di comportamento abusivo, molesto o altrimenti inaccettabile possono essere presentate contattando i responsabili dell'applicazione di questo Codice di Condotta della comunità tramite il modulo privato di segnalazione di questo repository, all'indirizzo https://github.com/ulissesflores/ulissesflores/security/advisories/new. Scrivi "Conduct report" (segnalazione di condotta) nel titolo; solo il manutentore può leggere la segnalazione. Tutti i reclami saranno prontamente esaminati ed indagati.
 
 Tutte le guide della comunità sono obbligate a mantenere la riservatezza della persona che ha riportato il caso.
 
