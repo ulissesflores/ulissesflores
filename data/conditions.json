@@ -1,0 +1,10 @@
+{
+ "cells": 60,
+ "servers": 120,
+ "load": 80,
+ "slowest": 1,
+ "timeout": 500,
+ "survey_year": 2019,
+ "survey_months": 12,
+ "sealed": "2026-12-22"
+}

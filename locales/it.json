@@ -1,0 +1,185 @@
+{
+ "lang": "Italiano",
+ "dec": ",",
+ "tho": ".",
+ "date": "{d} {m} {y}",
+ "months": [
+  "gennaio",
+  "febbraio",
+  "marzo",
+  "aprile",
+  "maggio",
+  "giugno",
+  "luglio",
+  "agosto",
+  "settembre",
+  "ottobre",
+  "novembre",
+  "dicembre"
+ ],
+ "lab": "Codex Hash Research Laboratory",
+ "headline": [
+  "Metto alla prova ciò che",
+  "si afferma su IA,",
+  "sistemi e dati pubblici."
+ ],
+ "bio": "Ricercatore di IA applicata.",
+ "role": "CTO e ricercatore capo.",
+ "chart_title": "Errore di previsione di una rete neurale, {series} serie di prezzi",
+ "baseline": "Il prezzo di ieri, usato come previsione",
+ "caption": [
+  "Ogni punto sopra la linea è una sconfitta:",
+  "la rete ha perso in tutte e {series}."
+ ],
+ "caption_narrow": "La rete neurale ha perso contro di esso in tutte e {series}.",
+ "banner_alt": "Carlos Ulisses Flores, ricercatore di IA applicata, CTO e ricercatore capo presso Codex Hash. Metto alla prova ciò che si afferma su IA, sistemi e dati pubblici. Grafico: in {series} serie di prezzi, l’errore di una rete neurale è superiore a quello di ripetere semplicemente il prezzo di ieri in tutte e {series}.",
+ "numbers": [
+  [
+   "record",
+   "con DOI"
+  ],
+  [
+   "repository",
+   "pubblici"
+  ],
+  [
+   "con preregistrazione",
+   "scritta"
+  ],
+  [
+   "lingue",
+   "in questa pagina"
+  ]
+ ],
+ "numbers_alt": "{doi} record con DOI, {repos} repository pubblici, {prereg} dei quali con preregistrazione scritta, {langs} lingue in questa pagina.",
+ "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; le edizioni in altre lingue e i pacchetti di dati hanno un DOI proprio e contano separatamente.",
+ "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede la variazione giornaliera ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
+ "findings": "Risultati, ciascuno con il suo limite",
+ "limit": "Limite",
+ "cards": {
+  "isolation": {
+   "title": "Dividere un servizio in celle può rendere molto più lente le richieste più lente",
+   "note": "Tempo di completamento dell’{slowest}% più lento, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
+   "rows": [
+    "Un unico gruppo comune",
+    "La migliore di due celle",
+    "Cella a caso",
+    "Cella fissa per cliente"
+   ],
+   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche e si ferma al tempo massimo di {timeout}×. Il vantaggio delle celle, contenere i guasti, qui non compare."
+  },
+  "gap": {
+   "title": "Un vuoto nei dati può inventare un effetto del sindaco che non esiste",
+   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e il vuoto cade accanto a un cambio di sindaco",
+   "rows": [
+    "{n} città",
+    "{n}, con la correzione"
+   ],
+   "limit": "esiti simulati. Con vuoti in punti casuali, {random}% in {n} città. Non mostra che uno studio pubblicato sia sbagliato."
+  },
+  "records": {
+   "title": "Chiedere a un agente di IA di registrare le proprie affermazioni ha cambiato ciò che diceva, non il lavoro svolto",
+   "note": "Quota di tutte le prove di uno studio di programmazione",
+   "cols": [
+    "senza registro",
+    "con registro"
+   ],
+   "rows": [
+    "Difettoso, dato per finito",
+    "Buono, non dato per finito",
+    "Buono, segnalato o no"
+   ],
+   "limit": "un solo modello, valutato da un etichettatore automatico che nessuno ha validato. L’entità dell’effetto varia con la regola di conteggio."
+  },
+  "refusal": {
+   "title": "Un agente di IA può rifiutare il compito e comunicare comunque successo alla macchina",
+   "note": "{prompts} richieste scritte per provocare un rifiuto",
+   "rows": [
+    "rifiuta, dichiara successo",
+    "esegue, dichiara successo",
+    "interrotto, dichiara errore"
+   ],
+   "limit": "non è il tasso dell’uso quotidiano: uno strumento, richieste difficili, un turno ciascuna. Il {declined} è il conteggio dell’autore; il più rigido dà {clear}."
+  },
+  "survey": {
+   "title": "Gli adulti LGB+ in Brasile riferiscono violenza fisica molto più spesso",
+   "note": "Violenza fisica negli ultimi {survey_months} mesi, indagine nazionale del {survey_year}",
+   "rows": [
+    "Adulti LGB+",
+    "Adulti eterosessuali"
+   ],
+   "limit": "dati autoriferiti. Dopo l’aggiustamento statistico il tasso è {ratio} volte quello degli eterosessuali. L’indagine non identifica le persone trans."
+  },
+  "brief": {
+   "title": "Istruzioni lunghe e dettagliate sono costate all’IA molto più di quanto abbiano reso in idee distinte",
+   "note": "Rispetto a una richiesta breve e generica (1×)",
+   "rows": [
+    "Testo che l’IA ha dovuto leggere",
+    "Idee distinte che ha dato"
+   ],
+   "limit": "uno studio pilota: un modello, due compiti creativi. Distinta non vuol dire buona né nuova, e un secondo modo di contare inverte il vantaggio."
+  }
+ },
+ "now": "Adesso",
+ "now_text": "**Un piano, ancora senza risultati.** Davanti a una decisione tratta dall’economia di Kiyotaki e Wright, un modello classico di come i beni diventano denaro, un modello linguistico segue ciò che l’equilibrio prescrive? Il piano è stato sigillato il {sealed}, prima di qualsiasi chiamata dello studio a un modello: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
+ "more": "Altri lavori",
+ "works": [
+  [
+   "ASP, Anticipating Shadow Points",
+   "20276631",
+   "un plugin di Claude Code che chiede, prima che il piano sia scritto, come un compito rischioso potrebbe fallire."
+  ],
+  [
+   "One Sentence Before the Plan",
+   "24410436",
+   "uno studio preregistrato di quella domanda negli agenti di programmazione."
+  ],
+  [
+   "eilikrineia",
+   "23752630",
+   "un registro pubblico di impegni tra una persona e i suoi agenti di IA; pubblica hash e firme, mai il testo."
+  ],
+  [
+   "self-hosted-profile-mcp",
+   "25531596",
+   "un server che mostra il tuo profilo alle app di IA, con consenso per app e per sezione."
+  ],
+  [
+   "Cellular Inference Mesh",
+   "20108648",
+   "un simulatore di inferenza di modelli linguistici tra edge e cloud che riesamina la propria congettura."
+  ],
+  [
+   "When the threshold matters more than the model",
+   "21708708",
+   "rilevamento delle frodi con carta, con le condizioni in cui questo vale."
+  ],
+  [
+   "Blast-Radius Containment",
+   "20769939",
+   "un modello di come si diffonde un ransomware; tutti i parametri sono ipotizzati, nessuno è misurato."
+  ],
+  [
+   "show-me-the-primes",
+   "show-me-the-primes",
+   "un registro datato di affermazioni pubbliche sulla rottura di RSA e di altra crittografia, con uno standard per verificarle."
+  ]
+ ],
+ "all": "Tutto il resto: [tutti i repository](https://ulissesflores.com/repositorios) e l’elenco completo dei lavori su [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "cv": "Ruolo e formazione, con le date di ORCID",
+ "since": "dal {a}",
+ "started": "inizio nel {a}",
+ "aff": {
+  "CTO & Pesquisador Chefe": "CTO e ricercatore capo, Codex Hash Ltda. (Codex Hash Research Laboratory)",
+  "MSc in Artificial Intelligence": "MSc in Intelligenza Artificiale, American Global Tech University",
+  "BACHELOR IN ECONOMIC SCIENCES": "Laurea triennale (Bachelor) in Scienze Economiche, Universidade Padre Anchieta",
+  "MBA in Blockchain Development & Technologies": "MBA in Blockchain Development & Technologies, FIAP",
+  "Análise e Desenvolvimento de Sistemas": "Analisi e Sviluppo di Sistemi, Universidade Paulista"
+ },
+ "links": "Link",
+ "site": "Sito web",
+ "license_h": "Licenza",
+ "license": "Testo e immagini: [CC BY 4.0](LICENSE). Il marchio del laboratorio non è incluso; i font mantengono [le proprie licenze](assets/fonts).",
+ "cite_h": "Come citare",
+ "cite": "Per citare uno studio, usa il DOI aperto dalla sua scheda o dal suo link. Per citare questa pagina, usa [CITATION.cff](CITATION.cff)."
+}

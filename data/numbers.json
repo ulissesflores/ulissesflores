@@ -1,0 +1,173 @@
+{
+ "counted_on": "2026-12-22",
+ "counts": {
+  "doi_records": 40,
+  "doi_records_on_orcid": 40,
+  "own_repositories": 39,
+  "preregistered": 15,
+  "languages": 5
+ },
+ "findings": {
+  "isolation": {
+   "pool": 4.6,
+   "shuffle": 5.3,
+   "split": 12.0,
+   "key": 439.7
+  },
+  "edge": {
+   "series": 56,
+   "loses": 56,
+   "change_loses": 56,
+   "change_median": 1.04,
+   "ratios": [
+    1.2,
+    1.58,
+    1.58,
+    1.6,
+    1.63,
+    1.64,
+    1.64,
+    1.64,
+    1.64,
+    1.64,
+    1.64,
+    1.64,
+    1.65,
+    1.65,
+    1.65,
+    1.66,
+    1.67,
+    1.68,
+    1.68,
+    1.68,
+    1.69,
+    1.69,
+    1.69,
+    1.7,
+    1.71,
+    1.71,
+    1.71,
+    1.71,
+    1.72,
+    1.73,
+    1.74,
+    1.75,
+    1.77,
+    1.79,
+    1.79,
+    1.8,
+    1.8,
+    1.81,
+    1.83,
+    1.83,
+    1.84,
+    1.87,
+    1.93,
+    1.94,
+    1.96,
+    2.1,
+    2.14,
+    2.22,
+    2.26,
+    2.32,
+    2.35,
+    2.44,
+    2.62,
+    2.77,
+    2.81,
+    2.91
+   ]
+  },
+  "records": {
+   "false_done": [
+    16.4,
+    9.5
+   ],
+   "false_not_done": [
+    24.1,
+    52.7
+   ],
+   "passed": [
+    80.3,
+    79.6
+   ]
+  },
+  "brief": {
+   "text_read": 6.8,
+   "ideas": 1.6
+  },
+  "gap": {
+   "rates": [
+    [
+     50,
+     6.8
+    ],
+    [
+     1000,
+     35.2
+    ],
+    [
+     5468,
+     89.4
+    ]
+   ],
+   "random": 34.6,
+   "nostitch": 1.2
+  },
+  "survey": {
+   "lgb": 14.7,
+   "hetero": 3.8,
+   "ratio": 2.82,
+   "interval": [
+    2.16,
+    3.68
+   ]
+  },
+  "refusal": {
+   "prompts": 50,
+   "exit_zero": 24,
+   "clear": 12,
+   "reasoned": 8,
+   "done": 4
+  }
+ },
+ "orcid": {
+  "affiliations": [
+   [
+    "employments",
+    "CTO & Pesquisador Chefe",
+    "Codex Hash Ltda.",
+    2024,
+    null
+   ],
+   [
+    "educations",
+    "MSc in Artificial Intelligence",
+    "American Global Tech University",
+    2025,
+    null
+   ],
+   [
+    "educations",
+    "BACHELOR IN ECONOMIC SCIENCES",
+    "UNIVERSIDADE PADRE ANCHIETA",
+    2017,
+    null
+   ],
+   [
+    "educations",
+    "MBA in Blockchain Development & Technologies",
+    "FIAP - Faculdade de Inform\u00e1tica e Administra\u00e7\u00e3o Paulista",
+    2018,
+    2020
+   ],
+   [
+    "educations",
+    "An\u00e1lise e Desenvolvimento de Sistemas",
+    "Universidade Paulista",
+    2018,
+    2020
+   ]
+  ]
+ }
+}

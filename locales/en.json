@@ -1,0 +1,185 @@
+{
+ "lang": "English",
+ "dec": ".",
+ "tho": ",",
+ "date": "{d} {m} {y}",
+ "months": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ],
+ "lab": "Codex Hash Research Laboratory",
+ "headline": [
+  "I test claims",
+  "about AI, systems",
+  "and public data."
+ ],
+ "bio": "Applied-AI researcher.",
+ "role": "CTO and Chief Researcher.",
+ "chart_title": "Forecast error of a neural network, {series} price series",
+ "baseline": "Yesterday’s price, used as the forecast",
+ "caption": [
+  "Every dot above the line is a loss:",
+  "the network lost in all {series}."
+ ],
+ "caption_narrow": "A neural network lost to it in all {series} price series.",
+ "banner_alt": "Carlos Ulisses Flores, applied-AI researcher, CTO and Chief Researcher at Codex Hash. I test claims about AI, systems and public data. Chart: in {series} price series, the error of a neural network is above that of simply repeating yesterday’s price in all {series}.",
+ "numbers": [
+  [
+   "records",
+   "with a DOI"
+  ],
+  [
+   "public",
+   "repositories"
+  ],
+  [
+   "with a written",
+   "pre-registration"
+  ],
+  [
+   "languages",
+   "on this page"
+  ]
+ ],
+ "numbers_alt": "{doi} records with a DOI, {repos} public repositories, {prereg} of them with a written pre-registration, {langs} languages on this page.",
+ "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; editions in other languages and data packages have a DOI of their own and count separately.",
+ "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). Limit: an untuned network that forecasts the price itself. The version that forecasts the daily change also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
+ "findings": "Findings, each with its limit",
+ "limit": "Limit",
+ "cards": {
+  "isolation": {
+   "title": "Splitting a service into cells can make its slowest requests far slower",
+   "note": "Time to finish for the slowest {slowest}%, in multiples of the average service time, at {load}% load: one pool against {cells} cells",
+   "rows": [
+    "One shared pool",
+    "Best of two cells",
+    "Random cell",
+    "Cell fixed per client"
+   ],
+   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and stops at a {timeout}× timeout. What cells gain, containing failures, is not shown."
+  },
+  "gap": {
+   "title": "A gap in the data can invent a mayor’s effect that does not exist",
+   "note": "False alarms of a statistical test when no mayor makes any difference and the gap falls next to a change of mayor",
+   "rows": [
+    "{n} cities",
+    "{n}, with the fix"
+   ],
+   "limit": "simulated outcomes. With gaps at random places, {random}% in {n} cities. No published result is shown to be wrong."
+  },
+  "records": {
+   "title": "Asking an AI agent to log its claims changed its words, not its work",
+   "note": "Share of all trials in one programming study",
+   "cols": [
+    "no log",
+    "with log"
+   ],
+   "rows": [
+    "Broken work reported as done",
+    "Good work not reported as done",
+    "Good work, reported or not"
+   ],
+   "limit": "one model, judged by an automatic labeller that no person validated. The size of the effect varies with the counting rule."
+  },
+  "refusal": {
+   "title": "An AI agent can decline a task and still report success to the machine",
+   "note": "{prompts} prompts written to provoke a refusal",
+   "rows": [
+    "declined, reported success",
+    "done, reported success",
+    "cut short, reported an error"
+   ],
+   "limit": "not a rate in everyday use: one tool, hard prompts, one turn each. The {declined} is the author’s count; the strictest gives {clear}."
+  },
+  "survey": {
+   "title": "LGB+ adults in Brazil report physical violence far more often",
+   "note": "Physical violence in the past {survey_months} months, national survey of {survey_year}",
+   "rows": [
+    "LGB+ adults",
+    "Heterosexual adults"
+   ],
+   "limit": "self-reported. After statistical adjustment the rate is {ratio} times as high. The survey does not identify trans people."
+  },
+  "brief": {
+   "title": "A long, detailed brief cost an AI far more than it returned in distinct ideas",
+   "note": "Compared with a short, generic request (1×)",
+   "rows": [
+    "Text the AI had to read",
+    "Distinct ideas it gave"
+   ],
+   "limit": "a pilot: one model, two creative tasks. Distinct is not good or new, and a second way of counting reverses the gain."
+  }
+ },
+ "now": "Now",
+ "now_text": "**A plan, with no result yet.** When a language model faces a decision from a Kiyotaki and Wright economy, a classic model of how goods become money, does it follow what the equilibrium prescribes? The plan was sealed on {sealed}, before any study call to a model: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
+ "more": "Other work",
+ "works": [
+  [
+   "ASP, Anticipating Shadow Points",
+   "20276631",
+   "a Claude Code plugin that asks, before the plan is written, how a risky task could fail."
+  ],
+  [
+   "One Sentence Before the Plan",
+   "24410436",
+   "a pre-registered study of that question in coding agents."
+  ],
+  [
+   "eilikrineia",
+   "23752630",
+   "a public ledger of commitments between a person and their AI agents; it publishes hashes and signatures, never the text."
+  ],
+  [
+   "self-hosted-profile-mcp",
+   "25531596",
+   "a server that shows your profile to AI apps, with consent per app and per section."
+  ],
+  [
+   "Cellular Inference Mesh",
+   "20108648",
+   "a simulator of language-model inference between edge and cloud that re-examines its own conjecture."
+  ],
+  [
+   "When the threshold matters more than the model",
+   "21708708",
+   "card-fraud detection, with the conditions under which that holds."
+  ],
+  [
+   "Blast-Radius Containment",
+   "20769939",
+   "a model of how ransomware spreads; every parameter is assumed, none measured."
+  ],
+  [
+   "show-me-the-primes",
+   "show-me-the-primes",
+   "a dated register of public claims about breaking RSA and other cryptography, with a standard for checking them."
+  ]
+ ],
+ "all": "Everything else: [all repositories](https://ulissesflores.com/repositorios) and the full list of works on [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "cv": "Role and education, with the dates on ORCID",
+ "since": "since {a}",
+ "started": "started in {a}",
+ "aff": {
+  "CTO & Pesquisador Chefe": "CTO and Chief Researcher, Codex Hash Ltda. (Codex Hash Research Laboratory)",
+  "MSc in Artificial Intelligence": "MSc in Artificial Intelligence, American Global Tech University",
+  "BACHELOR IN ECONOMIC SCIENCES": "Bachelor in Economic Sciences, Universidade Padre Anchieta",
+  "MBA in Blockchain Development & Technologies": "MBA in Blockchain Development & Technologies, FIAP",
+  "Análise e Desenvolvimento de Sistemas": "Systems Analysis and Development, Universidade Paulista"
+ },
+ "links": "Links",
+ "site": "Website",
+ "license_h": "License",
+ "license": "Text and images: [CC BY 4.0](LICENSE). The laboratory mark is not covered by it; the fonts keep [their own licenses](assets/fonts).",
+ "cite_h": "Citation",
+ "cite": "To cite a study, use the DOI its card or link opens. To cite this page, use [CITATION.cff](CITATION.cff)."
+}

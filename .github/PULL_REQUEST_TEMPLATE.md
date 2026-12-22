@@ -4,5 +4,5 @@
 
 ## Checks
 
-- [ ] Nothing frozen applies
+- [ ] I changed `locales/`, `data/` or `scripts/`, then ran `python scripts/build.py`
 - [ ] No secret, token, personal path or e-mail address in the diff

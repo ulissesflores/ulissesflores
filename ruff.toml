@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: CC-BY-4.0
+line-length = 120
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "W", "I", "UP", "B", "D"]
+# D203 and D213 contradict D211 and D212. E501: the lines that hold SVG or HTML templates stay whole.
+ignore = ["D203", "D213", "E501"]

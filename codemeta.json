@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "Ulisses Flores: GitHub profile",
-  "description": "Profile README of the author: who he is, what he builds and where his research software lives.",
+  "description": "Profile page of the author in five languages: six findings, each with its limit, and counts read by script from Zenodo, ORCID and GitHub.",
   "codeRepository": "https://github.com/ulissesflores/ulissesflores",
   "author": [
     {

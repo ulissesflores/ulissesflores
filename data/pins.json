@@ -1,0 +1,47 @@
+{
+ "isolation": {
+  "repo": "mit507-yape-architecture-sim",
+  "commit": "ab2d261f5dd41df873e624666fd8105f725d9afe",
+  "path": "assets/brand/findings-numbers.json"
+ },
+ "edge": {
+  "repo": "lstm-asset-prediction-sharpe-decoupling",
+  "commit": "900842adb180c585a66f96aa7c2c7da5ce094ba8",
+  "path": "part2/parte-ii/saida/resultados/T-B-metricas.csv"
+ },
+ "records": {
+  "repo": "eilikrineia-study",
+  "commit": "c038dfed92889fe8f4cc77099cce79f4c8335d21",
+  "path": "output/results.json"
+ },
+ "records_n": {
+  "repo": "eilikrineia-study",
+  "commit": "c038dfed92889fe8f4cc77099cce79f4c8335d21",
+  "path": "runs/study2-analysis.txt"
+ },
+ "gap": {
+  "repo": "rifle-gap-bias",
+  "commit": "45dbb392bebc4eaf62c8f5ea1429aa29cad86bc0",
+  "path": "output/results.json"
+ },
+ "survey": {
+  "repo": "lgbt-indicador-violencia",
+  "commit": "7e5d7ba6ca99e78bc22dc7fffa6c196a16ed7ff1",
+  "path": "data/pns/seguro_pns2019.csv"
+ },
+ "refusal": {
+  "repo": "anticipating-shadow-points",
+  "commit": "65639f9f332089bd158db6633e28af1c11613299",
+  "path": "data/spike-2026-07-08/trials.jsonl"
+ },
+ "refusal_labels": {
+  "repo": "anticipating-shadow-points",
+  "commit": "65639f9f332089bd158db6633e28af1c11613299",
+  "path": "data/spike-2026-07-08/adjudication.tsv"
+ },
+ "brief": {
+  "repo": "grounding-doesnt-pay",
+  "commit": "b15d70fcd0c6d43bc71163d488c3716fdd2d8c31",
+  "path": "data/pilot_scores.json"
+ }
+}
