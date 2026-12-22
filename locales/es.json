@@ -23,7 +23,7 @@
   "se afirma sobre IA,",
   "sistemas y datos públicos."
  ],
- "bio": "Investigador en IA aplicada.",
+ "bio": "Investigador en IA aplicada y economista.",
  "role": "CTO e investigador jefe.",
  "chart_title": "Error de pronóstico de una red neuronal, {series} series de precios",
  "baseline": "El precio de ayer, usado como pronóstico",
@@ -32,7 +32,7 @@
   "la red perdió en las {series}."
  ],
  "caption_narrow": "La red neuronal perdió contra él en las {series} series.",
- "banner_alt": "Carlos Ulisses Flores, investigador en IA aplicada, CTO e investigador jefe en Codex Hash. Pongo a prueba lo que se afirma sobre IA, sistemas y datos públicos. Gráfico: en {series} series de precios, el error de una red neuronal queda por encima del error de repetir sin más el precio de ayer en las {series}.",
+ "banner_alt": "Carlos Ulisses Flores, investigador en IA aplicada y economista, CTO e investigador jefe en Codex Hash. Pongo a prueba lo que se afirma sobre IA, sistemas y datos públicos. Gráfico: en {series} series de precios, el error de una red neuronal queda por encima del error de repetir sin más el precio de ayer en las {series}.",
  "numbers": [
   [
    "registros",

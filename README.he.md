@@ -2,9 +2,9 @@
 
 <div dir="rtl">
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/he/banner-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/he/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/he/banner-wide-dark.svg"><img src="assets/he/banner-wide-light.svg" width="100%" alt="Carlos Ulisses Flores, חוקר בינה מלאכותית יישומית, CTO וחוקר ראשי ב-Codex Hash. אני בודק טענות על בינה מלאכותית, מערכות ונתונים ציבוריים. תרשים: ב-56 סדרות מחירים, השגיאה של רשת עצבית גבוהה מזו של חזרה פשוטה על המחיר של אתמול, בכל 56 הסדרות."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/he/banner-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/he/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/he/banner-wide-dark.svg"><img src="assets/he/banner-wide-light.svg" width="100%" alt="Carlos Ulisses Flores, חוקר בינה מלאכותית יישומית וכלכלן, CTO וחוקר ראשי ב-Codex Hash. אני בודק טענות על בינה מלאכותית, מערכות ונתונים ציבוריים. תרשים: ב-56 סדרות מחירים, השגיאה של רשת עצבית גבוהה מזו של חזרה פשוטה על המחיר של אתמול, בכל 56 הסדרות."></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/he/numbers-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/he/numbers-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/he/numbers-wide-dark.svg"><img src="assets/he/numbers-wide-light.svg" width="100%" alt="40 רשומות עם DOI, 39 מאגרים ציבוריים, 15 מהם עם רישום מוקדם כתוב, 5 שפות בדף הזה."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/he/numbers-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/he/numbers-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/he/numbers-wide-dark.svg"><img src="assets/he/numbers-wide-light.svg" width="100%" alt="40 רשומות עם DOI, 38 מאגרים ציבוריים, 15 מהם עם רישום מוקדם כתוב, 5 שפות בדף הזה."></picture>
 
 [English](README.md) &rlm;·&rlm; [Português (Brasil)](README.pt-BR.md) &rlm;·&rlm; [Español](README.es.md) &rlm;·&rlm; [Italiano](README.it.md) &rlm;·&rlm; **עברית**
 
@@ -43,9 +43,9 @@
 
 - CTO וחוקר ראשי, Codex Hash Ltda. (Codex Hash Research Laboratory) (מאז 2024)
 - תואר שני (MSc) בבינה מלאכותית, American Global Tech University (התחלה: 2025)
-- תואר ראשון במדעי הכלכלה, Universidade Padre Anchieta (התחלה: 2017)
 - MBA in Blockchain Development & Technologies, FIAP (2018–2020)
 - ניתוח ופיתוח מערכות, Universidade Paulista (2018–2020)
+- תואר ראשון במדעי הכלכלה, Universidade Padre Anchieta (2017–2019)
 
 </details>
 

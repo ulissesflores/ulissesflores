@@ -23,7 +23,7 @@
   "si afferma su IA,",
   "sistemi e dati pubblici."
  ],
- "bio": "Ricercatore di IA applicata.",
+ "bio": "Ricercatore di IA applicata ed economista.",
  "role": "CTO e ricercatore capo.",
  "chart_title": "Errore di previsione di una rete neurale, {series} serie di prezzi",
  "baseline": "Il prezzo di ieri, usato come previsione",
@@ -32,7 +32,7 @@
   "la rete ha perso in tutte e {series}."
  ],
  "caption_narrow": "La rete neurale ha perso contro di esso in tutte e {series}.",
- "banner_alt": "Carlos Ulisses Flores, ricercatore di IA applicata, CTO e ricercatore capo presso Codex Hash. Metto alla prova ciò che si afferma su IA, sistemi e dati pubblici. Grafico: in {series} serie di prezzi, l’errore di una rete neurale è superiore a quello di ripetere semplicemente il prezzo di ieri in tutte e {series}.",
+ "banner_alt": "Carlos Ulisses Flores, ricercatore di IA applicata ed economista, CTO e ricercatore capo presso Codex Hash. Metto alla prova ciò che si afferma su IA, sistemi e dati pubblici. Grafico: in {series} serie di prezzi, l’errore di una rete neurale è superiore a quello di ripetere semplicemente il prezzo di ieri in tutte e {series}.",
  "numbers": [
   [
    "record",
