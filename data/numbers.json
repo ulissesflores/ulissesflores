@@ -3,7 +3,7 @@
  "counts": {
   "doi_records": 40,
   "doi_records_on_orcid": 40,
-  "own_repositories": 39,
+  "own_repositories": 38,
   "preregistered": 15,
   "languages": 5
  },
@@ -149,13 +149,6 @@
    ],
    [
     "educations",
-    "BACHELOR IN ECONOMIC SCIENCES",
-    "UNIVERSIDADE PADRE ANCHIETA",
-    2017,
-    null
-   ],
-   [
-    "educations",
     "MBA in Blockchain Development & Technologies",
     "FIAP - Faculdade de Inform\u00e1tica e Administra\u00e7\u00e3o Paulista",
     2018,
@@ -167,6 +160,13 @@
     "Universidade Paulista",
     2018,
     2020
+   ],
+   [
+    "educations",
+    "BACHELOR IN ECONOMIC SCIENCES",
+    "UNIVERSIDADE PADRE ANCHIETA",
+    2017,
+    2019
    ]
   ]
  }

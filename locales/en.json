@@ -23,7 +23,7 @@
   "about AI, systems",
   "and public data."
  ],
- "bio": "Applied-AI researcher.",
+ "bio": "Applied-AI researcher and economist.",
  "role": "CTO and Chief Researcher.",
  "chart_title": "Forecast error of a neural network, {series} price series",
  "baseline": "Yesterday’s price, used as the forecast",
@@ -32,7 +32,7 @@
   "the network lost in all {series}."
  ],
  "caption_narrow": "A neural network lost to it in all {series} price series.",
- "banner_alt": "Carlos Ulisses Flores, applied-AI researcher, CTO and Chief Researcher at Codex Hash. I test claims about AI, systems and public data. Chart: in {series} price series, the error of a neural network is above that of simply repeating yesterday’s price in all {series}.",
+ "banner_alt": "Carlos Ulisses Flores, applied-AI researcher and economist, CTO and Chief Researcher at Codex Hash. I test claims about AI, systems and public data. Chart: in {series} price series, the error of a neural network is above that of simply repeating yesterday’s price in all {series}.",
  "numbers": [
   [
    "records",
