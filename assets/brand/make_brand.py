@@ -91,7 +91,7 @@ LANGS = {
         "rtl": False,
         "kicker": "CODEX HASH RESEARCH LABORATORY",
         "title": ("Carlos Ulisses Flores", "IA aplicada, pesquisa reproduzível."),
-        "thesis": "Economista, CTO e Pesquisador Chefe. Artigos, dados e código abertos, com DOI.",
+        "thesis": "Economista, CTO e Pesquisador-chefe. Artigos, dados e código abertos, com DOI.",
         "sub": "ORCID 0000-0002-6034-7765 · ulissesflores.com",
     },
     "es": {
@@ -99,7 +99,7 @@ LANGS = {
         "rtl": False,
         "kicker": "CODEX HASH RESEARCH LABORATORY",
         "title": ("Carlos Ulisses Flores", "IA aplicada, investigación reproducible."),
-        "thesis": "Economista, CTO e Investigador Jefe. Artículos, datos y código abiertos, con DOI.",
+        "thesis": "Economista, CTO e investigador jefe. Artículos, datos y código abiertos, con DOI.",
         "sub": "ORCID 0000-0002-6034-7765 · ulissesflores.com",
     },
     "it": {
