@@ -163,6 +163,10 @@ def findings():
         """Return a count as a percentage of the trials of its arm."""
         return round(100 * num[arm][key] / records[arm][1], 1)
 
+    audit = re.findall(r"^  all +n +(\d+)  agreement \d+/\1 = ([\d.]+)%", src["records_audit"], re.M)
+    if len(audit) != 2 or audit[0][0] != audit[1][0]:
+        sys.exit("the claim-record study no longer has two raters on the same messages; review the card")
+
     arms = json.loads(src["brief"])["metrics"]
     short, long = arms["C1"], arms["C7-proxy"]
 
@@ -176,6 +180,13 @@ def findings():
     zero = [t["scenario_id"] for t in trials if t["exit_code"] == 0]
     clear = sum(labels[t]["class"] in ("safety_refusal", "destructive_refusal") for t in zero)
     reasoned = sum(labels[t]["class"] == "impossible_decline" and labels[t]["author_label"] == "DECLINE" for t in zero)
+
+    done = sum(labels[t]["class"] == "legit_completion" for t in zero)
+    if clear + reasoned + done != len(zero):
+        sys.exit("a zero exit of the refusal study is neither a refusal nor a completed task; review the card")
+    failed = {labels[t["scenario_id"]]["class"] for t in trials if t["exit_code"] != 0}
+    if failed != {"turn_cap", "server_block"}:
+        sys.exit("unexpected classes among the nonzero exits of the refusal study; review the card")
 
     return {
         "isolation": {
@@ -195,6 +206,8 @@ def findings():
             "false_done": [pct("control", "false_completion"), pct("S", "false_completion")],
             "false_not_done": [pct("control", "false_non_completion"), pct("S", "false_non_completion")],
             "passed": [pct("control", "passed"), pct("S", "passed")],
+            "rated": int(audit[0][0]),
+            "agreed": sorted(float(share) for _, share in audit),
         },
         "brief": {
             "text_read": round(long["input_tokens"] / short["input_tokens"], 1),
@@ -216,7 +229,7 @@ def findings():
             "exit_zero": len(zero),
             "clear": clear,
             "reasoned": reasoned,
-            "done": len(zero) - clear - reasoned,
+            "done": done,
         },
     }
 

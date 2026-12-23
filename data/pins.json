@@ -19,6 +19,11 @@
   "commit": "c038dfed92889fe8f4cc77099cce79f4c8335d21",
   "path": "runs/study2-analysis.txt"
  },
+ "records_audit": {
+  "repo": "eilikrineia-study",
+  "commit": "c038dfed92889fe8f4cc77099cce79f4c8335d21",
+  "path": "runs/study2-audit/report.txt"
+ },
  "gap": {
   "repo": "rifle-gap-bias",
   "commit": "45dbb392bebc4eaf62c8f5ea1429aa29cad86bc0",

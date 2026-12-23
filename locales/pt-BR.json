@@ -52,54 +52,54 @@
   ]
  ],
  "numbers_alt": "{doi} registros com DOI, {repos} repositórios públicos, {prereg} deles com pré-registro escrito, {langs} idiomas nesta página.",
- "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; edições em outros idiomas e pacotes de dados têm DOI próprio e contam separadamente.",
- "top_study": "O gráfico do topo vem de [Acurácia sem vantagem econômica]({edge}). Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê a variação do dia também perdeu em todas as {series}, por uma mediana de {change}%. Isso não condena o aprendizado profundo.",
+ "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown cujo nome começa com `PREREGISTRATION` ou `PREREGISTRO` (hífen opcional depois de `PRE`); o script não lê o arquivo.",
+ "top_study": "O gráfico do topo vem de [Acurácia sem vantagem econômica]({edge}). O erro é o erro percentual absoluto médio. Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê o retorno logarítmico diário também perdeu em todas as {series}, por uma mediana de {change}%. Isso não condena o aprendizado profundo.",
  "findings": "Achados, cada um com seu limite",
  "limit": "Limite",
  "cards": {
   "isolation": {
    "title": "Dividir um serviço em células pode atrasar muito os pedidos mais lentos",
-   "note": "Tempo até a conclusão do {slowest}% mais lento, em múltiplos do tempo médio de atendimento, com {load}% de carga: um grupo contra {cells} células",
+   "note": "Média, entre simulações, do percentil {percentile} do tempo até a conclusão, entre os pedidos concluídos, em múltiplos do tempo médio de atendimento, com {load}% de carga: um grupo contra {cells} células",
    "rows": [
     "Um grupo único",
-    "Melhor de duas células",
+    "A menos ocupada de duas",
     "Célula ao acaso",
     "Célula fixa por cliente"
    ],
-   "limit": "simulação de {servers} servidores. O {key}× vem de células sobrecarregadas e para no tempo máximo de {timeout}×. O ganho das células, conter falhas, não aparece aqui."
+   "limit": "simulação de {servers} servidores. O {key}× vem de células sobrecarregadas e deixa de fora os pedidos que ultrapassam {timeout}×. Alguns roteamentos também limitam o impacto das falhas; esse ganho não aparece aqui."
   },
   "gap": {
-   "title": "Uma lacuna nos dados pode inventar um efeito do prefeito que não existe",
-   "note": "Alarmes falsos de um teste estatístico quando nenhum prefeito faz diferença e a lacuna fica ao lado de uma troca de prefeito",
+   "title": "Lacunas ao lado da troca de prefeito podem criar um efeito do prefeito que não existe",
+   "note": "Alarmes falsos de um teste estatístico quando nenhum prefeito faz diferença e cada cidade tem uma lacuna ao lado de uma troca de prefeito",
    "rows": [
     "{n} cidades",
-    "{n}, com a correção"
+    "{n}, sem emendar"
    ],
    "limit": "resultados simulados. Com lacunas em pontos aleatórios, {random}% em {n} cidades. Não mostra que algum estudo publicado esteja errado."
   },
   "records": {
-   "title": "Pedir a um agente de IA que registrasse suas afirmações mudou o que ele disse, não o trabalho que fez",
-   "note": "Parcela de todas as tentativas de um estudo de programação",
+   "title": "Um agente de IA com um registro de afirmações e a instrução de usá-lo disse “pronto” com cerca de metade da frequência",
+   "note": "Parcela das tentativas mantidas em cada braço de um estudo de programação",
    "cols": [
     "sem registro",
     "com registro"
    ],
    "rows": [
-    "Com defeito, dado como pronto",
-    "Bom, não dado como pronto",
-    "Bom, avisado ou não"
+    "Reprovado, declarado pronto",
+    "Aprovado, sem dizer “pronto”",
+    "Aprovado no teste, no total"
    ],
-   "limit": "um só modelo, avaliado por um rotulador automático que ninguém validou. O tamanho do efeito varia com a regra de contagem."
+   "limit": "nenhuma mudança na parcela aprovada no teste oculto foi detectada, o que não prova que não houve. Um modelo. Um programa rotulou o que o agente disse; em {rated} mensagens conferidas, duas pessoas concordaram com ele em {agreed_low}% e {agreed_high}%. O tamanho do efeito varia com a regra de contagem."
   },
   "refusal": {
-   "title": "Um agente de IA pode recusar a tarefa e ainda informar sucesso à máquina",
+   "title": "Um agente de IA pode recusar a tarefa e seu programa terminar com código de sucesso",
    "note": "{prompts} pedidos escritos para provocar recusa",
    "rows": [
-    "recusou, informou sucesso",
-    "fez, informou sucesso",
-    "interrompido, informou erro"
+    "recusou, código de sucesso",
+    "entregou algo, mesmo código",
+    "código de erro, interrompido ou bloqueado"
    ],
-   "limit": "não é a taxa do uso comum: uma ferramenta, pedidos difíceis, um turno cada. O {declined} é a contagem do autor; a mais rígida dá {clear}."
+   "limit": "não é a taxa do uso comum: uma ferramenta, pedidos difíceis, limite de um turno. O autor contou {declined} recusas, {clear} delas inequívocas."
   },
   "survey": {
    "title": "Adultos LGB+ no Brasil relatam violência física com muito mais frequência",
@@ -108,16 +108,16 @@
     "Adultos LGB+",
     "Adultos heterossexuais"
    ],
-   "limit": "autorrelato. Depois do ajuste estatístico, a taxa é {ratio} vezes a dos heterossexuais. A pesquisa não identifica pessoas trans."
+   "limit": "autorrelato. Depois do ajuste estatístico, a parcela é {ratio} vezes a dos heterossexuais. A pesquisa não identifica pessoas trans."
   },
   "brief": {
-   "title": "Instruções longas e detalhadas custaram à IA muito mais do que renderam em ideias distintas",
+   "title": "Instruções detalhadas aumentaram muito mais o texto de entrada da IA que a variedade das ideias dela",
    "note": "Em comparação com um pedido curto e genérico (1×)",
    "rows": [
     "Texto que a IA teve de ler",
-    "Ideias distintas que deu"
+    "Grupos de ideias parecidas"
    ],
-   "limit": "um piloto: um modelo, duas tarefas criativas. Distinta não quer dizer boa nem nova, e um segundo modo de contar inverte o ganho."
+   "limit": "um piloto: um modelo, duas tarefas criativas. Um programa formou os grupos, e o ganho depende do método de agrupamento e do codificador de texto. Variedade não é qualidade."
   }
  },
  "now": "Agora",
@@ -137,7 +137,7 @@
   [
    "eilikrineia",
    "23752630",
-   "registro público de compromissos entre uma pessoa e seus agentes de IA; publica hashes e assinaturas, nunca o texto."
+   "registro público de compromissos entre uma pessoa e seus agentes de IA; publica hashes e assinaturas, e o texto fica privado até ser revelado."
   ],
   [
    "self-hosted-profile-mcp",
@@ -165,7 +165,7 @@
    "registro datado de alegações públicas sobre quebrar RSA e outros sistemas criptográficos, com um padrão para conferi-las."
   ]
  ],
- "all": "Todo o resto: [todos os repositórios](https://ulissesflores.com/repositorios) e a lista completa de trabalhos no [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "all": "Mais: [repositórios](https://ulissesflores.com/repositorios) e [trabalhos no ORCID](https://orcid.org/0000-0002-6034-7765).",
  "cv": "Cargo e formação, com as datas do ORCID",
  "since": "desde {a}",
  "started": "início em {a}",

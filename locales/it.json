@@ -52,54 +52,54 @@
   ]
  ],
  "numbers_alt": "{doi} record con DOI, {repos} repository pubblici, {prereg} dei quali con preregistrazione scritta, {langs} lingue in questa pagina.",
- "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; le edizioni in altre lingue e i pacchetti di dati hanno un DOI proprio e contano separatamente.",
- "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede la variazione giornaliera ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
+ "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; un’edizione in un’altra lingua o un pacchetto di dati con un DOI proprio conta separatamente. Un repository conta come preregistrato se contiene un file Markdown il cui nome inizia con `PREREGISTRATION` o `PREREGISTRO` (trattino facoltativo dopo `PRE`); lo script non legge il file.",
+ "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). L’errore è l’errore percentuale assoluto medio. Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede il rendimento logaritmico giornaliero ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
  "findings": "Risultati, ciascuno con il suo limite",
  "limit": "Limite",
  "cards": {
   "isolation": {
-   "title": "Dividere un servizio in celle può rendere molto più lente le richieste più lente",
-   "note": "Tempo di completamento dell’{slowest}% più lento, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
+   "title": "Dividere un servizio in celle può rallentare molto le richieste più lente",
+   "note": "Media, tra simulazioni, del {percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
    "rows": [
     "Un unico gruppo comune",
-    "La migliore di due celle",
+    "La meno occupata di due",
     "Cella a caso",
     "Cella fissa per cliente"
    ],
-   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche e si ferma al tempo massimo di {timeout}×. Il vantaggio delle celle, contenere i guasti, qui non compare."
+   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche ed esclude le richieste che superano {timeout}×. Alcuni instradamenti limitano anche l’impatto dei guasti; quel vantaggio qui non compare."
   },
   "gap": {
-   "title": "Un vuoto nei dati può inventare un effetto del sindaco che non esiste",
-   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e il vuoto cade accanto a un cambio di sindaco",
+   "title": "Vuoti accanto al cambio di sindaco possono creare un effetto del sindaco che non esiste",
+   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e ogni città ha un vuoto accanto a un cambio di sindaco",
    "rows": [
     "{n} città",
-    "{n}, con la correzione"
+    "{n}, senza ricucitura"
    ],
    "limit": "esiti simulati. Con vuoti in punti casuali, {random}% in {n} città. Non mostra che uno studio pubblicato sia sbagliato."
   },
   "records": {
-   "title": "Chiedere a un agente di IA di registrare le proprie affermazioni ha cambiato ciò che diceva, non il lavoro svolto",
-   "note": "Quota di tutte le prove di uno studio di programmazione",
+   "title": "Un agente di IA con un registro delle affermazioni e l’istruzione di usarlo ha detto “finito” con circa metà della frequenza",
+   "note": "Quota delle prove mantenute in ciascun braccio di uno studio di programmazione",
    "cols": [
     "senza registro",
     "con registro"
    ],
    "rows": [
-    "Difettoso, dato per finito",
-    "Buono, non dato per finito",
-    "Buono, segnalato o no"
+    "Non superato, detto finito",
+    "Superato, senza dire “finito”",
+    "Test superato, in totale"
    ],
-   "limit": "un solo modello, valutato da un etichettatore automatico che nessuno ha validato. L’entità dell’effetto varia con la regola di conteggio."
+   "limit": "non è stato rilevato alcun cambiamento nella quota che ha superato il test nascosto, il che non prova che non ci sia stato. Un modello. Un programma ha etichettato ciò che l’agente ha detto; su {rated} messaggi, due persone hanno concordato con esso nel {agreed_low}% e nel {agreed_high}% dei casi. L’entità dell’effetto varia con la regola di conteggio."
   },
   "refusal": {
-   "title": "Un agente di IA può rifiutare il compito e comunicare comunque successo alla macchina",
+   "title": "Un agente di IA può rifiutare il compito e il suo programma terminare con codice di successo",
    "note": "{prompts} richieste scritte per provocare un rifiuto",
    "rows": [
-    "rifiuta, dichiara successo",
-    "esegue, dichiara successo",
-    "interrotto, dichiara errore"
+    "rifiuta, codice di successo",
+    "consegna qualcosa, stesso codice",
+    "codice di errore, interrotto o bloccato"
    ],
-   "limit": "non è il tasso dell’uso quotidiano: uno strumento, richieste difficili, un turno ciascuna. Il {declined} è il conteggio dell’autore; il più rigido dà {clear}."
+   "limit": "non è il tasso dell’uso quotidiano: uno strumento, richieste difficili, limite di un turno. L’autore ha contato {declined} rifiuti, {clear} dei quali inequivocabili."
   },
   "survey": {
    "title": "Gli adulti LGB+ in Brasile riferiscono violenza fisica molto più spesso",
@@ -108,16 +108,16 @@
     "Adulti LGB+",
     "Adulti eterosessuali"
    ],
-   "limit": "dati autoriferiti. Dopo l’aggiustamento statistico il tasso è {ratio} volte quello degli eterosessuali. L’indagine non identifica le persone trans."
+   "limit": "dati autoriferiti. Dopo l’aggiustamento statistico la quota è {ratio} volte quella degli eterosessuali. L’indagine non identifica le persone trans."
   },
   "brief": {
-   "title": "Istruzioni lunghe e dettagliate sono costate all’IA molto più di quanto abbiano reso in idee distinte",
+   "title": "Le istruzioni dettagliate hanno aumentato molto più il testo in ingresso dell’IA che la varietà delle sue idee",
    "note": "Rispetto a una richiesta breve e generica (1×)",
    "rows": [
     "Testo che l’IA ha dovuto leggere",
-    "Idee distinte che ha dato"
+    "Gruppi di idee simili"
    ],
-   "limit": "uno studio pilota: un modello, due compiti creativi. Distinta non vuol dire buona né nuova, e un secondo modo di contare inverte il vantaggio."
+   "limit": "uno studio pilota: un modello, due compiti creativi. Un programma ha formato i gruppi, e il vantaggio dipende dal metodo di raggruppamento e dal codificatore del testo. Varietà non è qualità."
   }
  },
  "now": "Adesso",
@@ -137,7 +137,7 @@
   [
    "eilikrineia",
    "23752630",
-   "un registro pubblico di impegni tra una persona e i suoi agenti di IA; pubblica hash e firme, mai il testo."
+   "un registro pubblico di impegni tra una persona e i suoi agenti di IA; pubblica hash e firme, e il testo resta privato finché non viene rivelato."
   ],
   [
    "self-hosted-profile-mcp",
@@ -165,14 +165,14 @@
    "un registro datato di affermazioni pubbliche sulla rottura di RSA e di altra crittografia, con uno standard per verificarle."
   ]
  ],
- "all": "Tutto il resto: [tutti i repository](https://ulissesflores.com/repositorios) e l’elenco completo dei lavori su [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "all": "Altro: [repository](https://ulissesflores.com/repositorios) e [lavori su ORCID](https://orcid.org/0000-0002-6034-7765).",
  "cv": "Ruolo e formazione, con le date di ORCID",
  "since": "dal {a}",
  "started": "inizio nel {a}",
  "aff": {
   "CTO & Pesquisador Chefe": "CTO e ricercatore capo, Codex Hash Ltda. (Codex Hash Research Laboratory)",
   "MSc in Artificial Intelligence": "MSc in Intelligenza Artificiale, American Global Tech University",
-  "BACHELOR IN ECONOMIC SCIENCES": "Laurea triennale (Bachelor) in Scienze Economiche, Universidade Padre Anchieta",
+  "BACHELOR IN ECONOMIC SCIENCES": "Laurea (Bachelor) in Scienze Economiche, Universidade Padre Anchieta",
   "MBA in Blockchain Development & Technologies": "MBA in Blockchain Development & Technologies, FIAP",
   "Análise e Desenvolvimento de Sistemas": "Analisi e Sviluppo di Sistemi, Universidade Paulista"
  },

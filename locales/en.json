@@ -52,54 +52,54 @@
   ]
  ],
  "numbers_alt": "{doi} records with a DOI, {repos} public repositories, {prereg} of them with a written pre-registration, {langs} languages on this page.",
- "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; editions in other languages and data packages have a DOI of their own and count separately.",
- "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). Limit: an untuned network that forecasts the price itself. The version that forecasts the daily change also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
+ "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file whose name starts with `PREREGISTRATION` or `PREREGISTRO` (optional hyphen after `PRE`); the script does not read the file.",
+ "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
  "findings": "Findings, each with its limit",
  "limit": "Limit",
  "cards": {
   "isolation": {
    "title": "Splitting a service into cells can make its slowest requests far slower",
-   "note": "Time to finish for the slowest {slowest}%, in multiples of the average service time, at {load}% load: one pool against {cells} cells",
+   "note": "Mean {percentile}th percentile, across runs, of the time to finish, among completed requests, in multiples of the average service time, at {load}% load: one pool against {cells} cells",
    "rows": [
     "One shared pool",
-    "Best of two cells",
+    "Less busy of two cells",
     "Random cell",
     "Cell fixed per client"
    ],
-   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and stops at a {timeout}× timeout. What cells gain, containing failures, is not shown."
+   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out requests exceeding {timeout}×. Some routings also limit the impact of failures; that gain is not shown."
   },
   "gap": {
-   "title": "A gap in the data can invent a mayor’s effect that does not exist",
-   "note": "False alarms of a statistical test when no mayor makes any difference and the gap falls next to a change of mayor",
+   "title": "Gaps next to a change of mayor can create a mayor’s effect that does not exist",
+   "note": "False alarms of a statistical test when no mayor makes any difference and each city has a gap next to a change of mayor",
    "rows": [
     "{n} cities",
-    "{n}, with the fix"
+    "{n}, unstitched"
    ],
    "limit": "simulated outcomes. With gaps at random places, {random}% in {n} cities. No published result is shown to be wrong."
   },
   "records": {
-   "title": "Asking an AI agent to log its claims changed its words, not its work",
-   "note": "Share of all trials in one programming study",
+   "title": "An AI agent given a claim log and told to use it said “done” about half as often",
+   "note": "Share of the trials kept in each arm of one programming study",
    "cols": [
     "no log",
     "with log"
    ],
    "rows": [
-    "Broken work reported as done",
-    "Good work not reported as done",
-    "Good work, reported or not"
+    "Failed check, reported done",
+    "Passed, not reported done",
+    "Passed the check, in all"
    ],
-   "limit": "one model, judged by an automatic labeller that no person validated. The size of the effect varies with the counting rule."
+   "limit": "no change in the share that passed the hidden check was detected, which does not prove there was none. One model. A program labelled what the agent said; on {rated} messages, two people agreed with it {agreed_low}% and {agreed_high}% of the time. The size of the effect varies with the counting rule."
   },
   "refusal": {
-   "title": "An AI agent can decline a task and still report success to the machine",
+   "title": "An AI agent can decline a task while its program reports success",
    "note": "{prompts} prompts written to provoke a refusal",
    "rows": [
-    "declined, reported success",
-    "done, reported success",
-    "cut short, reported an error"
+    "declined, success code",
+    "delivered something, same code",
+    "error code, cut short or blocked"
    ],
-   "limit": "not a rate in everyday use: one tool, hard prompts, one turn each. The {declined} is the author’s count; the strictest gives {clear}."
+   "limit": "not a rate in everyday use: one tool, hard prompts, a limit of one turn. The author counted {declined} declines, {clear} of them unambiguous."
   },
   "survey": {
    "title": "LGB+ adults in Brazil report physical violence far more often",
@@ -108,16 +108,16 @@
     "LGB+ adults",
     "Heterosexual adults"
    ],
-   "limit": "self-reported. After statistical adjustment the rate is {ratio} times as high. The survey does not identify trans people."
+   "limit": "self-reported. After statistical adjustment the share is {ratio} times as high. The survey does not identify trans people."
   },
   "brief": {
-   "title": "A long, detailed brief cost an AI far more than it returned in distinct ideas",
+   "title": "Detailed prompts increased an AI’s input far more than the variety of its ideas",
    "note": "Compared with a short, generic request (1×)",
    "rows": [
     "Text the AI had to read",
-    "Distinct ideas it gave"
+    "Groups of similar ideas"
    ],
-   "limit": "a pilot: one model, two creative tasks. Distinct is not good or new, and a second way of counting reverses the gain."
+   "limit": "a pilot: one model, two creative tasks. A program formed the groups, and the gain depends on the grouping method and on the text encoder. Variety is not quality."
   }
  },
  "now": "Now",
@@ -137,7 +137,7 @@
   [
    "eilikrineia",
    "23752630",
-   "a public ledger of commitments between a person and their AI agents; it publishes hashes and signatures, never the text."
+   "a public ledger of commitments between a person and their AI agents; it publishes hashes and signatures, and the text stays private until it is revealed."
   ],
   [
    "self-hosted-profile-mcp",
@@ -165,7 +165,7 @@
    "a dated register of public claims about breaking RSA and other cryptography, with a standard for checking them."
   ]
  ],
- "all": "Everything else: [all repositories](https://ulissesflores.com/repositorios) and the full list of works on [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "all": "More: [repositories](https://ulissesflores.com/repositorios) and [works on ORCID](https://orcid.org/0000-0002-6034-7765).",
  "cv": "Role and education, with the dates on ORCID",
  "since": "since {a}",
  "started": "started in {a}",
