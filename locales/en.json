@@ -89,7 +89,7 @@
     "Passed, not reported done",
     "Passed the check, in all"
    ],
-   "limit": "no change in the share that passed the hidden check was detected, which does not prove there was none. One model. A program labelled what the agent said, and two people checked it on a small sample. The size of the effect varies with the counting rule."
+   "limit": "no change in the share that passed the hidden check was detected, which does not prove there was none. One model. A program labelled what the agent said; on {rated} messages, two people agreed with it {agreed_low}% and {agreed_high}% of the time. The size of the effect varies with the counting rule."
   },
   "refusal": {
    "title": "An AI agent can decline a task while its program reports success",

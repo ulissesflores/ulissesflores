@@ -89,7 +89,7 @@
     "Pasó, sin decir “terminado”",
     "Pasó la prueba, en total"
    ],
-   "limit": "no se detectó ningún cambio en la proporción que pasó la prueba oculta, lo que no prueba que no lo hubiera. Un solo modelo. Un programa etiquetó lo que dijo el agente, y dos personas lo comprobaron en una muestra pequeña. El tamaño del efecto varía con la regla de conteo."
+   "limit": "no se detectó ningún cambio en la proporción que pasó la prueba oculta, lo que no prueba que no lo hubiera. Un modelo. Un programa etiquetó lo que dijo el agente; en {rated} mensajes, dos personas coincidieron con él en el {agreed_low}% y el {agreed_high}%. El tamaño del efecto varía con la regla de conteo."
   },
   "refusal": {
    "title": "Un agente de IA puede rechazar la tarea y su programa terminar con código de éxito",

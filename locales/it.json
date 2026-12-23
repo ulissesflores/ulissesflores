@@ -89,7 +89,7 @@
     "Superato, senza dire “finito”",
     "Test superato, in totale"
    ],
-   "limit": "non è stato rilevato alcun cambiamento nella quota che ha superato il test nascosto, il che non prova che non ci sia stato. Un solo modello. Un programma ha etichettato ciò che l’agente ha detto, e due persone lo hanno controllato su un piccolo campione. L’entità dell’effetto varia con la regola di conteggio."
+   "limit": "non è stato rilevato alcun cambiamento nella quota che ha superato il test nascosto, il che non prova che non ci sia stato. Un modello. Un programma ha etichettato ciò che l’agente ha detto; su {rated} messaggi, due persone hanno concordato con esso nel {agreed_low}% e nel {agreed_high}% dei casi. L’entità dell’effetto varia con la regola di conteggio."
   },
   "refusal": {
    "title": "Un agente di IA può rifiutare il compito e il suo programma terminare con codice di successo",

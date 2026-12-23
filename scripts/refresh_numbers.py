@@ -163,6 +163,10 @@ def findings():
         """Return a count as a percentage of the trials of its arm."""
         return round(100 * num[arm][key] / records[arm][1], 1)
 
+    audit = re.findall(r"^  all +n +(\d+)  agreement \d+/\1 = ([\d.]+)%", src["records_audit"], re.M)
+    if len(audit) != 2 or audit[0][0] != audit[1][0]:
+        sys.exit("the claim-record study no longer has two raters on the same messages; review the card")
+
     arms = json.loads(src["brief"])["metrics"]
     short, long = arms["C1"], arms["C7-proxy"]
 
@@ -202,6 +206,8 @@ def findings():
             "false_done": [pct("control", "false_completion"), pct("S", "false_completion")],
             "false_not_done": [pct("control", "false_non_completion"), pct("S", "false_non_completion")],
             "passed": [pct("control", "passed"), pct("S", "passed")],
+            "rated": int(audit[0][0]),
+            "agreed": sorted(float(share) for _, share in audit),
         },
         "brief": {
             "text_read": round(long["input_tokens"] / short["input_tokens"], 1),
