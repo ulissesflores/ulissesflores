@@ -70,12 +70,12 @@
   },
   "gap": {
    "title": "Lacunas ao lado da troca de prefeito podem criar um efeito do prefeito que não existe",
-   "note": "Alarmes falsos de um teste estatístico quando nenhum prefeito faz diferença e cada cidade tem uma lacuna ao lado de uma troca de prefeito",
+   "note": "Alarmes falsos de um teste estatístico quando nenhum prefeito faz diferença e cada cidade tem uma lacuna ao lado de uma troca de prefeito; o teste é ao nível de {level}% e a correlação serial é {correlation}",
    "rows": [
     "{n} cidades",
     "{n}, sem emendar"
    ],
-   "limit": "resultados simulados. Com lacunas em pontos aleatórios, {random}% em {n} cidades. Não mostra que algum estudo publicado esteja errado."
+   "limit": "resultados simulados, testados com uma tradução do pacote para Python, ainda não comparada com a versão oficial em Stata. Com as lacunas de um índice real, {real}% em {real_n} cidades. Não mostra que algum estudo publicado esteja errado."
   },
   "records": {
    "title": "Um agente de IA com um registro de afirmações e a instrução de usá-lo disse “pronto” com cerca de metade da frequência",

@@ -70,12 +70,12 @@
   },
   "gap": {
    "title": "Vuoti accanto al cambio di sindaco possono creare un effetto del sindaco che non esiste",
-   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e ogni città ha un vuoto accanto a un cambio di sindaco",
+   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e ogni città ha un vuoto accanto a un cambio di sindaco; il test è al livello del {level}% e la correlazione seriale è {correlation}",
    "rows": [
     "{n} città",
     "{n}, senza ricucitura"
    ],
-   "limit": "esiti simulati. Con vuoti in punti casuali, {random}% in {n} città. Non mostra che uno studio pubblicato sia sbagliato."
+   "limit": "esiti simulati, provati con una traduzione del pacchetto in Python, non ancora confrontata con quella ufficiale in Stata. Con i vuoti di un indice reale, {real}% in {real_n} città. Non mostra che uno studio pubblicato sia sbagliato."
   },
   "records": {
    "title": "Un agente di IA con un registro delle affermazioni e l’istruzione di usarlo ha detto “finito” con circa metà della frequenza",

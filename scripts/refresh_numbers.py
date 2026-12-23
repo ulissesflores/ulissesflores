@@ -170,8 +170,10 @@ def findings():
     arms = json.loads(src["brief"])["metrics"]
     short, long = arms["C1"], arms["C7-proxy"]
 
-    gap = json.loads(src["gap"])["ado_escala"]["celulas"]
-    fix = json.loads(src["gap"])["ado_juizes"]["celulas"]["na_troca_nostitch_N5468"]
+    study = json.loads(src["gap"])
+    gap = study["ado_escala"]["celulas"]
+    real = study["ado_mascara_real"]["celulas"]["interior_costura"]
+    fix = study["ado_juizes"]["celulas"]["na_troca_nostitch_N5468"]
     pns = {(r["bloco"], r["rotulo"], r["grupo"]): r for r in csv.DictReader(io.StringIO(src["survey"]))}
     level, ratio = pns["nivel", "física", "LGB+"], pns["rp_ajustada", "física", "LGB+"]
 
@@ -215,7 +217,8 @@ def findings():
         },
         "gap": {
             "rates": [[n, gap[f"na_troca_N{n}"]["taxa_pct"]] for n in (50, 1000, 5468)],
-            "random": gap["aleatoria_N5468"]["taxa_pct"],
+            "correlation": round(study["ado_escala"]["rho"], 3),
+            "real": [real["municipios"], real["taxa_pct"]],
             "nostitch": round(100 * fix["taxa"], 1),
         },
         "survey": {

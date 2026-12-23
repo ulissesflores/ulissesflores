@@ -70,12 +70,12 @@
   },
   "gap": {
    "title": "Huecos junto al cambio de alcalde pueden crear un efecto del alcalde que no existe",
-   "note": "Falsas alarmas de una prueba estadística cuando ningún alcalde influye y cada ciudad tiene un hueco junto a un cambio de alcalde",
+   "note": "Falsas alarmas de una prueba estadística cuando ningún alcalde influye y cada ciudad tiene un hueco junto a un cambio de alcalde; la prueba es al nivel del {level}% y la correlación serial es {correlation}",
    "rows": [
     "{n} ciudades",
     "{n}, sin empalmar"
    ],
-   "limit": "resultados simulados. Con huecos en lugares al azar, {random}% en {n} ciudades. No muestra que algún estudio publicado esté equivocado."
+   "limit": "resultados simulados, probados con una traducción del paquete a Python, aún no comparada con la versión oficial en Stata. Con los huecos de un índice real, {real}% en {real_n} ciudades. No muestra que algún estudio publicado esté equivocado."
   },
   "records": {
    "title": "Un agente de IA con un registro de afirmaciones y la instrucción de usarlo dijo “terminado” con cerca de la mitad de la frecuencia",

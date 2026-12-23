@@ -70,12 +70,12 @@
   },
   "gap": {
    "title": "Gaps next to a change of mayor can create a mayor’s effect that does not exist",
-   "note": "False alarms of a statistical test when no mayor makes any difference and each city has a gap next to a change of mayor",
+   "note": "False alarms of a statistical test when no mayor makes any difference and each city has a gap next to a change of mayor; the test is at the {level}% level and the serial correlation is {correlation}",
    "rows": [
     "{n} cities",
     "{n}, unstitched"
    ],
-   "limit": "simulated outcomes. With gaps at random places, {random}% in {n} cities. No published result is shown to be wrong."
+   "limit": "simulated outcomes, tested with a Python translation of the package, not yet compared with the official Stata one. With the gaps of a real index, {real}% in {real_n} cities. No published result is shown to be wrong."
   },
   "records": {
    "title": "An AI agent given a claim log and told to use it said “done” about half as often",
