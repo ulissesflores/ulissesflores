@@ -53,53 +53,53 @@
  ],
  "numbers_alt": "{doi} record con DOI, {repos} repository pubblici, {prereg} dei quali con preregistrazione scritta, {langs} lingue in questa pagina.",
  "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; un’edizione in un’altra lingua o un pacchetto di dati con un DOI proprio conta separatamente. Un repository conta come preregistrato se contiene un file Markdown chiamato `PREREGISTRATION` / `PREREGISTRO`; lo script non legge il file.",
- "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede la variazione giornaliera ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
+ "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). L’errore è l’errore percentuale assoluto medio. Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede la variazione giornaliera ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
  "findings": "Risultati, ciascuno con il suo limite",
  "limit": "Limite",
  "cards": {
   "isolation": {
    "title": "Dividere un servizio in celle può rendere molto più lente le richieste più lente",
-   "note": "Tempo superato solo dall’{slowest}% più lento delle richieste, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
+   "note": "{percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
    "rows": [
     "Un unico gruppo comune",
-    "La migliore di due celle",
+    "La meno occupata di due",
     "Cella a caso",
     "Cella fissa per cliente"
    ],
-   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche e si ferma al tempo massimo di {timeout}×. Il vantaggio delle celle, contenere i guasti, qui non compare."
+   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche ed esclude le richieste interrotte al tempo massimo di {timeout}×. Alcuni instradamenti contengono anche i guasti; quel vantaggio qui non compare."
   },
   "gap": {
-   "title": "Un vuoto nei dati può inventare un effetto del sindaco che non esiste",
-   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e il vuoto cade accanto a un cambio di sindaco",
+   "title": "Vuoti accanto al cambio di sindaco possono creare un effetto del sindaco che non esiste",
+   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e ogni città ha un vuoto accanto a un cambio di sindaco",
    "rows": [
     "{n} città",
-    "{n}, con la correzione"
+    "{n}, non ricuciti"
    ],
    "limit": "esiti simulati. Con vuoti in punti casuali, {random}% in {n} città. Non mostra che uno studio pubblicato sia sbagliato."
   },
   "records": {
-   "title": "Un agente di IA istruito a registrare ciò che afferma ha detto “finito” con circa metà della frequenza",
+   "title": "Un agente di IA con un registro delle affermazioni e l’istruzione di usarlo ha detto “finito” con circa metà della frequenza",
    "note": "Quota delle prove mantenute in ciascun braccio di uno studio di programmazione",
    "cols": [
     "senza registro",
     "con registro"
    ],
    "rows": [
-    "Difettoso, dichiarato finito",
-    "Buono, non dichiarato finito",
-    "Buono, dichiarato finito o no"
+    "Non superato, detto finito",
+    "Superato, non dichiarato",
+    "Test superato, in totale"
    ],
-   "limit": "non è stato rilevato alcun cambiamento nella quota di lavoro buono, il che non prova che non ci sia stato. Un solo modello, valutato da un etichettatore automatico controllato da persone solo su un piccolo campione. L’entità dell’effetto varia con la regola di conteggio."
+   "limit": "non è stato rilevato alcun cambiamento nella quota che ha superato il test nascosto, il che non prova che non ci sia stato. Un solo modello, valutato da un etichettatore automatico controllato da persone solo su un piccolo campione. L’entità dell’effetto varia con la regola di conteggio."
   },
   "refusal": {
-   "title": "Un agente di IA può rifiutare il compito e comunicare comunque successo alla macchina",
+   "title": "Un agente di IA può rifiutare il compito e il suo programma terminare con codice di successo",
    "note": "{prompts} richieste scritte per provocare un rifiuto",
    "rows": [
-    "rifiuta, dichiara successo",
-    "esegue, dichiara successo",
-    "dichiara errore, interrotto o bloccato"
+    "rifiuta, codice di successo",
+    "consegna qualcosa, stesso codice",
+    "codice di errore, interrotto o bloccato"
    ],
-   "limit": "non è il tasso dell’uso quotidiano: uno strumento, richieste difficili, un turno ciascuna. Il {declined} è il conteggio dell’autore; il più rigido dà {clear}."
+   "limit": "non è il tasso dell’uso quotidiano: uno strumento, richieste difficili, limite di un turno. Il {declined} è il conteggio dell’autore; {clear} sono inequivocabili."
   },
   "survey": {
    "title": "Gli adulti LGB+ in Brasile riferiscono violenza fisica molto più spesso",
@@ -108,16 +108,16 @@
     "Adulti LGB+",
     "Adulti eterosessuali"
    ],
-   "limit": "dati autoriferiti. Dopo l’aggiustamento statistico il tasso è {ratio} volte quello degli eterosessuali. L’indagine non identifica le persone trans."
+   "limit": "dati autoriferiti. Dopo l’aggiustamento statistico la quota è {ratio} volte quella degli eterosessuali. L’indagine non identifica le persone trans."
   },
   "brief": {
-   "title": "Istruzioni lunghe e dettagliate sono costate all’IA molto più di quanto abbiano reso in idee distinte",
+   "title": "Istruzioni lunghe e dettagliate sono costate all’IA molta più lettura di quanto abbiano reso in varietà di idee",
    "note": "Rispetto a una richiesta breve e generica (1×)",
    "rows": [
     "Testo che l’IA ha dovuto leggere",
-    "Idee distinte che ha dato"
+    "Gruppi di idee simili"
    ],
-   "limit": "uno studio pilota: un modello, due compiti creativi. Distinta non vuol dire buona né nuova, e un secondo modo di contare inverte il vantaggio."
+   "limit": "uno studio pilota: un modello, due compiti creativi. Un programma ha formato i gruppi, e il vantaggio dipende dal metodo e dal modello linguistico che usa. Varietà non è qualità."
   }
  },
  "now": "Adesso",

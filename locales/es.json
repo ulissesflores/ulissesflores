@@ -53,53 +53,53 @@
  ],
  "numbers_alt": "{doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito, {langs} idiomas en esta página.",
  "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; una edición en otro idioma o un paquete de datos con DOI propio cuenta por separado. Un repositorio cuenta como prerregistrado si tiene un archivo Markdown llamado `PREREGISTRATION` / `PREREGISTRO`; el script no lee el archivo.",
- "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica la variación diaria también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
+ "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). El error es el error porcentual absoluto medio. Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica la variación diaria también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
  "findings": "Hallazgos, cada uno con su límite",
  "limit": "Límite",
  "cards": {
   "isolation": {
    "title": "Dividir un servicio en células puede volver mucho más lentas sus peticiones más lentas",
-   "note": "Tiempo que solo supera el {slowest}% más lento de las peticiones, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
+   "note": "Percentil {percentile} del tiempo de finalización, entre las peticiones completadas, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
    "rows": [
     "Un solo grupo común",
-    "La mejor de dos células",
+    "La menos ocupada de dos",
     "Célula al azar",
     "Célula fija por cliente"
    ],
-   "limit": "simulación de {servers} servidores. El {key}× viene de células sobrecargadas y se detiene en el tiempo máximo de {timeout}×. Lo que ganan las células, contener fallos, no se muestra."
+   "limit": "simulación de {servers} servidores. El {key}× viene de células sobrecargadas y deja fuera las peticiones cortadas en el tiempo máximo de {timeout}×. Algunos enrutamientos también contienen fallos; esa ventaja no se muestra."
   },
   "gap": {
-   "title": "Un hueco en los datos puede inventar un efecto del alcalde que no existe",
-   "note": "Falsas alarmas de una prueba estadística cuando ningún alcalde influye y el hueco cae junto a un cambio de alcalde",
+   "title": "Huecos junto al cambio de alcalde pueden crear un efecto del alcalde que no existe",
+   "note": "Falsas alarmas de una prueba estadística cuando ningún alcalde influye y cada ciudad tiene un hueco junto a un cambio de alcalde",
    "rows": [
     "{n} ciudades",
-    "{n}, con la corrección"
+    "{n}, sin empalmar"
    ],
    "limit": "resultados simulados. Con huecos en lugares al azar, {random}% en {n} ciudades. No muestra que algún estudio publicado esté equivocado."
   },
   "records": {
-   "title": "Un agente de IA al que se le indicó registrar lo que afirma dijo “terminado” con cerca de la mitad de la frecuencia",
+   "title": "Un agente de IA con un registro de afirmaciones y la instrucción de usarlo dijo “terminado” con cerca de la mitad de la frecuencia",
    "note": "Proporción de los intentos conservados en cada brazo de un estudio de programación",
    "cols": [
     "sin registro",
     "con registro"
    ],
    "rows": [
-    "Defectuoso, declarado terminado",
-    "Bueno, no declarado terminado",
-    "Bueno, declarado terminado o no"
+    "No pasó, declarado terminado",
+    "Pasó, no declarado",
+    "Pasó la prueba, en total"
    ],
-   "limit": "no se detectó ningún cambio en la proporción de trabajo bueno, lo que no prueba que no lo hubiera. Un solo modelo, evaluado por un etiquetador automático comprobado por personas solo en una muestra pequeña. El tamaño del efecto varía con la regla de conteo."
+   "limit": "no se detectó ningún cambio en la proporción que pasó la prueba oculta, lo que no prueba que no lo hubiera. Un solo modelo, evaluado por un etiquetador automático comprobado por personas solo en una muestra pequeña. El tamaño del efecto varía con la regla de conteo."
   },
   "refusal": {
-   "title": "Un agente de IA puede rechazar la tarea y aun así informar de éxito a la máquina",
+   "title": "Un agente de IA puede rechazar la tarea y su programa terminar con código de éxito",
    "note": "{prompts} peticiones escritas para provocar un rechazo",
    "rows": [
-    "rechazó, informó éxito",
-    "hizo, informó éxito",
-    "informó error, interrumpido o bloqueado"
+    "rechazó, código de éxito",
+    "entregó algo, mismo código",
+    "código de error, interrumpido o bloqueado"
    ],
-   "limit": "no es la tasa del uso diario: una herramienta, peticiones difíciles, un turno cada una. El {declined} es el conteo del autor; el más estricto da {clear}."
+   "limit": "no es la tasa del uso diario: una herramienta, peticiones difíciles, límite de un turno. El {declined} es el conteo del autor; {clear} son inequívocos."
   },
   "survey": {
    "title": "Los adultos LGB+ en Brasil declaran violencia física con mucha más frecuencia",
@@ -108,16 +108,16 @@
     "Adultos LGB+",
     "Adultos heterosexuales"
    ],
-   "limit": "autoinforme. Tras el ajuste estadístico, la tasa es {ratio} veces la de los heterosexuales. La encuesta no identifica a las personas trans."
+   "limit": "autoinforme. Tras el ajuste estadístico, la proporción es {ratio} veces la de los heterosexuales. La encuesta no identifica a las personas trans."
   },
   "brief": {
-   "title": "Un encargo largo y detallado le costó a la IA mucho más de lo que dio en ideas distintas",
+   "title": "Un encargo largo y detallado le costó a la IA mucha más lectura de lo que dio en variedad de ideas",
    "note": "En comparación con una petición corta y genérica (1×)",
    "rows": [
     "Texto que la IA tuvo que leer",
-    "Ideas distintas que dio"
+    "Grupos de ideas parecidas"
    ],
-   "limit": "un piloto: un modelo, dos tareas creativas. Distinta no significa buena ni nueva, y una segunda forma de contar invierte la ganancia."
+   "limit": "un piloto: un modelo, dos tareas creativas. Un programa formó los grupos, y la ganancia depende del método y del modelo de lenguaje que usa. Variedad no es calidad."
   }
  },
  "now": "Ahora",

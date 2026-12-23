@@ -247,6 +247,7 @@ def fields(L):
         "clear": F["refusal"]["clear"],
         "ratio": fmt(round(F["survey"]["ratio"], 1), L),
         **COND,
+        "percentile": 100 - COND["slowest"],
         "sealed": date(dt.date.fromisoformat(COND["sealed"]), L),
     }
 
