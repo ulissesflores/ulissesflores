@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+# Weekly checks for new versions of the GitHub Actions and the pinned Python
+# requirements used by the workflows. Updates arrive as pull requests, which the
+# CI must pass before they can be merged.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /.github/requirements
+    schedule:
+      interval: weekly
