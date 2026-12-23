@@ -59,23 +59,23 @@
  "cards": {
   "isolation": {
    "title": "Dividere un servizio in celle può rallentare molto le richieste più lente",
-   "note": "Media, tra simulazioni, del {percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
+   "note": "Media, tra simulazioni, del {percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}% e clienti ugualmente attivi: un gruppo contro {cells} celle",
    "rows": [
     "Un unico gruppo comune",
     "La meno occupata di due",
     "Cella a caso",
     "Cella fissa per cliente"
    ],
-   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche ed esclude le richieste che superano {timeout}×. Alcuni instradamenti limitano anche l’impatto dei guasti; quel vantaggio qui non compare."
+   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche ed esclude le richieste che superano {timeout}×. Con clienti diseguali, anche la meno occupata di due può diventare lenta. Alcuni instradamenti limitano anche l’impatto dei guasti; quel vantaggio qui non compare."
   },
   "gap": {
    "title": "Vuoti accanto al cambio di sindaco possono creare un effetto del sindaco che non esiste",
-   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e ogni città ha un vuoto accanto a un cambio di sindaco",
+   "note": "Falsi allarmi di un test statistico quando nessun sindaco fa differenza e ogni città ha un vuoto accanto a un cambio di sindaco; il test è al livello del {level}% e la correlazione seriale è {correlation}",
    "rows": [
     "{n} città",
     "{n}, senza ricucitura"
    ],
-   "limit": "esiti simulati. Con vuoti in punti casuali, {random}% in {n} città. Non mostra che uno studio pubblicato sia sbagliato."
+   "limit": "esiti simulati, provati con una traduzione del pacchetto in Python, non ancora confrontata con quella ufficiale in Stata. Con i vuoti di un indice reale, {real}% in {real_n} città. Non mostra che uno studio pubblicato sia sbagliato."
   },
   "records": {
    "title": "Un agente di IA con un registro delle affermazioni e l’istruzione di usarlo ha detto “finito” con circa metà della frequenza",
