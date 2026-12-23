@@ -52,13 +52,13 @@
   ]
  ],
  "numbers_alt": "{doi} record con DOI, {repos} repository pubblici, {prereg} dei quali con preregistrazione scritta, {langs} lingue in questa pagina.",
- "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; un’edizione in un’altra lingua o un pacchetto di dati con un DOI proprio conta separatamente. Un repository conta come preregistrato se contiene un file Markdown chiamato `PREREGISTRATION` / `PREREGISTRO`; lo script non legge il file.",
+ "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; un’edizione in un’altra lingua o un pacchetto di dati con un DOI proprio conta separatamente. Un repository conta come preregistrato se contiene un file Markdown il cui nome inizia con `PREREGISTRATION` o `PREREGISTRO` (trattino facoltativo dopo `PRE`); lo script non legge il file.",
  "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). L’errore è l’errore percentuale assoluto medio. Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede il rendimento logaritmico giornaliero ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
  "findings": "Risultati, ciascuno con il suo limite",
  "limit": "Limite",
  "cards": {
   "isolation": {
-   "title": "Dividere un servizio in celle può rendere molto più lente le richieste più lente",
+   "title": "Dividere un servizio in celle può rallentare molto le richieste più lente",
    "note": "Media, tra simulazioni, del {percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
    "rows": [
     "Un unico gruppo comune",

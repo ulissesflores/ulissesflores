@@ -6,7 +6,7 @@
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
-<sub>Counted on 22 December 2026 by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file named `PREREGISTRATION` / `PREREGISTRO`; the script does not read the file. The chart at the top comes from [Accuracy without economic edge](https://doi.org/10.5281/zenodo.25532860). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all 56, by a median of 4%. This does not condemn deep learning.</sub>
+<sub>Counted on 22 December 2026 by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file whose name starts with `PREREGISTRATION` or `PREREGISTRO` (optional hyphen after `PRE`); the script does not read the file. The chart at the top comes from [Accuracy without economic edge](https://doi.org/10.5281/zenodo.25532860). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all 56, by a median of 4%. This does not condemn deep learning.</sub>
 
 ## Findings, each with its limit
 

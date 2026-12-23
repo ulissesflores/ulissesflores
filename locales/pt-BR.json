@@ -52,7 +52,7 @@
   ]
  ],
  "numbers_alt": "{doi} registros com DOI, {repos} repositórios públicos, {prereg} deles com pré-registro escrito, {langs} idiomas nesta página.",
- "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown chamado `PREREGISTRATION` / `PREREGISTRO`; o script não lê o arquivo.",
+ "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown cujo nome começa com `PREREGISTRATION` ou `PREREGISTRO` (hífen opcional depois de `PRE`); o script não lê o arquivo.",
  "top_study": "O gráfico do topo vem de [Acurácia sem vantagem econômica]({edge}). O erro é o erro percentual absoluto médio. Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê o retorno logarítmico diário também perdeu em todas as {series}, por uma mediana de {change}%. Isso não condena o aprendizado profundo.",
  "findings": "Achados, cada um com seu limite",
  "limit": "Limite",

@@ -52,13 +52,13 @@
   ]
  ],
  "numbers_alt": "{doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito, {langs} idiomas en esta página.",
- "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; una edición en otro idioma o un paquete de datos con DOI propio cuenta por separado. Un repositorio cuenta como prerregistrado si tiene un archivo Markdown llamado `PREREGISTRATION` / `PREREGISTRO`; el script no lee el archivo.",
+ "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; una edición en otro idioma o un paquete de datos con DOI propio cuenta por separado. Un repositorio cuenta como prerregistrado si tiene un archivo Markdown cuyo nombre empieza por `PREREGISTRATION` o `PREREGISTRO` (guion opcional después de `PRE`); el script no lee el archivo.",
  "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). El error es el error porcentual absoluto medio. Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica el rendimiento logarítmico diario también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
  "findings": "Hallazgos, cada uno con su límite",
  "limit": "Límite",
  "cards": {
   "isolation": {
-   "title": "Dividir un servicio en células puede volver mucho más lentas sus peticiones más lentas",
+   "title": "Dividir un servicio en células puede retrasar mucho las peticiones más lentas",
    "note": "Media, entre simulaciones, del percentil {percentile} del tiempo de finalización, entre las peticiones completadas, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
    "rows": [
     "Un solo grupo común",
