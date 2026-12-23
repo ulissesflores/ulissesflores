@@ -6,7 +6,7 @@
 
 [English](README.md) · **Português (Brasil)** · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
-<sub>Contado em 22 de dezembro de 2026 por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; edições em outros idiomas e pacotes de dados têm DOI próprio e contam separadamente. Um repositório conta como pré-registrado se tem um arquivo com esse nome; o script não lê o arquivo. O gráfico do topo vem de [Acurácia sem vantagem econômica](https://doi.org/10.5281/zenodo.25532921). Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê a variação do dia também perdeu em todas as 56, por uma mediana de 4%. Isso não condena o aprendizado profundo.</sub>
+<sub>Contado em 22 de dezembro de 2026 por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown chamado `PREREGISTRATION` / `PREREGISTRO`; o script não lê o arquivo. O gráfico do topo vem de [Acurácia sem vantagem econômica](https://doi.org/10.5281/zenodo.25532921). Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê a variação do dia também perdeu em todas as 56, por uma mediana de 4%. Isso não condena o aprendizado profundo.</sub>
 
 ## Achados, cada um com seu limite
 

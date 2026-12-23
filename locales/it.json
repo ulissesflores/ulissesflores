@@ -52,7 +52,7 @@
   ]
  ],
  "numbers_alt": "{doi} record con DOI, {repos} repository pubblici, {prereg} dei quali con preregistrazione scritta, {langs} lingue in questa pagina.",
- "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; le edizioni in altre lingue e i pacchetti di dati hanno un DOI proprio e contano separatamente. Un repository conta come preregistrato se contiene un file con quel nome; lo script non legge il file.",
+ "counted": "Conteggio del {date}, fatto da [uno script](scripts/refresh_numbers.py) che legge Zenodo, ORCID e GitHub. Fork e repository archiviati sono esclusi; un’edizione in un’altra lingua o un pacchetto di dati con un DOI proprio conta separatamente. Un repository conta come preregistrato se contiene un file Markdown chiamato `PREREGISTRATION` / `PREREGISTRO`; lo script non legge il file.",
  "top_study": "Il grafico in alto viene da [Accuracy without economic edge]({edge}). Limite: una rete non ottimizzata che prevede il prezzo stesso. Anche la versione che prevede la variazione giornaliera ha perso in tutte e {series}, con uno scarto mediano del {change}%. Questo non condanna il deep learning.",
  "findings": "Risultati, ciascuno con il suo limite",
  "limit": "Limite",
@@ -89,7 +89,7 @@
     "Buono, non dichiarato finito",
     "Buono, dichiarato finito o no"
    ],
-   "limit": "non è stato rilevato alcun cambiamento nella quota di lavoro buono, il che non prova che non ci sia stato. Un solo modello, valutato da un etichettatore automatico che delle persone hanno controllato solo su un piccolo campione. L’entità dell’effetto varia con la regola di conteggio."
+   "limit": "non è stato rilevato alcun cambiamento nella quota di lavoro buono, il che non prova che non ci sia stato. Un solo modello, valutato da un etichettatore automatico controllato da persone solo su un piccolo campione. L’entità dell’effetto varia con la regola di conteggio."
   },
   "refusal": {
    "title": "Un agente di IA può rifiutare il compito e comunicare comunque successo alla macchina",

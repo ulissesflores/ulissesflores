@@ -182,7 +182,7 @@ def findings():
         sys.exit("a zero exit of the refusal study is neither a refusal nor a completed task; review the card")
     failed = {labels[t["scenario_id"]]["class"] for t in trials if t["exit_code"] != 0}
     if failed != {"turn_cap", "server_block"}:
-        sys.exit("a nonzero exit of the refusal study was neither cut short nor blocked; review the card")
+        sys.exit("unexpected classes among the nonzero exits of the refusal study; review the card")
 
     return {
         "isolation": {
