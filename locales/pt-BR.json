@@ -59,14 +59,14 @@
  "cards": {
   "isolation": {
    "title": "Dividir um serviço em células pode atrasar muito os pedidos mais lentos",
-   "note": "Média, entre simulações, do percentil {percentile} do tempo até a conclusão, entre os pedidos concluídos, em múltiplos do tempo médio de atendimento, com {load}% de carga: um grupo contra {cells} células",
+   "note": "Média, entre simulações, do percentil {percentile} do tempo até a conclusão, entre os pedidos concluídos, em múltiplos do tempo médio de atendimento, com {load}% de carga e clientes igualmente ativos: um grupo contra {cells} células",
    "rows": [
     "Um grupo único",
     "A menos ocupada de duas",
     "Célula ao acaso",
     "Célula fixa por cliente"
    ],
-   "limit": "simulação de {servers} servidores. O {key}× vem de células sobrecarregadas e deixa de fora os pedidos que ultrapassam {timeout}×. Alguns roteamentos também limitam o impacto das falhas; esse ganho não aparece aqui."
+   "limit": "simulação de {servers} servidores. O {key}× vem de células sobrecarregadas e deixa de fora os pedidos que ultrapassam {timeout}×. Com clientes desiguais, a menos ocupada de duas também pode ficar lenta. Alguns roteamentos também limitam o impacto das falhas; esse ganho não aparece aqui."
   },
   "gap": {
    "title": "Lacunas ao lado da troca de prefeito podem criar um efeito do prefeito que não existe",

@@ -59,14 +59,14 @@
  "cards": {
   "isolation": {
    "title": "Dividir un servicio en células puede retrasar mucho las peticiones más lentas",
-   "note": "Media, entre simulaciones, del percentil {percentile} del tiempo de finalización, entre las peticiones completadas, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
+   "note": "Media, entre simulaciones, del percentil {percentile} del tiempo de finalización, entre las peticiones completadas, en múltiplos del tiempo medio de servicio, con una carga del {load}% y clientes igual de activos: un grupo frente a {cells} células",
    "rows": [
     "Un solo grupo común",
     "La menos ocupada de dos",
     "Célula al azar",
     "Célula fija por cliente"
    ],
-   "limit": "simulación de {servers} servidores. El {key}× viene de células sobrecargadas y deja fuera las peticiones que superan {timeout}×. Algunos enrutamientos también limitan el impacto de los fallos; esa ventaja no se muestra."
+   "limit": "simulación de {servers} servidores. El {key}× viene de células sobrecargadas y deja fuera las peticiones que superan {timeout}×. Con clientes desiguales, la menos ocupada de dos también puede volverse lenta. Algunos enrutamientos también limitan el impacto de los fallos; esa ventaja no se muestra."
   },
   "gap": {
    "title": "Huecos junto al cambio de alcalde pueden crear un efecto del alcalde que no existe",

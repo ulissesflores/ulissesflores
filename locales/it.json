@@ -59,14 +59,14 @@
  "cards": {
   "isolation": {
    "title": "Dividere un servizio in celle può rallentare molto le richieste più lente",
-   "note": "Media, tra simulazioni, del {percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}%: un gruppo contro {cells} celle",
+   "note": "Media, tra simulazioni, del {percentile}º percentile del tempo di completamento, tra le richieste completate, in multipli del tempo medio di servizio, con un carico dell’{load}% e clienti ugualmente attivi: un gruppo contro {cells} celle",
    "rows": [
     "Un unico gruppo comune",
     "La meno occupata di due",
     "Cella a caso",
     "Cella fissa per cliente"
    ],
-   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche ed esclude le richieste che superano {timeout}×. Alcuni instradamenti limitano anche l’impatto dei guasti; quel vantaggio qui non compare."
+   "limit": "simulazione di {servers} server. Il {key}× viene da celle sovraccariche ed esclude le richieste che superano {timeout}×. Con clienti diseguali, anche la meno occupata di due può diventare lenta. Alcuni instradamenti limitano anche l’impatto dei guasti; quel vantaggio qui non compare."
   },
   "gap": {
    "title": "Vuoti accanto al cambio di sindaco possono creare un effetto del sindaco che non esiste",

@@ -59,14 +59,14 @@
  "cards": {
   "isolation": {
    "title": "Splitting a service into cells can make its slowest requests far slower",
-   "note": "Mean {percentile}th percentile, across runs, of the time to finish, among completed requests, in multiples of the average service time, at {load}% load: one pool against {cells} cells",
+   "note": "Mean {percentile}th percentile, across runs, of the time to finish, among completed requests, in multiples of the average service time, at {load}% load and with equally active clients: one pool against {cells} cells",
    "rows": [
     "One shared pool",
     "Less busy of two cells",
     "Random cell",
     "Cell fixed per client"
    ],
-   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out requests exceeding {timeout}×. Some routings also limit the impact of failures; that gain is not shown."
+   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out requests exceeding {timeout}×. With unequal clients, the less busy of two can also become slow. Some routings also limit the impact of failures; that gain is not shown."
   },
   "gap": {
    "title": "Gaps next to a change of mayor can create a mayor’s effect that does not exist",
