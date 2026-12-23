@@ -184,9 +184,7 @@ class Svg:
     def bar(self, x, y, w, fill, i):
         """Draw a bar that grows from its baseline."""
         side = "right" if self.rtl else "left"
-        self.rect(
-            x, y, max(w, 2.5), 15, fill, 3, f' class="b" style="transform-origin:{side};animation-delay:{i * 90}ms"'
-        )
+        self.rect(x, y, w, 15, fill, 3, f' class="b" style="transform-origin:{side};animation-delay:{i * 90}ms"')
 
     def rule(self, x, y, w, h=1.0, fill=None):
         """Draw a horizontal rule."""
@@ -339,7 +337,7 @@ def bars(s, y, rows, top, unit):
     room = W - P - x - number - 7
     for i, (text, value, hot) in enumerate(rows):
         s.text(P, y + 13, text, "body", SMALL, s.t["ink"], maxw=label + 1)
-        w = max(room * value / top, 2.5)
+        w = room * value / top
         s.bar(x, y, w, s.t["acc"] if hot else s.t["soft"], i)
         s.text(x + w + 7, y + 13, unit(value), "bold", SMALL, s.t["ink"])
         y += 29

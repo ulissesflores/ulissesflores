@@ -52,14 +52,14 @@
   ]
  ],
  "numbers_alt": "{doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito, {langs} idiomas en esta página.",
- "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; las ediciones en otros idiomas y los paquetes de datos tienen DOI propio y cuentan por separado.",
+ "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; las ediciones en otros idiomas y los paquetes de datos tienen DOI propio y cuentan por separado. El prerregistro se cuenta por el nombre de su archivo.",
  "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica la variación diaria también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
  "findings": "Hallazgos, cada uno con su límite",
  "limit": "Límite",
  "cards": {
   "isolation": {
    "title": "Dividir un servicio en células puede volver mucho más lentas sus peticiones más lentas",
-   "note": "Tiempo de finalización del {slowest}% más lento, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
+   "note": "Tiempo que solo supera el {slowest}% más lento de las peticiones, en múltiplos del tiempo medio de servicio, con una carga del {load}%: un grupo frente a {cells} células",
    "rows": [
     "Un solo grupo común",
     "La mejor de dos células",
@@ -78,18 +78,18 @@
    "limit": "resultados simulados. Con huecos en lugares al azar, {random}% en {n} ciudades. No muestra que algún estudio publicado esté equivocado."
   },
   "records": {
-   "title": "Pedir a un agente de IA que registrara sus afirmaciones cambió lo que dijo, no el trabajo que hizo",
-   "note": "Proporción de todos los intentos de un estudio de programación",
+   "title": "Un agente de IA al que se le indicó registrar lo que afirma dijo “terminado” con cerca de la mitad de la frecuencia",
+   "note": "Proporción de los intentos conservados en cada brazo de un estudio de programación",
    "cols": [
     "sin registro",
     "con registro"
    ],
    "rows": [
-    "Defectuoso, dado por hecho",
-    "Bueno, no dado por hecho",
-    "Bueno, avisado o no"
+    "Defectuoso, declarado terminado",
+    "Bueno, no declarado terminado",
+    "Bueno, declarado terminado o no"
    ],
-   "limit": "un solo modelo, evaluado por un etiquetador automático que nadie validó. El tamaño del efecto varía con la regla de conteo."
+   "limit": "no se detectó ningún cambio en la proporción de trabajo bueno, lo que no prueba que no lo hubiera. Un solo modelo, evaluado por un etiquetador automático que nadie validó. El tamaño del efecto varía con la regla de conteo."
   },
   "refusal": {
    "title": "Un agente de IA puede rechazar la tarea y aun así informar de éxito a la máquina",
@@ -97,7 +97,7 @@
    "rows": [
     "rechazó, informó éxito",
     "hizo, informó éxito",
-    "interrumpido, informó error"
+    "informó error, interrumpido o bloqueado"
    ],
    "limit": "no es la tasa del uso diario: una herramienta, peticiones difíciles, un turno cada una. El {declined} es el conteo del autor; el más estricto da {clear}."
   },
@@ -137,7 +137,7 @@
   [
    "eilikrineia",
    "23752630",
-   "un registro público de compromisos entre una persona y sus agentes de IA; publica hashes y firmas, nunca el texto."
+   "un registro público de compromisos entre una persona y sus agentes de IA; publica hashes y firmas, y el texto queda privado hasta que se revela."
   ],
   [
    "self-hosted-profile-mcp",
@@ -165,7 +165,7 @@
    "un registro fechado de afirmaciones públicas sobre romper RSA y otros sistemas criptográficos, con un estándar para comprobarlas."
   ]
  ],
- "all": "Todo lo demás: [todos los repositorios](https://ulissesflores.com/repositorios) y la lista completa de trabajos en [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "all": "Más: [repositorios](https://ulissesflores.com/repositorios) y [trabajos en ORCID](https://orcid.org/0000-0002-6034-7765).",
  "cv": "Cargo y formación, con las fechas de ORCID",
  "since": "desde {a}",
  "started": "inicio en {a}",

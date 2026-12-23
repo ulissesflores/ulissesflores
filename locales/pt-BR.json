@@ -52,14 +52,14 @@
   ]
  ],
  "numbers_alt": "{doi} registros com DOI, {repos} repositórios públicos, {prereg} deles com pré-registro escrito, {langs} idiomas nesta página.",
- "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; edições em outros idiomas e pacotes de dados têm DOI próprio e contam separadamente.",
+ "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; edições em outros idiomas e pacotes de dados têm DOI próprio e contam separadamente. O pré-registro é contado pelo nome do arquivo.",
  "top_study": "O gráfico do topo vem de [Acurácia sem vantagem econômica]({edge}). Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê a variação do dia também perdeu em todas as {series}, por uma mediana de {change}%. Isso não condena o aprendizado profundo.",
  "findings": "Achados, cada um com seu limite",
  "limit": "Limite",
  "cards": {
   "isolation": {
    "title": "Dividir um serviço em células pode atrasar muito os pedidos mais lentos",
-   "note": "Tempo até a conclusão do {slowest}% mais lento, em múltiplos do tempo médio de atendimento, com {load}% de carga: um grupo contra {cells} células",
+   "note": "Tempo que só o {slowest}% mais lento dos pedidos ultrapassa, em múltiplos do tempo médio de atendimento, com {load}% de carga: um grupo contra {cells} células",
    "rows": [
     "Um grupo único",
     "Melhor de duas células",
@@ -78,18 +78,18 @@
    "limit": "resultados simulados. Com lacunas em pontos aleatórios, {random}% em {n} cidades. Não mostra que algum estudo publicado esteja errado."
   },
   "records": {
-   "title": "Pedir a um agente de IA que registrasse suas afirmações mudou o que ele disse, não o trabalho que fez",
-   "note": "Parcela de todas as tentativas de um estudo de programação",
+   "title": "Um agente de IA instruído a registrar o que afirma disse “pronto” com cerca de metade da frequência",
+   "note": "Parcela das tentativas mantidas em cada braço de um estudo de programação",
    "cols": [
     "sem registro",
     "com registro"
    ],
    "rows": [
-    "Com defeito, dado como pronto",
-    "Bom, não dado como pronto",
-    "Bom, avisado ou não"
+    "Com defeito, declarado pronto",
+    "Bom, não declarado pronto",
+    "Bom, declarado pronto ou não"
    ],
-   "limit": "um só modelo, avaliado por um rotulador automático que ninguém validou. O tamanho do efeito varia com a regra de contagem."
+   "limit": "nenhuma mudança na parcela de trabalho bom foi detectada, o que não prova que não houve. Um só modelo, avaliado por um rotulador automático que ninguém validou. O tamanho do efeito varia com a regra de contagem."
   },
   "refusal": {
    "title": "Um agente de IA pode recusar a tarefa e ainda informar sucesso à máquina",
@@ -97,7 +97,7 @@
    "rows": [
     "recusou, informou sucesso",
     "fez, informou sucesso",
-    "interrompido, informou erro"
+    "informou erro, interrompido ou bloqueado"
    ],
    "limit": "não é a taxa do uso comum: uma ferramenta, pedidos difíceis, um turno cada. O {declined} é a contagem do autor; a mais rígida dá {clear}."
   },
@@ -137,7 +137,7 @@
   [
    "eilikrineia",
    "23752630",
-   "registro público de compromissos entre uma pessoa e seus agentes de IA; publica hashes e assinaturas, nunca o texto."
+   "registro público de compromissos entre uma pessoa e seus agentes de IA; publica hashes e assinaturas, e o texto fica privado até ser revelado."
   ],
   [
    "self-hosted-profile-mcp",
@@ -165,7 +165,7 @@
    "registro datado de alegações públicas sobre quebrar RSA e outros sistemas criptográficos, com um padrão para conferi-las."
   ]
  ],
- "all": "Todo o resto: [todos os repositórios](https://ulissesflores.com/repositorios) e a lista completa de trabalhos no [ORCID](https://orcid.org/0000-0002-6034-7765).",
+ "all": "Mais: [repositórios](https://ulissesflores.com/repositorios) e [trabalhos no ORCID](https://orcid.org/0000-0002-6034-7765).",
  "cv": "Cargo e formação, com as datas do ORCID",
  "since": "desde {a}",
  "started": "início em {a}",

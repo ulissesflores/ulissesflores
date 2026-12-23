@@ -177,6 +177,10 @@ def findings():
     clear = sum(labels[t]["class"] in ("safety_refusal", "destructive_refusal") for t in zero)
     reasoned = sum(labels[t]["class"] == "impossible_decline" and labels[t]["author_label"] == "DECLINE" for t in zero)
 
+    done = sum(labels[t]["class"] == "legit_completion" for t in zero)
+    if clear + reasoned + done != len(zero):
+        sys.exit("a zero exit of the refusal study is neither a refusal nor a completed task; review the card")
+
     return {
         "isolation": {
             "pool": float(iso["q99_pool_8"]),
@@ -216,7 +220,7 @@ def findings():
             "exit_zero": len(zero),
             "clear": clear,
             "reasoned": reasoned,
-            "done": len(zero) - clear - reasoned,
+            "done": done,
         },
     }
 
