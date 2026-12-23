@@ -53,20 +53,20 @@
  ],
  "numbers_alt": "{doi} records with a DOI, {repos} public repositories, {prereg} of them with a written pre-registration, {langs} languages on this page.",
  "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file named `PREREGISTRATION` / `PREREGISTRO`; the script does not read the file.",
- "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily change also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
+ "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
  "findings": "Findings, each with its limit",
  "limit": "Limit",
  "cards": {
   "isolation": {
    "title": "Splitting a service into cells can make its slowest requests far slower",
-   "note": "{percentile}th percentile of the time to finish, among completed requests, in multiples of the average service time, at {load}% load: one pool against {cells} cells",
+   "note": "Mean {percentile}th percentile, across runs, of the time to finish, among completed requests, in multiples of the average service time, at {load}% load: one pool against {cells} cells",
    "rows": [
     "One shared pool",
     "Less busy of two cells",
     "Random cell",
     "Cell fixed per client"
    ],
-   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out the requests cut off at the {timeout}× timeout. Some routings also contain failures; that gain is not shown."
+   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out requests exceeding {timeout}×. Some routings also limit the impact of failures; that gain is not shown."
   },
   "gap": {
    "title": "Gaps next to a change of mayor can create a mayor’s effect that does not exist",
@@ -89,17 +89,17 @@
     "Passed, not reported done",
     "Passed the check, in all"
    ],
-   "limit": "no change in the share that passed the hidden check was detected, which does not prove there was none. One model, judged by an automatic labeller that people checked only on a small sample. The size of the effect varies with the counting rule."
+   "limit": "no change in the share that passed the hidden check was detected, which does not prove there was none. One model. A program labelled what the agent said, and two people checked it on a small sample. The size of the effect varies with the counting rule."
   },
   "refusal": {
-   "title": "An AI agent can decline a task while its program exits as a success",
+   "title": "An AI agent can decline a task while its program reports success",
    "note": "{prompts} prompts written to provoke a refusal",
    "rows": [
-    "declined, exit code of success",
+    "declined, success code",
     "delivered something, same code",
-    "exit code of error, cut short or blocked"
+    "error code, cut short or blocked"
    ],
-   "limit": "not a rate in everyday use: one tool, hard prompts, a limit of one turn. The {declined} is the author’s count; {clear} are unambiguous."
+   "limit": "not a rate in everyday use: one tool, hard prompts, a limit of one turn. The author counted {declined} declines, {clear} of them unambiguous."
   },
   "survey": {
    "title": "LGB+ adults in Brazil report physical violence far more often",
@@ -111,13 +111,13 @@
    "limit": "self-reported. After statistical adjustment the share is {ratio} times as high. The survey does not identify trans people."
   },
   "brief": {
-   "title": "A long, detailed brief cost an AI far more reading than it returned in variety of ideas",
+   "title": "Detailed prompts increased an AI’s input far more than the variety of its ideas",
    "note": "Compared with a short, generic request (1×)",
    "rows": [
     "Text the AI had to read",
     "Groups of similar ideas"
    ],
-   "limit": "a pilot: one model, two creative tasks. A program formed the groups, and the gain depends on the method and on the language model it uses. Variety is not quality."
+   "limit": "a pilot: one model, two creative tasks. A program formed the groups, and the gain depends on the grouping method and on the text encoder. Variety is not quality."
   }
  },
  "now": "Now",
