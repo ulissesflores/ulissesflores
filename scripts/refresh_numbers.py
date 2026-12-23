@@ -180,6 +180,9 @@ def findings():
     done = sum(labels[t]["class"] == "legit_completion" for t in zero)
     if clear + reasoned + done != len(zero):
         sys.exit("a zero exit of the refusal study is neither a refusal nor a completed task; review the card")
+    failed = {labels[t["scenario_id"]]["class"] for t in trials if t["exit_code"] != 0}
+    if failed != {"turn_cap", "server_block"}:
+        sys.exit("a nonzero exit of the refusal study was neither cut short nor blocked; review the card")
 
     return {
         "isolation": {

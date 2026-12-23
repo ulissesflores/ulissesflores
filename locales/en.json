@@ -52,7 +52,7 @@
   ]
  ],
  "numbers_alt": "{doi} records with a DOI, {repos} public repositories, {prereg} of them with a written pre-registration, {langs} languages on this page.",
- "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; editions in other languages and data packages have a DOI of their own and count separately. A pre-registration is counted by the name of its file.",
+ "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; editions in other languages and data packages have a DOI of their own and count separately. A repository counts as pre-registered if it holds a file with that name; the script does not read the file.",
  "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). Limit: an untuned network that forecasts the price itself. The version that forecasts the daily change also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
  "findings": "Findings, each with its limit",
  "limit": "Limit",
@@ -89,7 +89,7 @@
     "Good work not reported as done",
     "Good work, reported or not"
    ],
-   "limit": "no change in the share of good work was detected, which does not prove there was none. One model, judged by an automatic labeller that no person validated. The size of the effect varies with the counting rule."
+   "limit": "no change in the share of good work was detected, which does not prove there was none. One model, judged by an automatic labeller that people checked only on a small sample. The size of the effect varies with the counting rule."
   },
   "refusal": {
    "title": "An AI agent can decline a task and still report success to the machine",

@@ -506,6 +506,7 @@ def alt(key, L):
     else:
         facts = zip(K["rows"], map(times, (g["text_read"], g["ideas"])), strict=True)
     listed = "; ".join(f"{a}: {b}" for a, b in facts)
+    listed = listed[0].upper() + listed[1:]
     return f"{K['title']}. {K['note'].format(**fields(L))}. {listed}. {L['limit']}: {K['limit'].format(**fields(L))}"
 
 

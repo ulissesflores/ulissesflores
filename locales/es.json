@@ -52,7 +52,7 @@
   ]
  ],
  "numbers_alt": "{doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito, {langs} idiomas en esta página.",
- "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; las ediciones en otros idiomas y los paquetes de datos tienen DOI propio y cuentan por separado. El prerregistro se cuenta por el nombre de su archivo.",
+ "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; las ediciones en otros idiomas y los paquetes de datos tienen DOI propio y cuentan por separado. Un repositorio cuenta como prerregistrado si tiene un archivo con ese nombre; el script no lee el archivo.",
  "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica la variación diaria también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
  "findings": "Hallazgos, cada uno con su límite",
  "limit": "Límite",
@@ -89,7 +89,7 @@
     "Bueno, no declarado terminado",
     "Bueno, declarado terminado o no"
    ],
-   "limit": "no se detectó ningún cambio en la proporción de trabajo bueno, lo que no prueba que no lo hubiera. Un solo modelo, evaluado por un etiquetador automático que nadie validó. El tamaño del efecto varía con la regla de conteo."
+   "limit": "no se detectó ningún cambio en la proporción de trabajo bueno, lo que no prueba que no lo hubiera. Un solo modelo, evaluado por un etiquetador automático que personas comprobaron solo en una muestra pequeña. El tamaño del efecto varía con la regla de conteo."
   },
   "refusal": {
    "title": "Un agente de IA puede rechazar la tarea y aun así informar de éxito a la máquina",
