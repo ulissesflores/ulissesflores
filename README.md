@@ -19,6 +19,12 @@
 <a href="https://doi.org/10.5281/zenodo.21445129"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/brief-dark.svg"><img src="assets/en/brief-light.svg" width="410" alt="Detailed prompts increased an AI’s input far more than the variety of its ideas. Compared with a short, generic request (1×). Text the AI had to read: 6.8×; Groups of similar ideas: 1.6×. Limit: a pilot: one model, two creative tasks. A program formed the groups, and the gain depends on the grouping method and on the text encoder. Variety is not quality."></picture></a>
 </div>
 
+## Check this page
+
+The counts and findings above are generated from data files. In this recording a script compares them with their public sources; then a wrong count is typed into the data and the check fails until the file is restored. To repeat it, install the dependencies in `requirements.txt` and run the same commands. It is a recording, not a live status check.
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/demo/check-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/demo/check-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/demo/check-dark.gif"><img src="assets/demo/check-light.gif" width="100%" alt="Terminal recording. A script confirms that the numbers on this page match their public sources. A wrong count is then typed into the data file and the check fails, naming the five READMEs that no longer match. After the file is restored, the check and the tests pass."></picture>
+
 ## Now
 
 **A plan, with no result yet.** When a language model faces a decision from a Kiyotaki and Wright economy, a classic model of how goods become money, does it follow what the equilibrium prescribes? The plan was sealed on 22 December 2026, before any study call to a model: [Zenodo](https://doi.org/10.5281/zenodo.25537495) · [OSF](https://osf.io/5vhp6).

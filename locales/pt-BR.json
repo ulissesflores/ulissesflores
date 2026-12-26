@@ -120,6 +120,9 @@
    "limit": "um piloto: um modelo, duas tarefas criativas. Um programa formou os grupos, e o ganho depende do método de agrupamento e do codificador de texto. Variedade não é qualidade."
   }
  },
+ "check": "Verifique esta página",
+ "check_text": "As contagens e os achados acima são gerados a partir de arquivos de dados. Nesta gravação, um script os compara com as fontes públicas; depois uma contagem errada é digitada nos dados e a verificação falha até o arquivo ser restaurado. Para repetir, instale as dependências do `requirements.txt` e rode os mesmos comandos. É uma gravação, não um status em tempo real.",
+ "check_alt": "Gravação de terminal. Um script confirma que os números desta página batem com as fontes públicas. Em seguida, uma contagem errada é digitada no arquivo de dados e a verificação falha, apontando os cinco READMEs que deixaram de bater. Depois que o arquivo é restaurado, a verificação e os testes passam.",
  "now": "Agora",
  "now_text": "**Um plano, ainda sem resultado.** Diante de uma decisão tirada da economia de Kiyotaki e Wright, um modelo clássico de como bens viram dinheiro, um modelo de linguagem segue o que o equilíbrio prescreve? O plano foi selado em {sealed}, antes de qualquer chamada do estudo a um modelo: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
  "more": "Outros trabalhos",

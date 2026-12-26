@@ -19,6 +19,12 @@
 <a href="https://doi.org/10.5281/zenodo.21445129"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/es/brief-dark.svg"><img src="assets/es/brief-light.svg" width="410" alt="Las instrucciones detalladas aumentaron mucho más el texto de entrada de la IA que la variedad de sus ideas. En comparación con una petición corta y genérica (1×). Texto que la IA tuvo que leer: 6,8×; Grupos de ideas parecidas: 1,6×. Límite: un piloto: un modelo, dos tareas creativas. Un programa formó los grupos, y la ganancia depende del método de agrupación y del codificador de texto. Variedad no es calidad."></picture></a>
 </div>
 
+## Compruebe esta página
+
+Los recuentos y los hallazgos de arriba se generan a partir de archivos de datos. En esta grabación, un script los compara con sus fuentes públicas; después se teclea un recuento erróneo en los datos y la comprobación falla hasta que se restaura el archivo. Para reproducirlo, instale las dependencias de `requirements.txt` y ejecute los mismos comandos. Es una grabación, no un estado en tiempo real.
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/demo/check-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/demo/check-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/demo/check-dark.gif"><img src="assets/demo/check-light.gif" width="100%" alt="Grabación de terminal. Un script confirma que las cifras de esta página coinciden con sus fuentes públicas. Después se teclea un recuento erróneo en el archivo de datos y la comprobación falla, señalando los cinco README que ya no coinciden. Tras restaurar el archivo, la comprobación y las pruebas se completan con éxito."></picture>
+
 ## Ahora
 
 **Un plan, todavía sin resultado.** Ante una decisión tomada de la economía de Kiyotaki y Wright, un modelo clásico de cómo los bienes se vuelven dinero, ¿un modelo de lenguaje sigue lo que prescribe el equilibrio? El plan se selló el 22 de diciembre de 2026, antes de cualquier llamada del estudio a un modelo: [Zenodo](https://doi.org/10.5281/zenodo.25537495) · [OSF](https://osf.io/5vhp6).

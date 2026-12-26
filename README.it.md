@@ -19,6 +19,12 @@
 <a href="https://doi.org/10.5281/zenodo.21445129"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/it/brief-dark.svg"><img src="assets/it/brief-light.svg" width="410" alt="Le istruzioni dettagliate hanno aumentato molto più il testo in ingresso dell’IA che la varietà delle sue idee. Rispetto a una richiesta breve e generica (1×). Testo che l’IA ha dovuto leggere: 6,8×; Gruppi di idee simili: 1,6×. Limite: uno studio pilota: un modello, due compiti creativi. Un programma ha formato i gruppi, e il vantaggio dipende dal metodo di raggruppamento e dal codificatore del testo. Varietà non è qualità."></picture></a>
 </div>
 
+## Controlla questa pagina
+
+I conteggi e i risultati qui sopra sono generati a partire da file di dati. In questa registrazione uno script li confronta con le fonti pubbliche; poi si inserisce un conteggio sbagliato nei dati e il controllo fallisce finché il file non viene ripristinato. Per ripetere la verifica, installa le dipendenze in `requirements.txt` ed esegui gli stessi comandi. È una registrazione, non un controllo in tempo reale.
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/demo/check-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/demo/check-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/demo/check-dark.gif"><img src="assets/demo/check-light.gif" width="100%" alt="Registrazione del terminale. Uno script conferma che i numeri di questa pagina corrispondono alle fonti pubbliche. Poi si inserisce un conteggio sbagliato nel file di dati e il controllo fallisce, indicando i cinque README che non corrispondono più. Una volta ripristinato il file, il controllo e i test vanno a buon fine."></picture>
+
 ## Adesso
 
 **Un piano, ancora senza risultati.** Davanti a una decisione tratta dall’economia di Kiyotaki e Wright, un modello classico di come i beni diventano denaro, un modello linguistico segue ciò che l’equilibrio prescrive? Il piano è stato sigillato il 22 dicembre 2026, prima di qualsiasi chiamata dello studio a un modello: [Zenodo](https://doi.org/10.5281/zenodo.25537495) · [OSF](https://osf.io/5vhp6).

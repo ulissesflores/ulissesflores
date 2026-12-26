@@ -21,6 +21,12 @@
 <a href="https://doi.org/10.5281/zenodo.21445129"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/he/brief-dark.svg"><img src="assets/he/brief-light.svg" width="410" alt="הנחיות מפורטות הגדילו את הקלט של הבינה המלאכותית הרבה יותר מאשר את מגוון רעיונותיה. בהשוואה לבקשה קצרה וכללית (‎1×‎). טקסט שהיה עליה לקרוא: 6.8×; קבוצות של רעיונות דומים: 1.6×. מגבלה: מחקר פיילוט: מודל אחד, שתי משימות יצירתיות. תוכנה יצרה את הקבוצות, והיתרון תלוי בשיטת הקיבוץ ובמקודד הטקסט. מגוון אינו איכות."></picture></a>
 </div>
 
+## בדיקת הדף
+
+המספרים והממצאים שלמעלה מופקים מקובצי נתונים. בהקלטה הזו סקריפט משווה אותם למקורות הציבוריים; לאחר מכן מוקלד מספר שגוי בנתונים והבדיקה נכשלת עד שהקובץ ישוחזר. כדי לחזור על כך, התקינו את התלויות מתוך `requirements.txt` והריצו את אותן פקודות. זו הקלטה, לא בדיקה בזמן אמת.
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/demo/check-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/demo/check-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/demo/check-dark.gif"><img src="assets/demo/check-light.gif" width="100%" alt="הקלטת מסוף. סקריפט מאשר שהמספרים בדף הזה תואמים את המקורות הציבוריים. לאחר מכן מוקלד מספר שגוי בקובץ הנתונים והבדיקה נכשלת, ומציינת את חמשת קובצי ה־README שכבר אינם תואמים. לאחר שחזור הקובץ, בדיקת ההתאמה ובדיקות היחידה עוברות בהצלחה."></picture>
+
 ## עכשיו
 
 **תוכנית, עדיין בלי תוצאה.** כשמודל שפה ניצב מול החלטה מתוך הכלכלה של Kiyotaki ו-Wright, מודל קלאסי לאופן שבו סחורות הופכות לכסף, האם הוא פועל לפי מה ששיווי המשקל קובע? התוכנית ננעלה ב-22 בדצמבר 2026, עוד לפני שנשלחה במסגרת המחקר פנייה כלשהי למודל: [Zenodo](https://doi.org/10.5281/zenodo.25537495) &rlm;·&rlm; [OSF](https://osf.io/5vhp6).

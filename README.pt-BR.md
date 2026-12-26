@@ -19,6 +19,12 @@
 <a href="https://doi.org/10.5281/zenodo.21445129"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pt-BR/brief-dark.svg"><img src="assets/pt-BR/brief-light.svg" width="410" alt="Instruções detalhadas aumentaram muito mais o texto de entrada da IA que a variedade das ideias dela. Em comparação com um pedido curto e genérico (1×). Texto que a IA teve de ler: 6,8×; Grupos de ideias parecidas: 1,6×. Limite: um piloto: um modelo, duas tarefas criativas. Um programa formou os grupos, e o ganho depende do método de agrupamento e do codificador de texto. Variedade não é qualidade."></picture></a>
 </div>
 
+## Verifique esta página
+
+As contagens e os achados acima são gerados a partir de arquivos de dados. Nesta gravação, um script os compara com as fontes públicas; depois uma contagem errada é digitada nos dados e a verificação falha até o arquivo ser restaurado. Para repetir, instale as dependências do `requirements.txt` e rode os mesmos comandos. É uma gravação, não um status em tempo real.
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/demo/check-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/demo/check-light.png"><source media="(prefers-color-scheme: dark)" srcset="assets/demo/check-dark.gif"><img src="assets/demo/check-light.gif" width="100%" alt="Gravação de terminal. Um script confirma que os números desta página batem com as fontes públicas. Em seguida, uma contagem errada é digitada no arquivo de dados e a verificação falha, apontando os cinco READMEs que deixaram de bater. Depois que o arquivo é restaurado, a verificação e os testes passam."></picture>
+
 ## Agora
 
 **Um plano, ainda sem resultado.** Diante de uma decisão tirada da economia de Kiyotaki e Wright, um modelo clássico de como bens viram dinheiro, um modelo de linguagem segue o que o equilíbrio prescreve? O plano foi selado em 22 de dezembro de 2026, antes de qualquer chamada do estudo a um modelo: [Zenodo](https://doi.org/10.5281/zenodo.25537495) · [OSF](https://osf.io/5vhp6).

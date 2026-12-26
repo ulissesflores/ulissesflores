@@ -14,6 +14,9 @@ Claim map (no picture without a claim)
 Pictures are SVG with outlined text, so they look the same without any installed font. They move
 once, on load, and only for readers who have not asked for reduced motion. Hebrew is mirrored.
 
+The demonstration in ``assets/demo`` is not drawn here: ``assets/demo/_scene.tape`` records it from
+the commands it shows.
+
 Usage
 -----
     pip install --require-hashes -r requirements.txt
@@ -529,6 +532,18 @@ def picture(base, text, size, narrow=False):
     return f'<picture>{body}<img src="{base}-{wide}light.svg" width="{size}" alt="{text}"></picture>'
 
 
+def demo(text):
+    """Return the recorded demonstration: a GIF per theme, a still for readers who ask for less motion.
+
+    The files are recorded by ``assets/demo/check-*.tape``, not written by this script.
+    """
+    base, dark = "assets/demo/check", "(prefers-color-scheme: dark)"
+    still = "(prefers-reduced-motion: reduce)"
+    sources = [(f"{still} and {dark}", "dark.png"), (still, "light.png"), (dark, "dark.gif")]
+    body = "".join(f'<source media="{m}" srcset="{base}-{f}">' for m, f in sources)
+    return f'<picture>{body}<img src="{base}-light.gif" width="100%" alt="{text}"></picture>'
+
+
 def readme(lang):
     """Return the README of one language."""
     L, a = LANGS[lang], f"assets/{lang}"
@@ -560,6 +575,9 @@ def readme(lang):
         f"<sub>{L['counted'].format(**v)} {L['top_study'].format(**v)}</sub>",
         f"## {L['findings']}",
         f'<div align="center">\n{cards}\n</div>',
+        f"## {L['check']}",
+        L["check_text"],
+        demo(L["check_alt"]),
         f"## {L['now']}",
         L["now_text"].format(**v),
         f"## {L['more']}",
