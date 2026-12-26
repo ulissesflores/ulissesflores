@@ -19,46 +19,46 @@
  ],
  "lab": "Codex Hash Research Laboratory",
  "headline": [
-  "Eu testo afirmações",
-  "sobre IA, sistemas",
-  "e dados públicos."
+  "Cientista econômico.",
+  "Pesquiso IA, mercados",
+  "e instituições."
  ],
- "bio": "Cientista econômico e pesquisador de IA aplicada.",
- "role": "CTO e Pesquisador Chefe.",
- "chart_title": "Erro de previsão de uma rede neural, {series} séries de preços",
+ "bio": "Como funcionam, como decidem e onde falham.",
+ "role": "CTO e Pesquisador-chefe, Codex Hash.",
+ "chart_title": "O preço de ontem venceu a rede neural em {series} de {series}",
  "baseline": "O preço de ontem, usado como previsão",
  "caption": [
-  "Cada ponto acima da linha é uma derrota:",
-  "a rede perdeu em todas as {series}."
+  "Cada ponto é o erro da rede em uma série",
+  "de preços. Quanto mais alto, pior."
  ],
- "caption_narrow": "A rede neural perdeu para ele em todas as {series} séries.",
- "banner_alt": "Carlos Ulisses Flores, cientista econômico e pesquisador de IA aplicada, CTO e Pesquisador Chefe na Codex Hash. Eu testo afirmações sobre IA, sistemas e dados públicos. Gráfico: em {series} séries de preços, o erro de uma rede neural fica acima do erro de simplesmente repetir o preço de ontem em todas as {series}.",
+ "caption_narrow": "Cada ponto é o erro da rede em uma série.",
+ "banner_alt": "Carlos Ulisses Flores, cientista econômico, CTO e Pesquisador-chefe na Codex Hash. Pesquiso IA, mercados e instituições: como funcionam, como decidem e onde falham. Gráfico: em {series} séries de preços, o erro de uma rede neural fica acima do erro de simplesmente repetir o preço de ontem em todas as {series}.",
  "numbers": [
+  [
+   "trabalhos",
+   "no ORCID"
+  ],
   [
    "registros",
    "com DOI"
-  ],
-  [
-   "repositórios",
-   "públicos"
   ],
   [
    "com pré-registro",
    "escrito"
   ],
   [
-   "idiomas",
-   "nesta página"
+   "repositórios",
+   "públicos"
   ]
  ],
- "numbers_alt": "{doi} registros com DOI, {repos} repositórios públicos, {prereg} deles com pré-registro escrito, {langs} idiomas nesta página.",
+ "numbers_alt": "{orcid} trabalhos no ORCID, {doi} registros com DOI, {repos} repositórios públicos, {prereg} deles com pré-registro escrito.",
  "counted": "Contado em {date} por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown cujo nome começa com `PREREGISTRATION` ou `PREREGISTRO` (hífen opcional depois de `PRE`); o script não lê o arquivo.",
  "top_study": "O gráfico do topo vem de [Acurácia sem vantagem econômica]({edge}). O erro é o erro percentual absoluto médio. Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê o retorno logarítmico diário também perdeu em todas as {series}, por uma mediana de {change}%. Isso não condena o aprendizado profundo.",
- "findings": "Achados, cada um com seu limite",
+ "findings": "Pesquisa",
  "limit": "Limite",
  "cards": {
   "isolation": {
-   "title": "Dividir um serviço em células pode atrasar muito os pedidos mais lentos",
+   "title": "Isolar tem preço: dividir um serviço em células atrasa os pedidos mais lentos",
    "note": "Média, entre simulações, do percentil {percentile} do tempo até a conclusão, entre os pedidos concluídos, em múltiplos do tempo médio de atendimento, com {load}% de carga e clientes igualmente ativos: um grupo contra {cells} células",
    "rows": [
     "Um grupo único",
@@ -69,7 +69,7 @@
    "limit": "simulação de {servers} servidores. O {key}× vem de células sobrecarregadas e deixa de fora os pedidos que ultrapassam {timeout}×. Com clientes desiguais, a menos ocupada de duas também pode ficar lenta. Alguns roteamentos também limitam o impacto das falhas; esse ganho não aparece aqui."
   },
   "gap": {
-   "title": "Lacunas ao lado da troca de prefeito podem criar um efeito do prefeito que não existe",
+   "title": "O efeito do prefeito que não existe: lacunas nos dados o fabricam",
    "note": "Alarmes falsos de um teste estatístico quando nenhum prefeito faz diferença e cada cidade tem uma lacuna ao lado de uma troca de prefeito; o teste é ao nível de {level}% e a correlação serial é {correlation}",
    "rows": [
     "{n} cidades",
@@ -92,7 +92,7 @@
    "limit": "nenhuma mudança na parcela aprovada no teste oculto foi detectada, o que não prova que não houve. Um modelo. Um programa rotulou o que o agente disse; em {rated} mensagens conferidas, duas pessoas concordaram com ele em {agreed_low}% e {agreed_high}%. O tamanho do efeito varia com a regra de contagem."
   },
   "refusal": {
-   "title": "Um agente de IA pode recusar a tarefa e seu programa terminar com código de sucesso",
+   "title": "O agente de IA recusa a tarefa e o programa dele informa sucesso",
    "note": "{prompts} pedidos escritos para provocar recusa",
    "rows": [
     "recusou, código de sucesso",
@@ -102,7 +102,7 @@
    "limit": "não é a taxa do uso comum: uma ferramenta, pedidos difíceis, limite de um turno. O autor contou {declined} recusas, {clear} delas inequívocas."
   },
   "survey": {
-   "title": "Adultos LGB+ no Brasil relatam violência física com muito mais frequência",
+   "title": "Adultos LGB+ no Brasil relatam violência física quase quatro vezes mais",
    "note": "Violência física nos últimos {survey_months} meses, pesquisa nacional de {survey_year}",
    "rows": [
     "Adultos LGB+",
@@ -125,7 +125,7 @@
  "check_alt": "Gravação de terminal. Um script confirma que os números desta página batem com as fontes públicas. Em seguida, uma contagem errada é digitada no arquivo de dados e a verificação falha, apontando os cinco READMEs que deixaram de bater. Depois que o arquivo é restaurado, a verificação e os testes passam.",
  "counted_short": "Contado em {date} a partir de fontes públicas. [Como os números são contados e o limite do gráfico](#how-counted).",
  "tools_h": "Ferramentas para você usar",
- "tools": {"asp": {"what": "Antes de o seu agente de código mexer em algo arriscado, este plugin do Claude Code o faz listar o que pode dar errado e esperar a sua aprovação.", "fact": "Medido: o protocolo completo não superou um pedido de uma frase. Parcela dos riscos de referência listados:", "rows": ["Pedido simples", "Uma frase, sem plugin", "Plugin, protocolo completo"], "limit": "{tool_asp_tasks} pedidos de mudança, um modelo, listas de referência escritas por outros modelos. Se o código saiu melhor não foi medido.", "how": "Precisa do Claude Code. Depois de instalar, digite nele {command} seguido da sua tarefa."}, "profile": {"what": "Escreva o seu perfil uma vez e escolha, aplicativo por aplicativo, quais partes cada app de IA pode ler.", "fact": "Nomes de seções que um estranho podia ler antes de entrar, com e sem a verificação de dono:", "rows": ["Com a verificação", "Verificação removida"], "limit": "{tool_profile_profiles} perfis gerados ao acaso, {tool_profile_sections} seções no total, um servidor. A versão sem a verificação nunca foi publicada.", "how": "Precisa de git e uv. Demonstração offline com dois apps fictícios, sem servidor e sem conta."}, "bootstrap": {"what": "Configura o Claude Code no seu projeto: mostra o que encontrou, pergunta antes de escrever e consegue retirar depois.", "fact": "Se ele melhora o seu trabalho: ainda não medido.", "how": "Precisa do uv. O segundo comando só lê o seu projeto."}},
+ "tools": {"asp": {"what": "Antes de o seu agente de código mexer em algo arriscado, este plugin do Claude Code o faz listar o que pode dar errado e esperar a sua aprovação.", "fact": "Meu estudo mostrou que uma única frase faz o agente ver mais riscos que o protocolo inteiro. Parcela dos riscos de referência listados:", "rows": ["Pedido simples", "Uma frase, sem plugin", "Plugin, protocolo completo"], "limit": "{tool_asp_tasks} pedidos de mudança, um modelo, listas de referência escritas por outros modelos. Se o código saiu melhor não foi medido.", "how": "Precisa do Claude Code. Depois de instalar, digite nele {command} seguido da sua tarefa."}, "profile": {"what": "Escreva o seu perfil uma vez e escolha, aplicativo por aplicativo, quais partes cada app de IA pode ler.", "fact": "Nomes de seções que um estranho podia ler antes de entrar, com e sem a verificação de dono:", "rows": ["Com a verificação", "Verificação removida"], "limit": "{tool_profile_profiles} perfis gerados ao acaso, {tool_profile_sections} seções no total, um servidor. A versão sem a verificação nunca foi publicada.", "how": "Precisa de git e uv. Demonstração offline com dois apps fictícios, sem servidor e sem conta."}, "bootstrap": {"what": "Configura o Claude Code no seu projeto: mostra o que encontrou, pergunta antes de escrever e consegue retirar depois.", "fact": "Se ele melhora o seu trabalho: ainda não medido.", "how": "Precisa do uv. O segundo comando só lê o seu projeto."}},
  "now": "Agora",
  "now_text": "**Um plano, ainda sem resultado.** Diante de uma decisão tirada da economia de Kiyotaki e Wright, um modelo clássico de como bens viram dinheiro, um modelo de linguagem segue o que o equilíbrio prescreve? O plano foi selado em {sealed}, antes de qualquer chamada do estudo a um modelo: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
  "more": "Outros trabalhos",
@@ -176,7 +176,7 @@
  "since": "desde {a}",
  "started": "início em {a}",
  "aff": {
-  "CTO & Pesquisador Chefe": "CTO e Pesquisador Chefe, Codex Hash Ltda. (Codex Hash Research Laboratory)",
+  "CTO & Pesquisador Chefe": "CTO e Pesquisador-chefe, Codex Hash Ltda. (Codex Hash Research Laboratory)",
   "MSc in Artificial Intelligence": "Mestrado (MSc) em Inteligência Artificial, American Global Tech University",
   "BACHELOR IN ECONOMIC SCIENCES": "Bacharelado em Ciências Econômicas, Universidade Padre Anchieta",
   "MBA in Blockchain Development & Technologies": "MBA em Blockchain Development & Technologies, FIAP",

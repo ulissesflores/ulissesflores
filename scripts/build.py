@@ -240,7 +240,7 @@ def fields(L):
         "doi": C["doi_records"],
         "repos": C["own_repositories"],
         "prereg": C["preregistered"],
-        "langs": C["languages"],
+        "orcid": C["orcid_works"],
         "series": F["edge"]["series"],
         "prompts": F["refusal"]["prompts"],
         "date": date(dt.date.fromisoformat(NUM["counted_on"]), L),
@@ -301,8 +301,8 @@ def banner(L, t, rtl, narrow):
         s.mark(2, 8, 26)
         s.text(36, 27, L["lab"], "bold", 16, mut, maxw=350)
         headline(s, L, 1, 86, 45, 45, 386)
-        s.text(2, 216, "Carlos Ulisses Flores", "head", 20, ink)
-        s.text(2, 241, L["bio"], "body", 17, mut, maxw=386)
+        s.text(2, 210, L["bio"], "body", 17, ink, maxw=386)
+        s.text(2, 243, "Carlos Ulisses Flores", "head", 20, ink)
         s.text(2, 264, L["role"], "body", 17, mut, maxw=386)
         series(s, 2, 402, 386, 52, 3.4)
         s.text(2, 425, L["baseline"], "bold", 16, ink, maxw=386)
@@ -312,8 +312,8 @@ def banner(L, t, rtl, narrow):
     s.mark(4, 14, 26)
     s.text(38, 32, L["lab"], "bold", 14.5, mut)
     headline(s, L, 3, 102, 46, 47, 418)
-    s.text(4, 248, "Carlos Ulisses Flores", "head", 18.5, ink)
-    s.text(4, 273, L["bio"], "body", 15.5, mut, maxw=430)
+    s.text(4, 233, L["bio"], "body", 16.5, ink, maxw=430)
+    s.text(4, 272, "Carlos Ulisses Flores", "head", 18.5, ink)
     s.text(4, 295, L["role"], "body", 15.5, mut, maxw=430)
     s.text(462, 32, L["chart_title"].format(**v), "bold", 14, ink, maxw=374)
     series(s, 462, 228, 374, 80, 4.2)
@@ -326,7 +326,7 @@ def banner(L, t, rtl, narrow):
 def numbers(L, t, rtl, narrow):
     """Draw the four counts."""
     s = Svg(*((390, 146) if narrow else (840, 88)), t, rtl)
-    counts = (C["doi_records"], C["own_repositories"], C["preregistered"], C["languages"])
+    counts = (C["orcid_works"], C["doi_records"], C["preregistered"], C["own_repositories"])
     for i, (n, label) in enumerate(zip(counts, L["numbers"], strict=True)):
         x, y = (2 + i % 2 * 194, 52 + i // 2 * 72) if narrow else (4 + (0, 196, 418, 660)[i], 60)
         room = 190 if narrow else (184, 210, 234, 172)[i]
@@ -338,6 +338,7 @@ def numbers(L, t, rtl, narrow):
 
 LRM = "\u200e"  # marks, in the Hebrew texts, a sign that belongs to the Latin word before it
 W, P, SMALL = 410, 20, 15.5
+CARD = 372  # shown width: two cards fit side by side in the README column of a profile page
 
 
 def bars(s, y, rows, top, unit, x0=P):
@@ -639,15 +640,14 @@ def readme(lang):
     selector = " · ".join(
         f"**{LANGS[p]['lang']}**" if p == lang else f"[{LANGS[p]['lang']}]({n})" for p, n in names.items()
     )
-    cards = "\n".join(f'<a href="{doi[k]}">{picture(f"{a}/{k}", alt(k, L), W)}</a>' for pair in ROWS for k in pair)
+    cards = "\n".join(f'<a href="{doi[k]}">{picture(f"{a}/{k}", alt(k, L), CARD)}</a>' for pair in ROWS for k in pair)
     works = "\n".join(
         f"- [{name}]({f'https://doi.org/10.5281/zenodo.{ref}' if ref.isdigit() else f'https://github.com/ulissesflores/{ref}'}): {what}"
         for name, ref, what in L["works"]
     )
     shown, blocks = [], []
     for tool in TOOLS:
-        # 372 px: two of them fit side by side in the README column of a profile page
-        card_html = picture(f"{a}/tool-{tool['key']}", tool_alt(tool, L), 372, True)
+        card_html = picture(f"{a}/tool-{tool['key']}", tool_alt(tool, L), CARD, True)
         shown.append(f'<a href="https://github.com/ulissesflores/{tool["repo"]}">{card_html}</a>')
         code = "```bash\n" + "\n".join(tool["commands"]) + "\n```"
         if lang == "he":  # commands stay left to right inside the right-to-left page
@@ -669,11 +669,11 @@ def readme(lang):
         picture(f"{a}/numbers", L["numbers_alt"].format(**v), "100%", True),
         selector,
         f"<sub>{L['counted_short'].format(**v)}</sub>",
+        f"## {L['findings']}",
+        f'<div align="center">\n{cards}\n</div>',
         f"## {L['tools_h']}",
         f'<div align="center">\n{pair}\n</div>',
         *blocks,
-        f"## {L['findings']}",
-        f'<div align="center">\n{cards}\n</div>',
         f"## {L['check']}",
         L["check_text"],
         demo(L["check_alt"]),

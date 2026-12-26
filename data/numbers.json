@@ -1,6 +1,7 @@
 {
  "counted_on": "2026-12-26",
  "counts": {
+  "orcid_works": 85,
   "doi_records": 44,
   "doi_records_on_orcid": 44,
   "own_repositories": 38,

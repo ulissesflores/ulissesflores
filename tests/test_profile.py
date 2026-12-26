@@ -64,7 +64,7 @@ class Page(unittest.TestCase):
 
     def test_counts_are_on_every_page(self):
         """The four counts are readable without the picture."""
-        wanted = [str(NUM["counts"][k]) for k in ("doi_records", "own_repositories", "preregistered", "languages")]
+        wanted = [str(NUM["counts"][k]) for k in ("orcid_works", "doi_records", "own_repositories", "preregistered")]
         for name, text in READMES.items():
             self.assertEqual(digits(alts(text)[1]), sorted(wanted), name)
 

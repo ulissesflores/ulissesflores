@@ -89,16 +89,17 @@ def affiliations():
     ]
 
 
-def orcid_dois():
-    """Return every DOI on the public ORCID record."""
+def orcid_works():
+    """Return the DOIs on the public ORCID record and how many works it groups."""
     d = get(f"https://pub.orcid.org/v3.0/{ORCID}/works")
-    return {
+    dois = {
         e["external-id-value"].lower()
         for g in d["group"]
         for w in g["work-summary"]
         for e in (w["external-ids"] or {"external-id": []})["external-id"]
         if e["external-id-type"] == "doi"
     }
+    return dois, len(d["group"])
 
 
 def github():
@@ -122,8 +123,9 @@ def github():
 def counts():
     """Return the live counts."""
     with ThreadPoolExecutor(3) as pool:
-        records, listed, repos = (f.result() for f in map(pool.submit, (zenodo, orcid_dois, github)))
+        records, (listed, works), repos = (f.result() for f in map(pool.submit, (zenodo, orcid_works, github)))
     return {
+        "orcid_works": works,
         "doi_records": len(records),
         "doi_records_on_orcid": len(records & listed),
         **repos,

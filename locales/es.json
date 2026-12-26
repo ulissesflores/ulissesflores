@@ -19,46 +19,46 @@
  ],
  "lab": "Codex Hash Research Laboratory",
  "headline": [
-  "Pongo a prueba lo que",
-  "se afirma sobre IA,",
-  "sistemas y datos públicos."
+  "Científico económico.",
+  "Investigo IA, mercados",
+  "e instituciones."
  ],
- "bio": "Científico económico e investigador en IA aplicada.",
- "role": "CTO e investigador jefe.",
- "chart_title": "Error de pronóstico de una red neuronal, {series} series de precios",
+ "bio": "Cómo funcionan, cómo deciden y dónde fallan.",
+ "role": "CTO e investigador jefe, Codex Hash.",
+ "chart_title": "El precio de ayer venció a la red neuronal en {series} de {series}",
  "baseline": "El precio de ayer, usado como pronóstico",
  "caption": [
-  "Cada punto por encima de la línea es una derrota:",
-  "la red perdió en las {series}."
+  "Cada punto es el error de la red en una serie",
+  "de precios. Cuanto más alto, peor."
  ],
- "caption_narrow": "La red neuronal perdió contra él en las {series} series.",
- "banner_alt": "Carlos Ulisses Flores, científico económico e investigador en IA aplicada, CTO e investigador jefe en Codex Hash. Pongo a prueba lo que se afirma sobre IA, sistemas y datos públicos. Gráfico: en {series} series de precios, el error de una red neuronal queda por encima del error de repetir sin más el precio de ayer en las {series}.",
+ "caption_narrow": "Cada punto es el error de la red en una serie.",
+ "banner_alt": "Carlos Ulisses Flores, científico económico, CTO e investigador jefe en Codex Hash. Investigo IA, mercados e instituciones: cómo funcionan, cómo deciden y dónde fallan. Gráfico: en {series} series de precios, el error de una red neuronal queda por encima del error de repetir sin más el precio de ayer en las {series}.",
  "numbers": [
+  [
+   "trabajos",
+   "en ORCID"
+  ],
   [
    "registros",
    "con DOI"
-  ],
-  [
-   "repositorios",
-   "públicos"
   ],
   [
    "con prerregistro",
    "escrito"
   ],
   [
-   "idiomas",
-   "en esta página"
+   "repositorios",
+   "públicos"
   ]
  ],
- "numbers_alt": "{doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito, {langs} idiomas en esta página.",
+ "numbers_alt": "{orcid} trabajos en ORCID, {doi} registros con DOI, {repos} repositorios públicos, {prereg} de ellos con prerregistro escrito.",
  "counted": "Contado el {date} por [un script](scripts/refresh_numbers.py) que lee Zenodo, ORCID y GitHub. Los forks y los repositorios archivados quedan fuera; una edición en otro idioma o un paquete de datos con DOI propio cuenta por separado. Un repositorio cuenta como prerregistrado si tiene un archivo Markdown cuyo nombre empieza por `PREREGISTRATION` o `PREREGISTRO` (guion opcional después de `PRE`); el script no lee el archivo.",
  "top_study": "El gráfico de arriba viene de [Accuracy without economic edge]({edge}). El error es el error porcentual absoluto medio. Límite: una red sin ajuste que pronostica el propio precio. La versión que pronostica el rendimiento logarítmico diario también perdió en las {series}, por una mediana del {change}%. Esto no condena el aprendizaje profundo.",
- "findings": "Hallazgos, cada uno con su límite",
+ "findings": "Investigación",
  "limit": "Límite",
  "cards": {
   "isolation": {
-   "title": "Dividir un servicio en células puede retrasar mucho las peticiones más lentas",
+   "title": "Aislar tiene un precio: dividir un servicio en células retrasa las peticiones más lentas",
    "note": "Media, entre simulaciones, del percentil {percentile} del tiempo de finalización, entre las peticiones completadas, en múltiplos del tiempo medio de servicio, con una carga del {load}% y clientes igual de activos: un grupo frente a {cells} células",
    "rows": [
     "Un solo grupo común",
@@ -69,13 +69,13 @@
    "limit": "simulación de {servers} servidores. El {key}× viene de células sobrecargadas y deja fuera las peticiones que superan {timeout}×. Con clientes desiguales, la menos ocupada de dos también puede volverse lenta. Algunos enrutamientos también limitan el impacto de los fallos; esa ventaja no se muestra."
   },
   "gap": {
-   "title": "Huecos junto al cambio de alcalde pueden crear un efecto del alcalde que no existe",
+   "title": "El efecto del alcalde que no existe: las lagunas en los datos lo fabrican",
    "note": "Falsas alarmas de una prueba estadística cuando ningún alcalde influye y cada ciudad tiene un hueco junto a un cambio de alcalde; la prueba es al nivel del {level}% y la correlación serial es {correlation}",
    "rows": [
     "{n} ciudades",
     "{n}, sin empalmar"
    ],
-   "limit": "resultados simulados, probados con una traducción del paquete a Python, aún no comparada con la versión oficial en Stata. Con los huecos de un índice real, {real}% en {real_n} ciudades. No muestra que algún estudio publicado esté equivocado."
+   "limit": "resultados simulados, probados con una traducción del paquete a Python, aún no comparada con la versión oficial en Stata. Con las lagunas de un índice real, {real}% en {real_n} ciudades. No muestra que algún estudio publicado esté equivocado."
   },
   "records": {
    "title": "Un agente de IA con un registro de afirmaciones y la instrucción de usarlo dijo “terminado” con cerca de la mitad de la frecuencia",
@@ -92,7 +92,7 @@
    "limit": "no se detectó ningún cambio en la proporción que pasó la prueba oculta, lo que no prueba que no lo hubiera. Un modelo. Un programa etiquetó lo que dijo el agente; en {rated} mensajes, dos personas coincidieron con él en el {agreed_low}% y el {agreed_high}%. El tamaño del efecto varía con la regla de conteo."
   },
   "refusal": {
-   "title": "Un agente de IA puede rechazar la tarea y su programa terminar con código de éxito",
+   "title": "El agente de IA rechaza la tarea y su programa devuelve un código de éxito",
    "note": "{prompts} peticiones escritas para provocar un rechazo",
    "rows": [
     "rechazó, código de éxito",
@@ -102,7 +102,7 @@
    "limit": "no es la tasa del uso diario: una herramienta, peticiones difíciles, límite de un turno. El autor contó {declined} rechazos, {clear} de ellos inequívocos."
   },
   "survey": {
-   "title": "Los adultos LGB+ en Brasil declaran violencia física con mucha más frecuencia",
+   "title": "Los adultos LGB+ en Brasil declaran haber sufrido violencia física casi cuatro veces más",
    "note": "Violencia física en los últimos {survey_months} meses, encuesta nacional de {survey_year}",
    "rows": [
     "Adultos LGB+",
@@ -125,7 +125,7 @@
  "check_alt": "Grabación de terminal. Un script confirma que las cifras de esta página coinciden con sus fuentes públicas. Después se teclea un recuento erróneo en el archivo de datos y la comprobación falla, señalando los cinco README que ya no coinciden. Tras restaurar el archivo, la comprobación y las pruebas se completan con éxito.",
  "counted_short": "Contado el {date} a partir de fuentes públicas. [Cómo se cuentan las cifras y el límite del gráfico](#how-counted).",
  "tools_h": "Herramientas que puede usar",
- "tools": {"asp": {"what": "Antes de que su agente de código cambie algo arriesgado, este plugin de Claude Code le hace enumerar lo que puede salir mal y esperar su aprobación.", "fact": "Medido: su protocolo completo no superó a una petición de una frase. Proporción de los riesgos de referencia enumerados:", "rows": ["Petición simple", "Una frase, sin plugin", "Plugin, protocolo completo"], "limit": "{tool_asp_tasks} peticiones de cambio, un modelo, listas de referencia escritas por otros modelos. No se midió si el código salió mejor.", "how": "Requiere Claude Code. Una vez instalado, escriba allí {command} seguido de su tarea."}, "profile": {"what": "Escriba su perfil una vez y elija, aplicación por aplicación, qué partes puede leer cada app de IA.", "fact": "Nombres de secciones que un desconocido podía leer antes de iniciar sesión, con y sin la verificación de propietario:", "rows": ["Con la verificación", "Sin la verificación"], "limit": "{tool_profile_profiles} perfiles generados al azar, {tool_profile_sections} secciones en total, un servidor. La versión sin la verificación nunca se publicó.", "how": "Requiere git y uv. Demostración sin conexión con dos apps ficticias, sin servidor ni cuenta."}, "bootstrap": {"what": "Configura Claude Code en su proyecto: muestra lo que encontró, pregunta antes de escribir y puede retirarlo después.", "fact": "Si mejora su trabajo: todavía no se ha medido.", "how": "Requiere uv. El segundo comando solo lee su proyecto."}},
+ "tools": {"asp": {"what": "Antes de que su agente de código cambie algo arriesgado, este plugin de Claude Code le hace enumerar lo que puede salir mal y esperar su aprobación.", "fact": "Mi estudio mostró que una sola frase hace que el agente vea más riesgos que el protocolo entero. Proporción de los riesgos de referencia enumerados:", "rows": ["Petición simple", "Una frase, sin plugin", "Plugin, protocolo completo"], "limit": "{tool_asp_tasks} peticiones de cambio, un modelo, listas de referencia escritas por otros modelos. No se midió si el código salió mejor.", "how": "Requiere Claude Code. Una vez instalado, escriba allí {command} seguido de su tarea."}, "profile": {"what": "Escriba su perfil una vez y elija, aplicación por aplicación, qué partes puede leer cada app de IA.", "fact": "Nombres de secciones que un desconocido podía leer antes de iniciar sesión, con y sin la verificación de propietario:", "rows": ["Con la verificación", "Sin la verificación"], "limit": "{tool_profile_profiles} perfiles generados al azar, {tool_profile_sections} secciones en total, un servidor. La versión sin la verificación nunca se publicó.", "how": "Requiere git y uv. Demostración sin conexión con dos apps ficticias, sin servidor ni cuenta."}, "bootstrap": {"what": "Configura Claude Code en su proyecto: muestra lo que encontró, pregunta antes de escribir y puede retirarlo después.", "fact": "Si mejora su trabajo: todavía no se ha medido.", "how": "Requiere uv. El segundo comando solo lee su proyecto."}},
  "now": "Ahora",
  "now_text": "**Un plan, todavía sin resultado.** Ante una decisión tomada de la economía de Kiyotaki y Wright, un modelo clásico de cómo los bienes se vuelven dinero, ¿un modelo de lenguaje sigue lo que prescribe el equilibrio? El plan se selló el {sealed}, antes de cualquier llamada del estudio a un modelo: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
  "more": "Otros trabajos",
