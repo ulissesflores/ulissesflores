@@ -462,7 +462,7 @@ def card(key, L, t, rtl, height=None):
     """Draw one finding: the claim, its chart and its limit. Without ``height``, fit the content."""
     K = L["cards"][key]
     s = Svg(W, height or 0, t, rtl)
-    y = s.lines(P, 37, wrap(K["title"], "head", 20, W - 2 * P), "head", 20, t["ink"], 25)
+    y = s.lines(P, 37, wrap(K["title"].format(**fields(L)), "head", 20, W - 2 * P), "head", 20, t["ink"], 25)
     y = s.lines(P, y + 27, wrap(K["note"].format(**fields(L)), "body", SMALL, W - 2 * P), "body", SMALL, t["mut"], 20)
     y = CHARTS[key](s, y + 15, K, L)
     indent = width(L["limit"], "bold", SMALL) + 9
@@ -603,7 +603,7 @@ def alt(key, L):
         facts = zip(K["rows"], map(times, (g["text_read"], g["ideas"])), strict=True)
     listed = "; ".join(f"{a}: {b}" for a, b in facts)
     listed = listed[0].upper() + listed[1:]
-    return f"{K['title']}. {K['note'].format(**fields(L))}. {listed}. {L['limit']}: {K['limit'].format(**fields(L))}"
+    return f"{K['title'].format(**fields(L))}. {K['note'].format(**fields(L))}. {listed}. {L['limit']}: {K['limit'].format(**fields(L))}"
 
 
 def picture(base, text, size, narrow=False):

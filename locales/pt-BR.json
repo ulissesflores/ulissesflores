@@ -102,13 +102,13 @@
    "limit": "não é a taxa do uso comum: uma ferramenta, pedidos difíceis, limite de um turno. O autor contou {declined} recusas, {clear} delas inequívocas."
   },
   "survey": {
-   "title": "Adultos LGB+ no Brasil relatam violência física quase quatro vezes mais",
+   "title": "No Brasil, a proporção de adultos LGB+ que relatam violência física é {ratio} vezes a dos heterossexuais, já com o ajuste estatístico",
    "note": "Violência física nos últimos {survey_months} meses, pesquisa nacional de {survey_year}",
    "rows": [
     "Adultos LGB+",
     "Adultos heterossexuais"
    ],
-   "limit": "autorrelato. Depois do ajuste estatístico, a parcela é {ratio} vezes a dos heterossexuais. A pesquisa não identifica pessoas trans."
+   "limit": "autorrelato. As barras mostram as parcelas sem o ajuste. A pesquisa não identifica pessoas trans."
   },
   "brief": {
    "title": "Instruções detalhadas aumentaram muito mais o texto de entrada da IA que a variedade das ideias dela",
@@ -125,7 +125,7 @@
  "check_alt": "Gravação de terminal. Um script confirma que os números desta página batem com as fontes públicas. Em seguida, uma contagem errada é digitada no arquivo de dados e a verificação falha, apontando os cinco READMEs que deixaram de bater. Depois que o arquivo é restaurado, a verificação e os testes passam.",
  "counted_short": "Contado em {date} a partir de fontes públicas. [Como os números são contados e o limite do gráfico](#how-counted).",
  "tools_h": "Ferramentas para você usar",
- "tools": {"asp": {"what": "Antes de o seu agente de código mexer em algo arriscado, este plugin do Claude Code o faz listar o que pode dar errado e esperar a sua aprovação.", "fact": "Meu estudo mostrou que uma única frase faz o agente ver mais riscos que o protocolo inteiro. Parcela dos riscos de referência listados:", "rows": ["Pedido simples", "Uma frase, sem plugin", "Plugin, protocolo completo"], "limit": "{tool_asp_tasks} pedidos de mudança, um modelo, listas de referência escritas por outros modelos. Se o código saiu melhor não foi medido.", "how": "Precisa do Claude Code. Depois de instalar, digite nele {command} seguido da sua tarefa."}, "profile": {"what": "Escreva o seu perfil uma vez e escolha, aplicativo por aplicativo, quais partes cada app de IA pode ler.", "fact": "Nomes de seções que um estranho podia ler antes de entrar, com e sem a verificação de dono:", "rows": ["Com a verificação", "Verificação removida"], "limit": "{tool_profile_profiles} perfis gerados ao acaso, {tool_profile_sections} seções no total, um servidor. A versão sem a verificação nunca foi publicada.", "how": "Precisa de git e uv. Demonstração offline com dois apps fictícios, sem servidor e sem conta."}, "bootstrap": {"what": "Configura o Claude Code no seu projeto: mostra o que encontrou, pergunta antes de escrever e consegue retirar depois.", "fact": "Se ele melhora o seu trabalho: ainda não medido.", "how": "Precisa do uv. O segundo comando só lê o seu projeto."}},
+ "tools": {"asp": {"what": "Antes de o seu agente de código mexer em algo arriscado, este plugin do Claude Code o faz listar o que pode dar errado e esperar a sua aprovação.", "fact": "Meu estudo mostrou que, com uma única frase, o agente lista mais riscos de referência do que com o protocolo inteiro. Parcela listada:", "rows": ["Pedido simples", "Uma frase, sem plugin", "Plugin, protocolo completo"], "limit": "{tool_asp_tasks} pedidos de mudança, um modelo, listas de referência escritas por outros modelos. Se o código saiu melhor não foi medido.", "how": "Precisa do Claude Code. Depois de instalar, digite nele {command} seguido da sua tarefa."}, "profile": {"what": "Escreva o seu perfil uma vez e escolha, aplicativo por aplicativo, quais partes cada app de IA pode ler.", "fact": "Nomes de seções que um estranho podia ler antes de entrar, com e sem a verificação de dono:", "rows": ["Com a verificação", "Verificação removida"], "limit": "{tool_profile_profiles} perfis gerados ao acaso, {tool_profile_sections} seções no total, um servidor. A versão sem a verificação nunca foi publicada.", "how": "Precisa de git e uv. Demonstração offline com dois apps fictícios, sem servidor e sem conta."}, "bootstrap": {"what": "Configura o Claude Code no seu projeto: mostra o que encontrou, pergunta antes de escrever e consegue retirar depois.", "fact": "Se ele melhora o seu trabalho: ainda não medido.", "how": "Precisa do uv. O segundo comando só lê o seu projeto."}},
  "now": "Agora",
  "now_text": "**Um plano, ainda sem resultado.** Diante de uma decisão tirada da economia de Kiyotaki e Wright, um modelo clássico de como bens viram dinheiro, um modelo de linguagem segue o que o equilíbrio prescreve? O plano foi selado em {sealed}, antes de qualquer chamada do estudo a um modelo: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
  "more": "Outros trabalhos",

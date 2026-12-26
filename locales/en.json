@@ -102,13 +102,13 @@
    "limit": "not a rate in everyday use: one tool, hard prompts, a limit of one turn. The author counted {declined} declines, {clear} of them unambiguous."
   },
   "survey": {
-   "title": "LGB+ adults in Brazil report physical violence almost four times as often",
+   "title": "In Brazil, the share of LGB+ adults who report physical violence is {ratio} times that of heterosexuals, after statistical adjustment",
    "note": "Physical violence in the past {survey_months} months, national survey of {survey_year}",
    "rows": [
     "LGB+ adults",
     "Heterosexual adults"
    ],
-   "limit": "self-reported. After statistical adjustment the share is {ratio} times as high. The survey does not identify trans people."
+   "limit": "self-reported. The bars show the shares before the adjustment. The survey does not identify trans people."
   },
   "brief": {
    "title": "Detailed prompts increased an AI’s input far more than the variety of its ideas",
@@ -125,7 +125,7 @@
  "check_alt": "Terminal recording. A script confirms that the numbers on this page match their public sources. A wrong count is then typed into the data file and the check fails, naming the five READMEs that no longer match. After the file is restored, the check and the tests pass.",
  "counted_short": "Counted on {date} from public sources. [How the numbers are counted, and the limit of the chart](#how-counted).",
  "tools_h": "Tools you can use",
- "tools": {"asp": {"what": "Before your coding agent changes something risky, this Claude Code plugin makes it list what could go wrong and wait for your approval.", "fact": "My study showed that a single sentence makes the agent see more risks than the whole protocol. Share of the reference risks listed:", "rows": ["Plain request", "One sentence, no plugin", "Plugin, full protocol"], "limit": "{tool_asp_tasks} change requests, one model, reference lists written by other models. Whether the code came out better was not measured.", "how": "Needs Claude Code. Once installed, type {command} in it, followed by your task."}, "profile": {"what": "Write your profile once and choose, app by app, which parts each AI app may read.", "fact": "Section names a stranger could read before signing in, with and without its owner check:", "rows": ["With the check", "Check removed"], "limit": "{tool_profile_profiles} randomly generated profiles, {tool_profile_sections} sections in all, one server. The version without the check was never released.", "how": "Needs git and uv. An offline demo with two made-up apps, no server and no account."}, "bootstrap": {"what": "Sets up Claude Code in your project: it shows what it found, asks before writing and can take it out again.", "fact": "Whether it makes your work better: not measured yet.", "how": "Needs uv. The second command only reads your project."}},
+ "tools": {"asp": {"what": "Before your coding agent changes something risky, this Claude Code plugin makes it list what could go wrong and wait for your approval.", "fact": "My study showed that, with a single sentence, the agent lists more of the reference risks than with the whole protocol. Share listed:", "rows": ["Plain request", "One sentence, no plugin", "Plugin, full protocol"], "limit": "{tool_asp_tasks} change requests, one model, reference lists written by other models. Whether the code came out better was not measured.", "how": "Needs Claude Code. Once installed, type {command} in it, followed by your task."}, "profile": {"what": "Write your profile once and choose, app by app, which parts each AI app may read.", "fact": "Section names a stranger could read before signing in, with and without its owner check:", "rows": ["With the check", "Check removed"], "limit": "{tool_profile_profiles} randomly generated profiles, {tool_profile_sections} sections in all, one server. The version without the check was never released.", "how": "Needs git and uv. An offline demo with two made-up apps, no server and no account."}, "bootstrap": {"what": "Sets up Claude Code in your project: it shows what it found, asks before writing and can take it out again.", "fact": "Whether it makes your work better: not measured yet.", "how": "Needs uv. The second command only reads your project."}},
  "now": "Now",
  "now_text": "**A plan, with no result yet.** When a language model faces a decision from a Kiyotaki and Wright economy, a classic model of how goods become money, does it follow what the equilibrium prescribes? The plan was sealed on {sealed}, before any study call to a model: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
  "more": "Other work",
