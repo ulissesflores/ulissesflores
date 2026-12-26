@@ -1,3 +1,5 @@
 README*.md linguist-generated
 assets/*/*.svg linguist-generated
 *.ttf binary
+*.gif binary
+*.png binary

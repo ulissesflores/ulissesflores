@@ -48,5 +48,15 @@
   "repo": "grounding-doesnt-pay",
   "commit": "b15d70fcd0c6d43bc71163d488c3716fdd2d8c31",
   "path": "data/pilot_scores.json"
+ },
+ "tool_asp": {
+  "repo": "anticipating-shadow-points",
+  "commit": "e49e920f4ee70e99c50e457a1ed4d60a1dfcd21f",
+  "path": "benchmark/study-2026-11/results.json"
+ },
+ "tool_profile": {
+  "repo": "self-hosted-profile-mcp",
+  "commit": "2eedea3288b205a83a8a7330a38ad59907b9a86f",
+  "path": "data/surface.json"
  }
 }
