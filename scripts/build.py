@@ -41,6 +41,8 @@ ROOT = Path(__file__).resolve().parents[1]
 NUM = json.loads((ROOT / "data" / "numbers.json").read_text(encoding="utf-8"))
 C, F = NUM["counts"], NUM["findings"]
 COND = json.loads((ROOT / "data" / "conditions.json").read_text(encoding="utf-8"))
+# A tool with "show": false in data/tools.json keeps its texts and leaves the page.
+TOOLS = [t for t in json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8")) if t["show"]]
 LANGS = {
     p: json.loads((ROOT / "locales" / f"{p}.json").read_text(encoding="utf-8"))
     for p in ("en", "pt-BR", "es", "it", "he")
@@ -338,14 +340,14 @@ LRM = "\u200e"  # marks, in the Hebrew texts, a sign that belongs to the Latin w
 W, P, SMALL = 410, 20, 15.5
 
 
-def bars(s, y, rows, top, unit):
+def bars(s, y, rows, top, unit, x0=P):
     """Draw labelled bars; rows are (label, value, highlighted)."""
     label = min(max(width(r[0], "body", SMALL) for r in rows), 205)
     number = max(width(unit(r[1]), "bold", SMALL) for r in rows)
-    x = P + label + 11
-    room = W - P - x - number - 7
+    x = x0 + label + 11
+    room = s.w - x0 - x - number - 7
     for i, (text, value, hot) in enumerate(rows):
-        s.text(P, y + 13, text, "body", SMALL, s.t["ink"], maxw=label + 1)
+        s.text(x0, y + 13, text, "body", SMALL, s.t["ink"], maxw=label + 1)
         w = room * value / top
         s.bar(x, y, w, s.t["acc"] if hot else s.t["soft"], i)
         s.text(x + w + 7, y + 13, unit(value), "bold", SMALL, s.t["ink"])
@@ -477,6 +479,80 @@ def card(key, L, t, rtl, height=None):
     return s
 
 
+def tool_rows(key, L):
+    """Return the measured values of one tool as chart rows, or None when nothing was measured."""
+    rows = L["tools"][key].get("rows")
+    if not rows:
+        return None
+    g = F[f"tool_{key}"]
+    if key == "asp":
+        return list(zip(rows, (g["plain"], g["sentence"], g["plugin"]), (False, False, True), strict=True))
+    return list(zip(rows, (g["with_check"], g["without"]), (True, False), strict=True))
+
+
+def tool_values(L):
+    """Return the values the tool texts may use."""
+    return {**fields(L), **{f"{k}_{n}": v for k in ("tool_asp", "tool_profile") for n, v in F[k].items()}}
+
+
+def tool_how(tool, L):
+    """Return what a tool needs and, if it has one, the command typed after installing it."""
+    return L["tools"][tool["key"]]["how"].format(command=tool.get("then", ""))
+
+
+def tool_card(tool, L, t, rtl, height=None, lead=0):
+    """Draw one tool: what it does, the one thing measured about it, its limit and what it needs.
+
+    With a `height` the card stretches to it and keeps the requirement at the bottom, so the two
+    cards of a row end on the same line; `lead` reserves lines for the first sentence, so their
+    rules align. Without them the card is as tall as its content.
+    """
+    K, v, rows = L["tools"][tool["key"]], tool_values(L), tool_rows(tool["key"], L)
+    room = W - 2 * P
+    unit = (lambda n: f"{n}%") if tool["key"] == "asp" else str
+    what = wrap(K["what"], "body", SMALL, room)
+    needs = wrap(tool_how(tool, L), "body", SMALL, room)
+    foot = 16 + 20 * len(needs) + 12  # rule, the lines, the bottom margin
+
+    def draw(total):
+        """Lay the card out and return it with the height its content needs."""
+        s = Svg(W, total, t, rtl)
+        y = s.lines(P, 36, wrap(tool["name"], "title", 20, room), "title", 20, t["ink"], 25)
+        start = y + 27
+        y = max(s.lines(P, start, what, "body", SMALL, t["ink"], 20), start + 20 * (lead - 1))
+        s.rule(P, y + 14, room)
+        y = s.lines(P, y + 38, wrap(K["fact"].format(**v), "bold", SMALL, room), "bold", SMALL, t["ink"], 20)
+        if rows:
+            y = bars(s, y + 12, rows, max(r[1] for r in rows), unit)
+        if "limit" in K:
+            limit = f"{L['limit']}: {K['limit'].format(**v)}"
+            y = s.lines(P, y + 26, wrap(limit, "body", SMALL, room), "body", SMALL, t["mut"], 20)
+        return s, y + 16 + foot
+
+    natural = round(draw(0)[1])
+    total = height or natural
+    s, _ = draw(total)
+    top = total - foot
+    s.rule(P, top, room)
+    s.lines(P, top + 26, needs, "body", SMALL, t["ink"], 20)
+    s.out.append(
+        f'<rect x=".75" y=".75" width="{W - 1.5}" height="{total - 1.5:.1f}" rx="8" fill="none" stroke="{t["line"]}" stroke-width="1.2"/>'
+    )
+    return s
+
+
+def tool_alt(tool, L):
+    """Say in words what a tool card shows, with its limit."""
+    K, v = L["tools"][tool["key"]], tool_values(L)
+    said = f"{tool['name']}. {K['what']} {K['fact'].format(**v)}"
+    if rows := tool_rows(tool["key"], L):
+        unit = "%" if tool["key"] == "asp" else ""
+        said += " " + "; ".join(f"{a}: {b}{unit}" for a, b, _ in rows) + "."
+    if "limit" in K:
+        said += f" {L['limit']}: {K['limit'].format(**v)}"
+    return f"{said} {tool_how(tool, L)}"
+
+
 def pictures(lang):
     """Return every picture of one language as {path: content}."""
     L, rtl, out = LANGS[lang], lang == "he", {}
@@ -484,6 +560,16 @@ def pictures(lang):
         for name, draw in (("banner", banner), ("numbers", numbers)):
             for size in ("wide", "narrow"):
                 out[f"assets/{lang}/{name}-{size}-{theme}.svg"] = draw(L, t, rtl, size == "narrow").svg()
+        # Wide screens show two tools to a row, which share one height; a phone stacks them
+        # and each keeps its own.
+        for i in range(0, len(TOOLS), 2):
+            row = TOOLS[i : i + 2]
+            lead = max(len(wrap(L["tools"][x["key"]]["what"], "body", SMALL, W - 2 * P)) for x in row)
+            height = max(tool_card(x, L, t, rtl, lead=lead).h for x in row)
+            for tool in row:
+                name = f"assets/{lang}/tool-{tool['key']}"
+                out[f"{name}-wide-{theme}.svg"] = tool_card(tool, L, t, rtl, height, lead).svg()
+                out[f"{name}-narrow-{theme}.svg"] = tool_card(tool, L, t, rtl).svg()
         for pair in ROWS:
             height = round(max(card(k, L, t, rtl) for k in pair))
             for k in pair:
@@ -558,6 +644,16 @@ def readme(lang):
         f"- [{name}]({f'https://doi.org/10.5281/zenodo.{ref}' if ref.isdigit() else f'https://github.com/ulissesflores/{ref}'}): {what}"
         for name, ref, what in L["works"]
     )
+    shown, blocks = [], []
+    for tool in TOOLS:
+        # 372 px: two of them fit side by side in the README column of a profile page
+        card_html = picture(f"{a}/tool-{tool['key']}", tool_alt(tool, L), 372, True)
+        shown.append(f'<a href="https://github.com/ulissesflores/{tool["repo"]}">{card_html}</a>')
+        code = "```bash\n" + "\n".join(tool["commands"]) + "\n```"
+        if lang == "he":  # commands stay left to right inside the right-to-left page
+            code = f'<div dir="ltr">\n\n{code}\n\n</div>'
+        blocks.append(code)
+    pair = "\n".join(shown)
     cv = []
     entries = NUM["orcid"]["affiliations"]
     if set(L["aff"]) != {title for _, title, *_ in entries}:
@@ -572,7 +668,10 @@ def readme(lang):
         picture(f"{a}/banner", L["banner_alt"].format(**v), "100%", True),
         picture(f"{a}/numbers", L["numbers_alt"].format(**v), "100%", True),
         selector,
-        f"<sub>{L['counted'].format(**v)} {L['top_study'].format(**v)}</sub>",
+        f"<sub>{L['counted_short'].format(**v)}</sub>",
+        f"## {L['tools_h']}",
+        f'<div align="center">\n{pair}\n</div>',
+        *blocks,
         f"## {L['findings']}",
         f'<div align="center">\n{cards}\n</div>',
         f"## {L['check']}",
@@ -587,6 +686,7 @@ def readme(lang):
         f"## {L['links']}",
         f"[{L['site']}](https://ulissesflores.com) · [ORCID](https://orcid.org/0000-0002-6034-7765) · "
         "[Lattes](https://lattes.cnpq.br/6905246706890561) · [LinkedIn](https://www.linkedin.com/in/ulisses-flores-75961921)",
+        f'<a name="how-counted"></a>\n\n<sub>{L["counted"].format(**v)} {L["top_study"].format(**v)}</sub>',
         f"<sub><b>{L['cite_h']}.</b> {L['cite']}</sub>",
         f"<sub><b>{L['license_h']}.</b> {L['license']}</sub>",
         "</div>" if lang == "he" else "",

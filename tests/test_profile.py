@@ -84,10 +84,39 @@ class Page(unittest.TestCase):
             for alt in cards:
                 self.assertIn(f"{locale['limit']}: ", alt)
 
+    def test_tools_on_the_page(self):
+        """A shown tool has its picture and its commands on every page; a hidden one has neither."""
+        tools = json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
+        for name, text in READMES.items():
+            for tool in tools:
+                link = f'<a href="https://github.com/ulissesflores/{tool["repo"]}"><picture>'
+                block = "```bash\n" + "\n".join(tool["commands"]) + "\n```"
+                self.assertEqual(text.count(link), int(tool["show"]), f"{name}: {tool['key']}")
+                self.assertEqual(text.count(block), int(tool["show"]), f"{name}: {tool['key']}")
+
+    def test_a_hidden_tool_returns_when_switched_on(self):
+        """One switch in the data puts a tool back, with nothing else to edit."""
+        with tempfile.TemporaryDirectory() as tmp:
+            copy = Path(tmp) / "profile"
+            shutil.copytree(ROOT, copy, ignore=shutil.ignore_patterns(".git", ".venv"))
+            data = copy / "data" / "tools.json"
+            tools = json.loads(data.read_text(encoding="utf-8"))
+            for tool in tools:
+                tool["show"] = True
+            data.write_text(json.dumps(tools), encoding="utf-8")
+            command = [sys.executable, "scripts/build.py"]
+            subprocess.run(command, cwd=copy, capture_output=True, check=True)
+            page = (copy / "README.md").read_text(encoding="utf-8")
+        for tool in tools:
+            self.assertIn(f'github.com/ulissesflores/{tool["repo"]}"><picture>', page)
+
     def test_no_number_is_typed_in_a_card(self):
         """Card texts take their numbers from the data; only the 1× of the baseline is text."""
         for path in (ROOT / "locales").glob("*.json"):
-            cards = json.loads(path.read_text(encoding="utf-8"))["cards"]
+            locale = json.loads(path.read_text(encoding="utf-8"))
+            texts = re.sub(r"\{\w+\}", "", json.dumps(locale["tools"], ensure_ascii=False))
+            self.assertEqual(re.findall(r"\d+", texts), [], path.name)
+            cards = locale["cards"]
             typed = re.findall(r"\d+", json.dumps(cards, ensure_ascii=False).replace("1×", ""))
             self.assertEqual(typed, [], path.name)
 

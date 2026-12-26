@@ -190,7 +190,21 @@ def findings():
     if failed != {"turn_cap", "server_block"}:
         sys.exit("unexpected classes among the nonzero exits of the refusal study; review the card")
 
+    trials_asp = json.loads(src["tool_asp"])["trials"]
+    covered = {
+        name: round(100 * statistics.mean(t["gemini"] for t in trials_asp if t["condition"] == condition))
+        for name, condition in (("plain", "RED-plain"), ("sentence", "RED-risk"), ("plugin", "GREEN"))
+    }
+    surface = json.loads(src["tool_profile"])
+
     return {
+        "tool_asp": {**covered, "tasks": len({t["task"] for t in trials_asp})},
+        "tool_profile": {
+            "with_check": surface["with_gate"]["names_visible_total"],
+            "without": surface["without_gate"]["names_visible_total"],
+            "sections": surface["without_gate"]["sections_total"],
+            "profiles": surface["without_gate"]["seeds"],
+        },
         "isolation": {
             "pool": float(iso["q99_pool_8"]),
             "shuffle": float(iso["q99_shuffle_choice_60_8"]),
@@ -237,6 +251,17 @@ def findings():
     }
 
 
+def tools():
+    """Fail unless every command shown for a tool is in that tool's README as it is today."""
+    entries = json.loads((OUT.parent / "tools.json").read_text(encoding="utf-8"))
+    for t in entries:
+        readme = get(f"https://raw.githubusercontent.com/{USER}/{t['repo']}/HEAD/README.md", raw=True)
+        parts = [part for c in t["commands"] for part in c.split(" && ")]
+        gone = [c for c in [*parts, t.get("then", "")] if c not in readme]
+        if gone:
+            sys.exit(f"{t['repo']}: the README no longer has these commands: {gone}")
+
+
 def warn_moved():
     """Warn, without failing, when a study changed a file after the commit pinned here."""
 
@@ -262,6 +287,7 @@ def main():
     args = ap.parse_args()
     with ThreadPoolExecutor(3) as pool:
         a, b, c = pool.submit(counts), pool.submit(findings), pool.submit(affiliations)
+        pool.submit(tools).result()
         fresh = {"counts": a.result(), "findings": b.result(), "orcid": {"affiliations": c.result()}}
     if args.write:
         fresh = {"counted_on": dt.datetime.now(dt.UTC).date().isoformat(), **fresh}

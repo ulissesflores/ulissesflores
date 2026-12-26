@@ -6,7 +6,24 @@
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
-<sub>Counted on 22 December 2026 by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file whose name starts with `PREREGISTRATION` or `PREREGISTRO` (optional hyphen after `PRE`); the script does not read the file. The chart at the top comes from [Accuracy without economic edge](https://doi.org/10.5281/zenodo.25532860). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all 56, by a median of 4%. This does not condemn deep learning.</sub>
+<sub>Counted on 26 December 2026 from public sources. [How the numbers are counted, and the limit of the chart](#how-counted).</sub>
+
+## Tools you can use
+
+<div align="center">
+<a href="https://github.com/ulissesflores/self-hosted-profile-mcp"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/en/tool-profile-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/en/tool-profile-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en/tool-profile-wide-dark.svg"><img src="assets/en/tool-profile-wide-light.svg" width="372" alt="self-hosted-profile-mcp. Write your profile once and choose, app by app, which parts each AI app may read. Section names a stranger could read before signing in, with and without its owner check: With the check: 0; Check removed: 153. Limit: 20 randomly generated profiles, 153 sections in all, one server. The version without the check was never released. Needs git and uv. An offline demo with two made-up apps, no server and no account."></picture></a>
+<a href="https://github.com/ulissesflores/anticipating-shadow-points"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/en/tool-asp-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/en/tool-asp-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en/tool-asp-wide-dark.svg"><img src="assets/en/tool-asp-wide-light.svg" width="372" alt="Anticipating Shadow Points. Before your coding agent changes something risky, this Claude Code plugin makes it list what could go wrong and wait for your approval. Measured: its full protocol did not beat a one-sentence request. Share of the reference risks listed: Plain request: 56%; One sentence, no plugin: 66%; Plugin, full protocol: 48%. Limit: 6 change requests, one model, reference lists written by other models. Whether the code came out better was not measured. Needs Claude Code. Once installed, type /anticipating-shadow-points:asp in it, followed by your task."></picture></a>
+</div>
+
+```bash
+git clone https://github.com/ulissesflores/self-hosted-profile-mcp
+cd self-hosted-profile-mcp && uv run python examples/demo.py
+```
+
+```bash
+claude plugin marketplace add ulissesflores/anticipating-shadow-points
+claude plugin install anticipating-shadow-points@anticipating-shadow-points
+```
 
 ## Findings, each with its limit
 
@@ -56,6 +73,10 @@ More: [repositories](https://ulissesflores.com/repositorios) and [works on ORCID
 ## Links
 
 [Website](https://ulissesflores.com) · [ORCID](https://orcid.org/0000-0002-6034-7765) · [Lattes](https://lattes.cnpq.br/6905246706890561) · [LinkedIn](https://www.linkedin.com/in/ulisses-flores-75961921)
+
+<a name="how-counted"></a>
+
+<sub>Counted on 26 December 2026 by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file whose name starts with `PREREGISTRATION` or `PREREGISTRO` (optional hyphen after `PRE`); the script does not read the file. The chart at the top comes from [Accuracy without economic edge](https://doi.org/10.5281/zenodo.25532860). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all 56, by a median of 4%. This does not condemn deep learning.</sub>
 
 <sub><b>Citation.</b> To cite a study, use the DOI its card or link opens. To cite this page, use [CITATION.cff](CITATION.cff).</sub>
 

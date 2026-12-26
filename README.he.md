@@ -8,7 +8,32 @@
 
 [English](README.md) &rlm;·&rlm; [Português (Brasil)](README.pt-BR.md) &rlm;·&rlm; [Español](README.es.md) &rlm;·&rlm; [Italiano](README.it.md) &rlm;·&rlm; **עברית**
 
-<sub>נספר ב-22 בדצמבר 2026 על ידי [סקריפט](scripts/refresh_numbers.py) שקורא את Zenodo, ORCID ו-GitHub. מאגרים ממוזלגים (forks) ומאגרים בארכיון אינם נספרים; מהדורה בשפה אחרת או חבילת נתונים שיש לה DOI משלה נספרת בנפרד. מאגר נספר כבעל רישום מוקדם אם יש בו קובץ Markdown ששמו מתחיל ב-`PREREGISTRATION` או ב-`PREREGISTRO` (מקף אופציונלי אחרי `PRE`); הסקריפט אינו קורא את הקובץ. התרשים שבראש הדף לקוח מ-[Accuracy without economic edge](https://doi.org/10.5281/zenodo.25532860). השגיאה היא השגיאה המוחלטת הממוצעת באחוזים. מגבלה: רשת ללא כוונון שחוזה את המחיר עצמו. גם הגרסה שחוזה את התשואה הלוגריתמית היומית הפסידה בכל 56 הסדרות, בפער חציוני של 4%. אין בכך כדי לפסול למידה עמוקה.</sub>
+<sub>נספר ב־26 בדצמבר 2026 ממקורות ציבוריים. [איך המספרים נספרים ומה מגבלת הגרף](#how-counted).</sub>
+
+## כלים שאפשר להשתמש בהם
+
+<div align="center">
+<a href="https://github.com/ulissesflores/self-hosted-profile-mcp"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/he/tool-profile-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/he/tool-profile-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/he/tool-profile-wide-dark.svg"><img src="assets/he/tool-profile-wide-light.svg" width="372" alt="self-hosted-profile-mcp. כתבו את הפרופיל פעם אחת ובחרו, יישום אחר יישום, אילו חלקים כל יישום בינה מלאכותית רשאי לקרוא. שמות מקטעים שאדם זר יכול היה לקרוא לפני ההתחברות, עם בדיקת הבעלים ובלעדיה: עם הבדיקה: 0; בלי הבדיקה: 153. מגבלה: 20 פרופילים שנוצרו באקראי, 153 מקטעים בסך הכול, שרת אחד. הגרסה בלי הבדיקה מעולם לא פורסמה. נדרשים git ו־uv. הדגמה לא מקוונת עם שני יישומים בדויים, בלי שרת ובלי חשבון."></picture></a>
+<a href="https://github.com/ulissesflores/anticipating-shadow-points"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/he/tool-asp-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/he/tool-asp-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/he/tool-asp-wide-dark.svg"><img src="assets/he/tool-asp-wide-light.svg" width="372" alt="Anticipating Shadow Points. לפני שסוכן הקוד שלכם משנה משהו מסוכן, התוסף הזה ל־Claude Code גורם לו לפרט מה עלול להשתבש ולחכות לאישורכם. נמדד: הפרוטוקול המלא לא עלה על בקשה בת משפט אחד. שיעור סיכוני הייחוס שנמנו: בקשה רגילה: 56%; משפט אחד, בלי התוסף: 66%; התוסף, פרוטוקול מלא: 48%. מגבלה: 6 בקשות לשינוי, מודל אחד, רשימות ייחוס שנכתבו בידי מודלים אחרים. לא נמדד אם הקוד יצא טוב יותר. נדרש Claude Code. לאחר ההתקנה, הקלידו בו ‎/anticipating-shadow-points:asp ואחריו את המשימה שלכם."></picture></a>
+</div>
+
+<div dir="ltr">
+
+```bash
+git clone https://github.com/ulissesflores/self-hosted-profile-mcp
+cd self-hosted-profile-mcp && uv run python examples/demo.py
+```
+
+</div>
+
+<div dir="ltr">
+
+```bash
+claude plugin marketplace add ulissesflores/anticipating-shadow-points
+claude plugin install anticipating-shadow-points@anticipating-shadow-points
+```
+
+</div>
 
 ## ממצאים, וליד כל אחד המגבלה שלו
 
@@ -58,6 +83,10 @@
 ## קישורים
 
 [אתר](https://ulissesflores.com) &rlm;·&rlm; [ORCID](https://orcid.org/0000-0002-6034-7765) &rlm;·&rlm; [Lattes](https://lattes.cnpq.br/6905246706890561) &rlm;·&rlm; [LinkedIn](https://www.linkedin.com/in/ulisses-flores-75961921)
+
+<a name="how-counted"></a>
+
+<sub>נספר ב-26 בדצמבר 2026 על ידי [סקריפט](scripts/refresh_numbers.py) שקורא את Zenodo, ORCID ו-GitHub. מאגרים ממוזלגים (forks) ומאגרים בארכיון אינם נספרים; מהדורה בשפה אחרת או חבילת נתונים שיש לה DOI משלה נספרת בנפרד. מאגר נספר כבעל רישום מוקדם אם יש בו קובץ Markdown ששמו מתחיל ב-`PREREGISTRATION` או ב-`PREREGISTRO` (מקף אופציונלי אחרי `PRE`); הסקריפט אינו קורא את הקובץ. התרשים שבראש הדף לקוח מ-[Accuracy without economic edge](https://doi.org/10.5281/zenodo.25532860). השגיאה היא השגיאה המוחלטת הממוצעת באחוזים. מגבלה: רשת ללא כוונון שחוזה את המחיר עצמו. גם הגרסה שחוזה את התשואה הלוגריתמית היומית הפסידה בכל 56 הסדרות, בפער חציוני של 4%. אין בכך כדי לפסול למידה עמוקה.</sub>
 
 <sub><b>ציטוט.</b> כדי לצטט מחקר, השתמשו ב-DOI שנפתח מהכרטיס או מהקישור שלו. כדי לצטט את הדף הזה, השתמשו ב-[CITATION.cff](CITATION.cff).</sub>
 

@@ -6,7 +6,24 @@
 
 [English](README.md) · **Português (Brasil)** · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
-<sub>Contado em 22 de dezembro de 2026 por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown cujo nome começa com `PREREGISTRATION` ou `PREREGISTRO` (hífen opcional depois de `PRE`); o script não lê o arquivo. O gráfico do topo vem de [Acurácia sem vantagem econômica](https://doi.org/10.5281/zenodo.25532921). O erro é o erro percentual absoluto médio. Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê o retorno logarítmico diário também perdeu em todas as 56, por uma mediana de 4%. Isso não condena o aprendizado profundo.</sub>
+<sub>Contado em 26 de dezembro de 2026 a partir de fontes públicas. [Como os números são contados e o limite do gráfico](#how-counted).</sub>
+
+## Ferramentas para você usar
+
+<div align="center">
+<a href="https://github.com/ulissesflores/self-hosted-profile-mcp"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pt-BR/tool-profile-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/pt-BR/tool-profile-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-BR/tool-profile-wide-dark.svg"><img src="assets/pt-BR/tool-profile-wide-light.svg" width="372" alt="self-hosted-profile-mcp. Escreva o seu perfil uma vez e escolha, aplicativo por aplicativo, quais partes cada app de IA pode ler. Nomes de seções que um estranho podia ler antes de entrar, com e sem a verificação de dono: Com a verificação: 0; Verificação removida: 153. Limite: 20 perfis gerados ao acaso, 153 seções no total, um servidor. A versão sem a verificação nunca foi publicada. Precisa de git e uv. Demonstração offline com dois apps fictícios, sem servidor e sem conta."></picture></a>
+<a href="https://github.com/ulissesflores/anticipating-shadow-points"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pt-BR/tool-asp-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/pt-BR/tool-asp-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pt-BR/tool-asp-wide-dark.svg"><img src="assets/pt-BR/tool-asp-wide-light.svg" width="372" alt="Anticipating Shadow Points. Antes de o seu agente de código mexer em algo arriscado, este plugin do Claude Code o faz listar o que pode dar errado e esperar a sua aprovação. Medido: o protocolo completo não superou um pedido de uma frase. Parcela dos riscos de referência listados: Pedido simples: 56%; Uma frase, sem plugin: 66%; Plugin, protocolo completo: 48%. Limite: 6 pedidos de mudança, um modelo, listas de referência escritas por outros modelos. Se o código saiu melhor não foi medido. Precisa do Claude Code. Depois de instalar, digite nele /anticipating-shadow-points:asp seguido da sua tarefa."></picture></a>
+</div>
+
+```bash
+git clone https://github.com/ulissesflores/self-hosted-profile-mcp
+cd self-hosted-profile-mcp && uv run python examples/demo.py
+```
+
+```bash
+claude plugin marketplace add ulissesflores/anticipating-shadow-points
+claude plugin install anticipating-shadow-points@anticipating-shadow-points
+```
 
 ## Achados, cada um com seu limite
 
@@ -56,6 +73,10 @@ Mais: [repositórios](https://ulissesflores.com/repositorios) e [trabalhos no OR
 ## Links
 
 [Site](https://ulissesflores.com) · [ORCID](https://orcid.org/0000-0002-6034-7765) · [Lattes](https://lattes.cnpq.br/6905246706890561) · [LinkedIn](https://www.linkedin.com/in/ulisses-flores-75961921)
+
+<a name="how-counted"></a>
+
+<sub>Contado em 26 de dezembro de 2026 por [um script](scripts/refresh_numbers.py) que lê o Zenodo, o ORCID e o GitHub. Forks e repositórios arquivados ficam de fora; uma edição em outro idioma ou um pacote de dados com DOI próprio conta separadamente. Um repositório conta como pré-registrado se tem um arquivo Markdown cujo nome começa com `PREREGISTRATION` ou `PREREGISTRO` (hífen opcional depois de `PRE`); o script não lê o arquivo. O gráfico do topo vem de [Acurácia sem vantagem econômica](https://doi.org/10.5281/zenodo.25532921). O erro é o erro percentual absoluto médio. Limite: uma rede sem ajuste que prevê o próprio preço. A versão que prevê o retorno logarítmico diário também perdeu em todas as 56, por uma mediana de 4%. Isso não condena o aprendizado profundo.</sub>
 
 <sub><b>Como citar.</b> Para citar um estudo, use o DOI que o cartão ou o link dele abre. Para citar esta página, use o [CITATION.cff](CITATION.cff).</sub>
 
