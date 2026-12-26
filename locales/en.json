@@ -19,46 +19,46 @@
  ],
  "lab": "Codex Hash Research Laboratory",
  "headline": [
-  "I test claims",
-  "about AI, systems",
-  "and public data."
+  "Economic scientist.",
+  "I research AI, markets",
+  "and institutions."
  ],
- "bio": "Applied-AI researcher and economist.",
- "role": "CTO and Chief Researcher.",
- "chart_title": "Forecast error of a neural network, {series} price series",
+ "bio": "How they work, how they decide and where they fail.",
+ "role": "CTO and Chief Researcher, Codex Hash.",
+ "chart_title": "Yesterday’s price beat the neural network in {series} of {series}",
  "baseline": "Yesterday’s price, used as the forecast",
  "caption": [
-  "Every dot above the line is a loss:",
-  "the network lost in all {series}."
+  "Each dot is the network’s error on one",
+  "price series. The higher, the worse."
  ],
- "caption_narrow": "A neural network lost to it in all {series} price series.",
- "banner_alt": "Carlos Ulisses Flores, applied-AI researcher and economist, CTO and Chief Researcher at Codex Hash. I test claims about AI, systems and public data. Chart: in {series} price series, the error of a neural network is above that of simply repeating yesterday’s price in all {series}.",
+ "caption_narrow": "Each dot is the network’s error on one series.",
+ "banner_alt": "Carlos Ulisses Flores, economic scientist, CTO and Chief Researcher at Codex Hash. I research AI, markets and institutions: how they work, how they decide and where they fail. Chart: in {series} price series, the error of a neural network is above that of simply repeating yesterday’s price in all {series}.",
  "numbers": [
+  [
+   "works",
+   "on ORCID"
+  ],
   [
    "records",
    "with a DOI"
-  ],
-  [
-   "public",
-   "repositories"
   ],
   [
    "with a written",
    "pre-registration"
   ],
   [
-   "languages",
-   "on this page"
+   "public",
+   "repositories"
   ]
  ],
- "numbers_alt": "{doi} records with a DOI, {repos} public repositories, {prereg} of them with a written pre-registration, {langs} languages on this page.",
+ "numbers_alt": "{orcid} works on ORCID, {doi} records with a DOI, {repos} public repositories, {prereg} of them with a written pre-registration.",
  "counted": "Counted on {date} by [a script](scripts/refresh_numbers.py) that reads Zenodo, ORCID and GitHub. Forks and archived repositories are left out; an edition in another language or a data package with a DOI of its own counts separately. A repository counts as pre-registered if it holds a Markdown file whose name starts with `PREREGISTRATION` or `PREREGISTRO` (optional hyphen after `PRE`); the script does not read the file.",
  "top_study": "The chart at the top comes from [Accuracy without economic edge]({edge}). The error is the mean absolute percentage error. Limit: an untuned network that forecasts the price itself. The version that forecasts the daily log return also lost in all {series}, by a median of {change}%. This does not condemn deep learning.",
- "findings": "Findings, each with its limit",
+ "findings": "Research",
  "limit": "Limit",
  "cards": {
   "isolation": {
-   "title": "Splitting a service into cells can make its slowest requests far slower",
+   "title": "Isolation has a price: splitting a service into cells slows its slowest requests",
    "note": "Mean {percentile}th percentile, across runs, of the time to finish, among completed requests, in multiples of the average service time, at {load}% load and with equally active clients: one pool against {cells} cells",
    "rows": [
     "One shared pool",
@@ -66,10 +66,10 @@
     "Random cell",
     "Cell fixed per client"
    ],
-   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out requests exceeding {timeout}×. With unequal clients, the less busy of two can also become slow. Some routings also limit the impact of failures; that gain is not shown."
+   "limit": "a simulation of {servers} servers. The {key}× comes from overloaded cells and leaves out requests exceeding {timeout}×. With unequal clients, the less busy of two can also become slow. Some routing strategies also limit the impact of failures; that gain is not shown."
   },
   "gap": {
-   "title": "Gaps next to a change of mayor can create a mayor’s effect that does not exist",
+   "title": "The mayor’s effect that does not exist: gaps in the data manufacture it",
    "note": "False alarms of a statistical test when no mayor makes any difference and each city has a gap next to a change of mayor; the test is at the {level}% level and the serial correlation is {correlation}",
    "rows": [
     "{n} cities",
@@ -92,7 +92,7 @@
    "limit": "no change in the share that passed the hidden check was detected, which does not prove there was none. One model. A program labelled what the agent said; on {rated} messages, two people agreed with it {agreed_low}% and {agreed_high}% of the time. The size of the effect varies with the counting rule."
   },
   "refusal": {
-   "title": "An AI agent can decline a task while its program reports success",
+   "title": "The AI agent declines the task and its program reports success",
    "note": "{prompts} prompts written to provoke a refusal",
    "rows": [
     "declined, success code",
@@ -102,13 +102,13 @@
    "limit": "not a rate in everyday use: one tool, hard prompts, a limit of one turn. The author counted {declined} declines, {clear} of them unambiguous."
   },
   "survey": {
-   "title": "LGB+ adults in Brazil report physical violence far more often",
+   "title": "In Brazil, the share of LGB+ adults who report physical violence is {ratio} times that of heterosexuals, after statistical adjustment",
    "note": "Physical violence in the past {survey_months} months, national survey of {survey_year}",
    "rows": [
     "LGB+ adults",
     "Heterosexual adults"
    ],
-   "limit": "self-reported. After statistical adjustment the share is {ratio} times as high. The survey does not identify trans people."
+   "limit": "self-reported. The bars show the shares before the adjustment. The survey does not identify trans people."
   },
   "brief": {
    "title": "Detailed prompts increased an AI’s input far more than the variety of its ideas",
@@ -120,6 +120,12 @@
    "limit": "a pilot: one model, two creative tasks. A program formed the groups, and the gain depends on the grouping method and on the text encoder. Variety is not quality."
   }
  },
+ "check": "Check this page",
+ "check_text": "The counts and findings above are generated from data files. In this recording a script compares them with their public sources; then a wrong count is typed into the data and the check fails until the file is restored. To repeat it, install the dependencies in `requirements.txt` and run the same commands. It is a recording, not a live status check.",
+ "check_alt": "Terminal recording. A script confirms that the numbers on this page match their public sources. A wrong count is then typed into the data file and the check fails, naming the five READMEs that no longer match. After the file is restored, the check and the tests pass.",
+ "counted_short": "Counted on {date} from public sources. [How the numbers are counted, and the limit of the chart](#how-counted).",
+ "tools_h": "Tools you can use",
+ "tools": {"asp": {"what": "Before your coding agent changes something risky, this Claude Code plugin makes it list what could go wrong and wait for your approval.", "fact": "My study showed that, with a single sentence, the agent lists more of the reference risks than with the whole protocol. Share listed:", "rows": ["Plain request", "One sentence, no plugin", "Plugin, full protocol"], "limit": "{tool_asp_tasks} change requests, one model, reference lists written by other models. Whether the code came out better was not measured.", "how": "Needs Claude Code. Once installed, type {command} in it, followed by your task."}, "profile": {"what": "Write your profile once and choose, app by app, which parts each AI app may read.", "fact": "Section names a stranger could read before signing in, with and without its owner check:", "rows": ["With the check", "Check removed"], "limit": "{tool_profile_profiles} randomly generated profiles, {tool_profile_sections} sections in all, one server. The version without the check was never released.", "how": "Needs git and uv. An offline demo with two made-up apps, no server and no account."}, "bootstrap": {"what": "Sets up Claude Code in your project: it shows what it found, asks before writing and can take it out again.", "fact": "Whether it makes your work better: not measured yet.", "how": "Needs uv. The second command only reads your project."}},
  "now": "Now",
  "now_text": "**A plan, with no result yet.** When a language model faces a decision from a Kiyotaki and Wright economy, a classic model of how goods become money, does it follow what the equilibrium prescribes? The plan was sealed on {sealed}, before any study call to a model: [Zenodo]({plan}) · [OSF](https://osf.io/5vhp6).",
  "more": "Other work",
